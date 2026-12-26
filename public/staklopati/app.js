@@ -57,7 +57,7 @@ function updateCalc() {
   document.getElementById("gradoviValue").innerText = gradovi;
   document.getElementById("restoraniValue").innerText = premiumPerCity;
 
-  // Jedinice ekonomije (Faza 1 — bez troškova kurirske flote):
+  // Jedinice ekonomije (Etapa 1, bez troškova kurirske flote):
   // AdMob po gradu ~ 225 € (Radio + Aplikacija zadržavanje)
   const admobTotal = gradovi * 225;
 

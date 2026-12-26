@@ -1,399 +1,363 @@
 import React, { useState } from 'react';
 import Head from 'next/head';
 import {
-  Github,
-  Linkedin,
+  ArrowUpRight,
+  ArrowRight,
   Mail,
-  Shield,
-  Code,
-  ExternalLink,
-  Smartphone,
-  Globe,
+  Phone,
   Menu,
-  X,
-  CheckCircle2,
-  Briefcase,
-  Cpu,
-  Server,
-  Database,
-  ChevronRight,
-  Settings,
-  Layers,
-  Lock,
-  Activity,
-  Building2,
-  Rocket
+  X
 } from 'lucide-react';
 
-const CONTENT = {
+const DATA = {
   sr: {
     meta: {
-      title: 'Dušan Balešević | AI Systems & Security Architect • R&D Inovator',
+      title: 'Dušan Balešević | AI & Security Inženjer, R&D',
       description:
-        'Zvanični inženjerski i R&D portfolio Dušana Baleševića. AI arhitektura, duboka korelacija podataka, sajber-bezbednost (Meta Whitehat Hall of Fame), istraživanje Teslinog nasleđa i pionirske tehnološke platforme.'
+        'Inženjerski portfolio i R&D radovi Dušana Baleševića. Veštačka inteligencija, duboka korelacija podataka, sajber-bezbednost (Meta Whitehat Hall of Fame), Teslijanski sistemski pristup i produkcione platforme.'
     },
     nav: {
-      about: 'Profil',
-      tesla: 'Tesla & AI R&D',
-      ventures: 'Pionirski Sistemi',
-      credentials: 'Akreditacije & Iskustvo',
+      research: 'Istraživanja i R&D',
+      projects: 'Sistemi i projekti',
+      track: 'Priznanja i iskustvo',
       contact: 'Kontakt'
     },
     hero: {
-      badge: 'AI INŽENJER • R&D INOVATOR • TESLIJANAC',
+      status: 'Dostupan za stratešku R&D saradnju',
       location: 'Nova Pazova, Srbija',
       name: 'Dušan Balešević',
-      rolePrimary: 'AI Systems & Security Architect',
-      roleSecondary: 'Istraživač Teslinog Rada & Pionirskih Tehnologija',
-      summary:
-        'Projektujem produkcione softverske ekosisteme, napredne AI arhitekture za duboku korelaciju podataka i bezbednosne protokole. Zvanično uvršten u Meta (Facebook / WhatsApp) Whitehat Kuću Slavnih i Google sertifikovani AI & Cloud inženjer — vođen Teslijanskom filozofijom stvaranja tehnologija koje otvaraju potpuno nova svetska tržišta.',
-      ctaPrimary: 'Zakaži Sastanak',
-      ctaSecondary: 'Istraži AI R&D i Projekte',
-      portraitCaption: 'Dušan Balešević — Lead AI & Security Systems Architect',
-      stats: [
-        { value: 'Meta Whitehat', label: 'Hall of Fame (WhatsApp 2FA)' },
-        { value: '11× Google Hub', label: 'Premium Tier & Gemini Agent Ready' },
-        { value: 'Full-Stack + R&D', label: 'Od Ideje i Hardvera do Produkcije' },
-        { value: 'Teslijanac', label: 'Sistemska Rezonancija & Inovacije' }
+      title: 'AI & Security Inženjer. Istraživač kompleksnih sistema i Teslinog nasleđa.',
+      lead: 'Bavim se razvojem produkcionih softverskih platformi, arhitekturom veštačke inteligencije za duboku korelaciju podataka i bezbednošću komunikacionih sistema. Zvanično sam nagrađen od strane kompanije Meta (Facebook / WhatsApp) u okviru Whitehat Hall of Fame programa i nosilac sam Google AI i Cloud sertifikata.',
+      ctaContact: 'Zakaži sastanak',
+      ctaProjects: 'Pregled projekata',
+      captionRole: 'Inženjer softverskih i AI sistema',
+      captionLoc: 'Nova Pazova (15 min od Beograda i Šimanovaca)',
+      metrics: [
+        { k: 'Sajber-bezbednost', v: 'Meta Whitehat Hall of Fame (2024)' },
+        { k: 'Google ekosistem', v: 'Developer Program Premium Tier (11 bedževa)' },
+        { k: 'Produkcija', v: 'Web, Native Android (Kotlin/Flutter) i Cloud' },
+        { k: 'Istraživački fokus', v: 'Teslijanski principi i AI korelacija podataka' }
       ]
     },
-    teslaSection: {
-      eyebrow: 'NAUČNO-INŽENJERSKA VIZIJA & DEEP-TECH R&D',
-      title: 'Teslijanski Inženjerski Pristup & AI Sistemi Visokog Dometa',
-      subtitle:
-        'Istinski pionirski proboji nastaju na preseku fundamentalnih prirodnih zakona, nekonvencionalnog inženjerskog mišljenja i savremene veštačke inteligencije.',
-      manifestoTitle: 'Posvećenost Radu i Principima Nikole Tesle',
-      manifestoText:
-        'Kao posvećeni Teslijanac i proučavalac rada Nikole Tesle, svakom problemu pristupam kroz principe sistemske harmonije, energetsko-informacione efikasnosti, frekventnih obrazaca i uzročno-posledične povezanosti pojava. Umesto kopiranja postojećih softverskih šablona, cilj mog rada je razvoj originalnih domaćih tehnologija sa potencijalom globalnog pionirstva.',
-      pillars: [
+    rd: {
+      index: '01 / ISTRAŽIVAČKI RAD I INŽENJERSKA FILOZOFIJA',
+      heading: 'Teslijanski pristup sistemima i napredni AI R&D',
+      intro1:
+        'Kao Teslijanac i dugogodišnji proučavalac naučnog rada Nikole Tesle, tehničkim problemima ne pristupam kroz gotove šablone, već kroz posmatranje sistema kao celine: uzročno-posledičnih veza, rezonancije, energetske i informacione efikasnosti.',
+      intro2:
+        'Pored komercijalnog softvera koji samostalno izvodim od nule do produkcije, radim na istraživačkim projektima koji spajaju fiziku, industrijske procese, sajber-bezbednost i savremene AI modele.',
+      items: [
         {
-          tag: 'FUNDAMENTALNI AI R&D • HIGH-COMPUTE',
-          title: 'Višedimenzionalna AI Korelacija Podataka',
-          desc: 'Razvoj napredne AI metodologije za otkrivanje dubokih, skrivenih korelacionih zakona u kompleksnim i naizgled nepovezanim skupovima podataka. Postavljena hipoteza i arhitektura zahtevaju visoku AI procesorsku snagu (HPC / GPU infrastrukturu) za eksperimentalnu verifikaciju u punoj skali — sa potencijalom fundamentalnog naučnog proboja najvišeg svetskog (Nobel) ranga.',
-          note: 'Status: Postavljena konceptualna i algoritamska osnova • Prezentacija isključivo uživo strateškim R&D partnerima.'
+          code: 'R&D-01',
+          area: 'Visokodimenzionalna obrada podataka',
+          title: 'Duboka korelacija podataka uz pomoć AI sistema',
+          body: 'Razvio sam sopstvenu metodologiju i arhitekturu AI sistema namenjenu otkrivanju skrivenih korelacionih zakonitosti u velikim i naizgled nepovezanim skupovima podataka. Koncept je postavljen tako da za eksperimentalni dokaz u punoj skali zahteva veću AI procesorsku snagu (HPC / GPU resurse). Ukoliko se polazna hipoteza eksperimentalno potvrdi na takvoj infrastrukturi, rezultat ulazi u domen fundamentalnog naučnog otkrića najvišeg svetskog (Nobel) ranga.',
+          spec: 'Status: Postavljena algoritamska i teorijska osnova. Detalje modela predstavljam isključivo uživo na sastanku.'
         },
         {
-          tag: 'AUTONOMNI SISTEMI & ODBRANA KOMUNIKACIJA',
-          title: 'AI Sajber-Bezbednost & Multi-Agent Orkestracija',
-          desc: 'Projektovanje autonomnih više-agentnih AI sistema, determinističke validacije podataka i zaštite kritičnih komunikacionih i telemetrijskih kanala. Zasnovano na direktnom istraživačkom iskustvu u pronalaženju kritičnih propusta u globalnim sistemima (Meta / WhatsApp autentifikacioni protokoli).',
-          note: 'Primena: Vazduhoplovni R&D sistemi, autonomna logistika, korporativna i državna AI infrastruktura.'
+          code: 'R&D-02',
+          area: 'Defanzivni sajber R&D i autonomni agenti',
+          title: 'Bezbednost protokola, telemetrije i multi-agentnih AI mreža',
+          body: 'Projektovanje zatvorenih više-agentnih AI sistema sa determinističkom kontrolom izlaza, kao i revizija sigurnosti autentifikacionih i komunikacionih kanala. Praktični rad je međunarodno potvrđen pronalaskom kritičnog propusta dvofaktorske zaštite (2FA Bypass) na aplikaciji WhatsApp.',
+          spec: 'Primena: Vazduhoplovni i autonomni sistemi, zaštita kritične infrastrukture, korporativni R&D.'
         },
         {
-          tag: 'CYBER THREAT INTELLIGENCE & OSINT',
-          title: 'Deep Web & Dark Web Istraživanje',
-          desc: 'Specijalizovana istraživanja i razvoj analitičkih alata za dubinsko mapiranje Deep Web i Dark Web izvora, rano otkrivanje kompromitovanih korporativnih/infrastrukturnih podataka (Data Breach Forensics) i proaktivnu identifikaciju sajber-pretnji pre njihove eskalacije.',
-          note: 'Fokus: Etički defanzivni R&D, zaštita kritične infrastrukture i dubinska OSINT forenzika.'
+          code: 'R&D-03',
+          area: 'Threat Intelligence i OSINT forenzika',
+          title: 'Deep Web i Dark Web istraživanja',
+          body: 'Istraživački rad i razvoj namenskih analitičkih alata za dubinsko pretraživanje i praćenje Deep Web i Dark Web izvora, korelaciju kompromitovanih baza podataka, analizu izloženosti kredencijala i rano upozoravanje na bezbednosne pretnje.',
+          spec: 'Metodologija: Etičko bezbednosno istraživanje, forenzika curenja podataka i proaktivna zaštita sistema.'
         }
       ]
     },
-    ventures: {
-      eyebrow: 'PRODUKCIONI EKOSISTEMI & TRŽIŠNI MONOPOLI',
-      title: 'Pionirske Platforme i Industrijski Inženjering',
-      subtitle:
-        'Spoj kompletnog softverskog razvoja (Next.js, Native Android Kotlin, Flutter, Cloud) sa realnim industrijskim i logističkim iskustvom.',
-      featured: {
-        badge: 'STRATEŠKI PROJEKAT • PIONIRSKI GLOBALNI KONCEPT',
-        title: 'ŠtaKlopati — Nacionalna Gastro Mreža & Infrastruktura za Dron Habove',
-        desc: 'Kompletno razvijena digitalna platforma (produkciona Android aplikacija na Google Play prodavnici v5.0, veb ekosistem, lokalni striming radio i gradska zajednica) osmišljena u dve faze tako da stvori potpuno novu kategoriju i prirodni tržišni monopol kakav još nije izveden u svetu:',
-        phase1Title: 'Faza 1: Digitalno Osvajanje Tržišta (90–99% Pokrivenosti)',
-        phase1Desc:
-          'Potpuno besplatan upis za sve restorane u svim gradovima Srbije bez provizije od 30% na porudžbine i sa nultim troškom kurirske flote. Monetizacija kroz premium pozicije, lokalne B2B banere, radio zajednicu i viralni barter sistem.',
-        phase2Title: 'Faza 2: ŠtaKlopati Food Habovi & Krovni Terminali za Kargo Dronove',
-        phase2Desc:
-          'Okupljanje gradskih restorana i kuhinja brze hrane u namenske lokalne ŠtaKlopati Habove (centralizovane gastro-centre) sa krovnim stanicama za dopunu i autonomno poletanje kargo dronova. Polazak svih porudžbina sa jedne centralne tačke rešava ključnu prepreku urbane vazdušne dostave hrane i pozicionira strateškog partnera kao prvog svetskog pionira u ovoj oblasti.',
-        stack: ['Android (Google Play v5.0)', 'Next.js / Web', 'Supabase PostgreSQL', 'AI Menu Agents', 'Streaming Radio', 'Drone Hub R&D'],
-        primaryLink: '/staklopati/',
-        primaryLinkText: 'Otvori ŠtaKlopati Partner Hub'
-      },
-      others: [
+    systems: {
+      index: '02 / RAZVIJENI SISTEMI I PLATFORME',
+      heading: 'Produkcioni softver i pionirski tržišni modeli',
+      featuredTag: 'GLAVNI KOMERCIJALNI I LOGISTIČKI PROJEKAT',
+      featuredTitle: 'ŠtaKlopati: Nacionalna ugostiteljska mreža i koncept centralizovanih Dron Habova',
+      featuredDesc:
+        'Kompletno izgrađena domaća platforma (aktivna Android aplikacija na Google Play prodavnici v5.0, veb portal, lokalni striming radio i gradska mreža). Projekat je arhitekturno postavljen u dve etape, stvarajući poslovni i logistički model kakav još niko u svetu nije sproveo u praksi:',
+      stage1Label: 'ETAPA 1 / SADAŠNJOST',
+      stage1Title: 'Digitalna pokrivenost 90 do 99% restorana u Srbiji',
+      stage1Text:
+        'Potpuno besplatan upis za sve restorane po gradovima Srbije, bez uzimanja 30% provizije na porudžbine i bez troškova sopstvene kurirske službe. Platforma ostvaruje prihod kroz istaknute pozicije, lokalne gradske banere, striming radio visokog zadržavanja i viralni barter model.',
+      stage2Label: 'ETAPA 2 / LOGISTIČKI MONOPOL',
+      stage2Title: 'Lokalni ŠtaKlopati Habovi sa krovnim stanicama za kargo dronove',
+      stage2Text:
+        'Po zauzimanju nacionalnog digitalnog tržišta, u gradovima se formiraju namenski ŠtaKlopati Habovi koji na jednoj lokaciji okupljaju glavne kuhinje brze hrane tog grada. Time se prvo drastično ubrzava zemaljska dostava sa jedne tačke, a krov objekta postaje centralni terminal za utovar, dopunu i poletanje kargo dronova. Polazak svih letelica sa jedne centralne zgrade rešava ključni problem masovne vazdušne dostave hrane i otvara prostor globalnog pionirstva.',
+      featuredStack: 'Android (Google Play v5.0) · Next.js · Supabase PostgreSQL · AI obrada menija · Striming Radio',
+      featuredBtn: 'Otvori ŠtaKlopati Partner Hub',
+      featuredHref: '/staklopati/',
+      tableHeading: 'Ostali realizovani inženjerski projekti',
+      otherProjects: [
         {
-          type: 'B2B INDUSTRIJSKI SOFTVER',
-          title: 'Berza Plastičara Srbije',
-          desc: 'Specijalizovana B2B digitalna berza za industriju polimera, reciklaže i industrijskih mašina u Srbiji. Objedinjuje Native Android aplikaciju (Kotlin, Jetpack Compose, Material 3) i ultra-brzu Zero-Bloat PWA platformu (<55 KB) za direktno povezivanje proizvođača.',
-          stack: ['Kotlin', 'Jetpack Compose', 'Firebase Firestore', 'Zero-Bloat PWA'],
-          link: 'https://github.com/MrHouse111',
-          linkText: 'GitHub Repozitorijumi'
+          name: 'Berza Plastičara Srbije',
+          domain: 'B2B industrijska platforma',
+          desc: 'Specijalizovana digitalna berza sirovina, regranulata i mašina za industriju plastike u Srbiji. Sastoji se od Native Android aplikacije i izuzetno brze PWA veb aplikacije (<55 KB) za direktno povezivanje proizvođača.',
+          tech: 'Kotlin · Jetpack Compose · Firebase · PWA',
+          url: 'https://github.com/MrHouse111'
         },
         {
-          type: 'MAŠINSKA AUTOMATIZACIJA & CAD',
-          title: 'Parametarsko Projektovanje Industrijskih Ekstruzionih Linija',
-          desc: 'Python inženjerski paket za automatski proračun i parametarsko generisanje 2D/3D tehničkih šema za industrijske LDPE ekstrudere i linije regranulacije — direktan spoj rukovođenja fabričkom proizvodnjom i softverske automatizacije.',
-          stack: ['Python', 'Parametarski CAD', 'Termodinamika Polimera', 'Industrijski Procesi'],
-          link: 'https://github.com/MrHouse111',
-          linkText: 'Tehnički Pregled'
+          name: 'Parametarska CAD automatizacija ekstrudera',
+          domain: 'Mašinsko-softverski inženjering',
+          desc: 'Python softverski paket za automatski proračun i parametarsko iscrtavanje 2D/3D tehničkih šema industrijskih LDPE linija za ekstruziju, nastao iz direktnog iskustva vođenja fabričke proizvodnje polimera.',
+          tech: 'Python · Parametarski CAD · Industrijski procesi',
+          url: 'https://github.com/MrHouse111'
         },
         {
-          type: 'DEEP / DARK WEB RESEARCH & OSINT',
-          title: 'Threat Intelligence & Breach Exposure Sistemi',
-          desc: 'Razvoj namenskih OSINT i sajber-istraživačkih sistema za indeksiranje i korelaciju kompromitovanih baza podataka, analizu izloženosti kredencijala i praćenje bezbednosnih rizika na Deep Web i Dark Web mrežama u svrhe korporativne zaštite.',
-          stack: ['Deep & Dark Web OSINT', 'Threat Intelligence', 'Data Forensics', 'AppSec'],
-          link: 'https://github.com/MrHouse111',
-          linkText: 'Bezbednosni R&D'
+          name: 'OSINT & Breach Exposure analitika',
+          domain: 'Sajber-bezbednost i Deep/Dark Web',
+          desc: 'Skup internih alata za automatizovanu proveru izloženosti naloga, indeksiranje javno procurelih baza i forenzičku procenu digitalnog otiska organizacija.',
+          tech: 'Python · OSINT · REST API · Bezbednosna revizija',
+          url: 'https://github.com/MrHouse111'
         }
       ]
     },
-    credentials: {
-      eyebrow: 'VERIFIKOVANE AKREDITACIJE & BIOGRAFIJA',
-      title: 'Međunarodna Priznanja i Realno Industrijsko Iskustvo',
-      awardsTitle: 'Zvanična Priznanja & Sertifikati',
-      awards: [
+    track: {
+      index: '03 / AKREDITACIJE, GOOGLE DEVELOPER PROGRAM I ISKUSTVO',
+      heading: 'Verifikovana priznanja i radna biografija',
+      timeline: [
         {
-          org: 'Meta / Facebook Security (Whitehat Hall of Fame)',
-          title: 'Otkriven Kritičan 2FA Bypass Propust na WhatsApp-u',
           year: '2024',
-          desc: 'Samostalno identifikovao i odgovorno prijavio kritičnu ranjivost u logici dvofaktorske autentifikacije na aplikaciji WhatsApp. Zvanično verifikovano, zakrpljeno i nagrađeno od strane Meta Security Bug Bounty tima.'
+          title: 'Meta / Facebook Whitehat Security Hall of Fame',
+          org: 'Meta Platforms Security Team (WhatsApp Bug Bounty)',
+          detail:
+            'Samostalno otkrio i odgovorno prijavio kritičnu logičku ranjivost koja je omogućavala zaobilaženje dvofaktorske autentifikacije (2FA Bypass) na aplikaciji WhatsApp. Zvanično potvrđeno, zakrpljeno i nagrađeno od strane kompanije Meta.'
         },
         {
-          org: 'Google Certified',
-          title: 'Google AI Developer & Google Cloud Developer',
-          year: 'Aktivno',
-          desc: 'Verifikovana ekspertiza u arhitekturi skalabilnih Google Cloud sistema, integraciji velikih jezičkih i multimodalnih AI modela (Gemini API) i orkestraciji autonomnih agenata.'
+          year: '2024 - 2026',
+          title: 'Google Certified AI Developer, Cloud Developer & Python Automation',
+          org: 'Google Cloud / Google Developers / Coursera',
+          detail:
+            'Sertifikovana ekspertiza za razvoj AI agenata (Gemini API), projektovanje skalabilne Google Cloud infrastrukture i Python automatizaciju sistema.'
         },
         {
-          org: 'Google / Coursera Professional Certificate',
-          title: 'Google IT Automation with Python',
-          year: '2024',
-          desc: 'Profesionalna akreditacija za Python automatizaciju složenih sistema, obradu podataka i upravljanje infrastrukturom.'
+          year: '2023 - Danas',
+          title: 'Samostalni AI, Full-Stack i Security Inženjer',
+          org: 'Arhitektura softverskih sistema i R&D · Nova Pazova',
+          detail:
+            'Kompletan razvoj produkcionih veb i mobilnih ekosistema (ŠtaKlopati, Berza Plastičara Srbije), bezbednosna testiranja i istraživački rad na dubokoj AI korelaciji podataka.'
+        },
+        {
+          year: '2023 - 2024',
+          title: 'Šef proizvodnje i optimizacije procesa (Head of Production)',
+          org: '100-PLAST · Nova Pazova',
+          detail:
+            'Rukovođenje pogonom za industrijsku ekstruziju polimera, hidrauličnim presama i preradom regranulata, kalibracija termodinamičkih parametara mašina i digitalizacija praćenja učinka.'
+        },
+        {
+          year: '2021 - 2023',
+          title: 'Rukovodilac postrojenja za tretman industrijskih voda i laboratorijski tehničar',
+          org: 'ALUMIL YU INDUSTRY A.D. · Nova Pazova',
+          detail:
+            'Samostalno vođenje hemijsko-fizičkog postrojenja (WWTP), automatizovanih dozirnih sistema i laboratorijskih ispitivanja u skladu sa strogim industrijskim i ekološkim standardima.'
         }
       ],
-      googleBadgesBox: {
-        tag: 'GOOGLE BUILDERS HUB • PREMIUM TIER VERIFIED',
-        title: '11 Zvaničnih Google Developer & AI Bedževa',
-        desc: 'Aktivni član najvišeg (Premium Tier) nivoa Google Developer Programa sa verifikovanim bedževima za razvoj Gemini AI agenata, Google Cloud inovacije i Android Studio inženjering:',
-        items: [
-          'Google Developer Program — Premium Tier (Dec 2026)',
-          'Gemini Agent Ready (Feb 2026)',
-          'Innovators Intermediate AI Skills Quest',
-          'Google Cloud Innovator',
-          'Project IDX User',
-          'Cloud Shell in Cloud Documentation',
-          'Android Studio — Rabbit Releases (Okt 2026)',
-          'Android Studio User',
-          'Chrome DevTools User',
-          'Joined Google Developer Program',
-          'Google Developer Learning (Tier 3)'
-        ]
-      },
-      experienceTitle: 'Profesionalni i Industrijski Put',
-      experience: [
-        {
-          period: '2023 – Danas',
-          role: 'Lead AI, Full-Stack & Security Systems Architect',
-          company: 'Samostalni R&D i Softverski Inženjering • Nova Pazova',
-          desc: 'Arhitektura i razvoj kompletnih produkcionih web/mobilnih platformi (ŠtaKlopati, Berza Plastičara Srbije), razvoj AI agenata, bezbednosna revizija sistema i fundamentalno istraživanje AI korelacije podataka.'
-        },
-        {
-          period: '2023 – 2024',
-          role: 'Šef Proizvodnje i Optimizacije Procesa (Head of Production)',
-          company: '100-PLAST • Nova Pazova',
-          desc: 'Rukovođenje industrijskim pogonom za ekstruziju polimera, hidrauličnim presama i linijama regranulata; kalibracija termodinamičkih parametara i digitalizacija praćenja proizvodnog učinka.'
-        },
-        {
-          period: '2021 – 2023',
-          role: 'Rukovodilac Postrojenja (WWTP) i Laboratorijski Tehničar',
-          company: 'ALUMIL YU INDUSTRY A.D. • Nova Pazova',
-          desc: 'Samostalno vođenje industrijskog postrojenja za hemijsko-fizički tretman voda, laboratorijske analize, precizno doziranje i tehničko izveštavanje uprave u skladu sa najvišim industrijskim standardima.'
-        }
+      badgesTitle: 'Google Builders Hub (Premium Tier) - 11 verifikovanih bedževa',
+      badgesDesc:
+        'Aktivni član Premium Tier nivoa Google Developer Programa sa potvrđenim praktičnim bedževima za razvoj Gemini AI agenata, Google Cloud inovacije i Android inženjering.',
+      badgesList: [
+        'Google Developer Program Premium Tier (Dec 2026)',
+        'Gemini Agent Ready (Feb 2026)',
+        'Innovators Intermediate AI Skills Quest',
+        'Google Cloud Innovator',
+        'Project IDX User',
+        'Cloud Shell in Cloud Documentation',
+        'Android Studio Rabbit Releases (Okt 2026)',
+        'Android Studio User',
+        'Chrome DevTools User',
+        'Joined Google Developer Program',
+        'Google Developer Learning (Tier 3)'
       ]
     },
     contact: {
-      eyebrow: 'DIREKTNA KOMUNIKACIJA ZA STRATEŠKU SARADNJU',
-      title: 'Otvoren za Sastanak i Dugoročnu R&D Saradnju',
-      desc: 'Ukoliko gradite pionirske sisteme u oblasti veštačke inteligencije, autonomne logistike, vazduhoplovnog R&D-a ili nacionalnih digitalnih platformi — stojim na raspolaganju za direktan sastanak i prezentaciju projekata uživo.',
-      emailLabel: 'Direktan Email',
-      phoneLabel: 'Direktan Telefon / WhatsApp / Viber',
-      locationLabel: 'Baza',
-      locationValue: 'Nova Pazova, Srbija (15 min od Beograda / Šimanovaca)',
-      footerNote: '© 2026 Dušan Balešević • AI Systems & Security Architect • Teslijanski R&D'
+      index: '04 / DIREKTAN KONTAKT',
+      heading: 'Razgovor i dugoročna saradnja',
+      text: 'Otvoren sam za sastanak povodom dugoročne inženjerske i R&D saradnje, ulaska u razvojni tim ili zajedničke realizacije opisanih komercijalnih i istraživačkih projekata.',
+      emailLabel: 'Elektronska pošta',
+      phoneLabel: 'Telefon / WhatsApp / Viber',
+      locationLabel: 'Lokacija',
+      locationVal: 'Nova Pazova, Srbija',
+      copy: '© 2026 Dušan Balešević. Sva prava zadržana.'
     }
   },
   en: {
     meta: {
-      title: 'Dušan Balešević | AI Systems & Security Architect • R&D Innovator',
+      title: 'Dušan Balešević | AI & Security Systems Engineer, R&D',
       description:
-        'Official engineering and R&D portfolio of Dušan Balešević. AI systems architecture, deep data correlation, cybersecurity (Meta Whitehat Hall of Fame), Nikola Tesla heritage research, and pioneering platforms.'
+        'Engineering portfolio and R&D work of Dušan Balešević. Artificial intelligence, deep data correlation, cybersecurity (Meta Whitehat Hall of Fame), Teslian systems thinking, and production software platforms.'
     },
     nav: {
-      about: 'Profile',
-      tesla: 'Tesla & AI R&D',
-      ventures: 'Pioneering Systems',
-      credentials: 'Credentials & Track Record',
+      research: 'Research & R&D',
+      projects: 'Systems & Projects',
+      track: 'Credentials & Career',
       contact: 'Contact'
     },
     hero: {
-      badge: 'AI ENGINEER • R&D INNOVATOR • TESLIAN RESEARCHER',
+      status: 'Available for strategic R&D collaboration',
       location: 'Nova Pazova, Serbia',
       name: 'Dušan Balešević',
-      rolePrimary: 'AI Systems & Security Architect',
-      roleSecondary: 'Nikola Tesla Heritage Researcher & Deep-Tech Builder',
-      summary:
-        'Architecting production software ecosystems, high-dimensional AI data correlation engines, and resilient security protocols. Officially inducted into the Meta (Facebook / WhatsApp) Whitehat Hall of Fame and Google Certified AI & Cloud Engineer — driven by Teslian engineering principles to build category-defining technologies.',
-      ctaPrimary: 'Schedule a Meeting',
-      ctaSecondary: 'Explore AI R&D & Systems',
-      portraitCaption: 'Dušan Balešević — Lead AI & Security Systems Architect',
-      stats: [
-        { value: 'Meta Whitehat', label: 'Hall of Fame (WhatsApp 2FA)' },
-        { value: '11× Google Hub', label: 'Premium Tier & Gemini Agent Ready' },
-        { value: 'Full-Stack + R&D', label: 'From Hardware & Lab to Production' },
-        { value: 'Teslian Ethos', label: 'Systemic Resonance & Innovation' }
+      title: 'AI & Security Engineer. Complex systems builder and Nikola Tesla heritage researcher.',
+      lead: 'I design production software platforms, high-dimensional AI data correlation architectures, and resilient communication security protocols. Officially inducted into the Meta (Facebook / WhatsApp) Whitehat Hall of Fame and Google Certified in AI and Cloud engineering.',
+      ctaContact: 'Schedule a meeting',
+      ctaProjects: 'View systems',
+      captionRole: 'AI & Software Systems Engineer',
+      captionLoc: 'Nova Pazova, Serbia (15 min from Belgrade)',
+      metrics: [
+        { k: 'Cybersecurity', v: 'Meta Whitehat Hall of Fame (2024)' },
+        { k: 'Google Ecosystem', v: 'Developer Program Premium Tier (11 badges)' },
+        { k: 'Production Stack', v: 'Web, Native Android (Kotlin/Flutter) & Cloud' },
+        { k: 'Research Focus', v: 'Teslian Principles & AI Data Correlation' }
       ]
     },
-    teslaSection: {
-      eyebrow: 'SCIENTIFIC VISION & DEEP-TECH R&D',
-      title: 'Teslian Engineering Philosophy & High-Impact AI Research',
-      subtitle:
-        'True technological breakthroughs emerge at the intersection of fundamental natural laws, unconventional systems thinking, and advanced artificial intelligence.',
-      manifestoTitle: 'Dedication to Nikola Tesla’s Legacy & Methodology',
-      manifestoText:
-        'As a dedicated Teslian and researcher of Nikola Tesla’s work, I approach complex engineering problems through systemic harmony, energy-information efficiency, frequency patterns, and deep causal relationships. Rather than replicating standard software templates, my work focuses on creating original technologies capable of global pioneering leadership.',
-      pillars: [
+    rd: {
+      index: '01 / RESEARCH & ENGINEERING PHILOSOPHY',
+      heading: 'Teslian systems engineering and deep-tech AI R&D',
+      intro1:
+        'As a dedicated Teslian and long-term researcher of Nikola Tesla’s scientific work, I approach technical challenges by examining the complete system: causal relationships, resonance, and energy-information efficiency rather than copying conventional templates.',
+      intro2:
+        'Alongside commercial platforms built from scratch to production, my R&D work connects physical and industrial processes, defensive cybersecurity, and advanced AI architectures.',
+      items: [
         {
-          tag: 'FUNDAMENTAL AI R&D • HIGH-COMPUTE',
-          title: 'High-Dimensional AI Data Correlation Engine',
-          desc: 'Developing an advanced AI methodology for uncovering deep, hidden correlation laws across massive heterogeneous datasets. The underlying hypothesis and system architecture require dedicated high-performance AI compute (HPC / GPU clusters) for full-scale experimental proof — carrying the potential for world-class fundamental scientific discovery.',
-          note: 'Status: Core conceptual & algorithmic framework established • Presented exclusively in person to strategic R&D partners.'
+          code: 'R&D-01',
+          area: 'High-dimensional data science',
+          title: 'Deep data correlation via AI systems',
+          body: 'Developed an original methodology and AI architecture aimed at discovering hidden correlation laws across large, heterogeneous datasets. Full-scale experimental verification requires dedicated high-performance AI compute (HPC / GPU infrastructure). If experimentally confirmed at scale, the hypothesis carries the potential for fundamental scientific discovery of the highest international (Nobel-tier) impact.',
+          spec: 'Status: Algorithmic and theoretical foundation established. Architecture presented exclusively in person.'
         },
         {
-          tag: 'AUTONOMOUS SYSTEMS & COMMS SECURITY',
-          title: 'AI Cybersecurity & Multi-Agent Orchestration',
-          desc: 'Engineering closed-loop multi-agent AI orchestrators, deterministic validation pipelines, and resilient authentication/telemetry protection — backed by proven vulnerability discovery in global infrastructure (Meta / WhatsApp 2FA protocols).',
-          note: 'Applications: Aerospace R&D systems, autonomous drone logistics, enterprise AI infrastructure.'
+          code: 'R&D-02',
+          area: 'Defensive cyber R&D & autonomous agents',
+          title: 'Protocol security, telemetry protection, and multi-agent AI',
+          body: 'Engineering closed-loop multi-agent AI systems with deterministic validation, paired with deep authentication and communication protocol auditing. Validated internationally through discovering a critical Two-Factor Authentication (2FA) bypass flaw in WhatsApp.',
+          spec: 'Scope: Aerospace and autonomous systems, critical infrastructure protection, enterprise R&D.'
         },
         {
-          tag: 'CYBER THREAT INTELLIGENCE & OSINT',
-          title: 'Deep Web & Dark Web Research',
-          desc: 'Specialized research and analytical tooling for mapping Deep Web and Dark Web intelligence sources, early corporate/infrastructure credential exposure detection (Data Breach Forensics), and proactive cyber-threat tracking.',
-          note: 'Focus: Ethical defensive R&D, critical infrastructure protection, and deep OSINT forensics.'
+          code: 'R&D-03',
+          area: 'Threat Intelligence & OSINT forensics',
+          title: 'Deep Web and Dark Web research',
+          body: 'Research and development of analytical tooling for monitoring Deep Web and Dark Web sources, correlating compromised databases, auditing credential exposure, and providing early cyber-threat intelligence.',
+          spec: 'Methodology: Ethical defensive security research, data breach forensics, and proactive system defense.'
         }
       ]
     },
-    ventures: {
-      eyebrow: 'PRODUCTION ECOSYSTEMS & CATEGORY MONOPOLIES',
-      title: 'Pioneering Platforms & Industrial Engineering',
-      subtitle:
-        'Bridging full-cycle software architecture (Next.js, Native Android Kotlin, Cloud) with hands-on industrial manufacturing and physical systems leadership.',
-      featured: {
-        badge: 'FLAGSHIP VENTURE • PIONEERING GLOBAL MODEL',
-        title: 'ŠtaKlopati — National Gastronomy Network & Future Drone Hub Infrastructure',
-        desc: 'A production-verified digital ecosystem (live Android app on Google Play Store v5.0, web platform, local streaming radio, and city community) engineered in two strategic phases to establish an unprecedented market monopoly:',
-        phase1Title: 'Phase 1: Full National Digital Coverage (90–99% Market Reach)',
-        phase1Desc:
-          '100% free onboarding for restaurants across all cities without 30% order commissions and with zero courier fleet overhead. Monetized via sponsored placements, local B2B banners, radio retention, and a viral barter loop.',
-        phase2Title: 'Phase 2: Centralized ŠtaKlopati Food Hubs & Rooftop Cargo Drone Terminals',
-        phase2Desc:
-          'Consolidating city fast-food kitchens into dedicated ŠtaKlopati Hubs equipped with rooftop charging and launch terminals for autonomous cargo drones. Dispatching from a single centralized point per city solves the core economic bottleneck of urban aerial food delivery worldwide.',
-        stack: ['Android (Google Play v5.0)', 'Next.js / Web', 'Supabase PostgreSQL', 'AI Menu Agents', 'Streaming Radio', 'Drone Hub R&D'],
-        primaryLink: '/staklopati/',
-        primaryLinkText: 'Open ŠtaKlopati Partner Hub'
-      },
-      others: [
+    systems: {
+      index: '02 / ENGINEERED SYSTEMS & PLATFORMS',
+      heading: 'Production platforms and pioneering market models',
+      featuredTag: 'FLAGSHIP COMMERCIAL & LOGISTICS PLATFORM',
+      featuredTitle: 'ŠtaKlopati: National gastronomy network & centralized Drone Hub architecture',
+      featuredDesc:
+        'A production digital platform (live Android app on Google Play Store v5.0, web portal, local streaming radio, and city network) structured in two stages to build a category monopoly not yet executed anywhere globally:',
+      stage1Label: 'STAGE 1 / CURRENT',
+      stage1Title: 'Digital coverage of 90 to 99% of restaurants across Serbia',
+      stage1Text:
+        '100% free onboarding for restaurants across all cities without 30% order commissions and with zero courier fleet costs. Revenue is generated via sponsored placements, city-targeted B2B banners, high-retention streaming radio, and a viral barter loop.',
+      stage2Label: 'STAGE 2 / LOGISTICS MONOPOLY',
+      stage2Title: 'Local ŠtaKlopati Hubs with rooftop cargo drone terminals',
+      stage2Text:
+        'Once national digital adoption is established, dedicated local ŠtaKlopati Hubs consolidate a city’s primary fast-food kitchens into a single facility. Ground couriers dispatch from one central point first, while the rooftop operates as a centralized charging and launch terminal for cargo drones, solving the core bottleneck of urban aerial food delivery.',
+      featuredStack: 'Android (Google Play v5.0) · Next.js · Supabase PostgreSQL · AI Menu Processing · Streaming Radio',
+      featuredBtn: 'Open ŠtaKlopati Partner Hub',
+      featuredHref: '/staklopati/',
+      tableHeading: 'Other engineered production systems',
+      otherProjects: [
         {
-          type: 'B2B INDUSTRIAL PLATFORM',
-          title: 'Serbian Plastics Exchange (Berza Plastičara)',
-          desc: 'Specialized B2B marketplace for the polymer manufacturing, recycling, and industrial machinery sector. Combines a Native Android Kotlin (Jetpack Compose) app with an ultra-fast Zero-Bloat PWA (<55 KB).',
-          stack: ['Kotlin', 'Jetpack Compose', 'Firebase Firestore', 'Zero-Bloat PWA'],
-          link: 'https://github.com/MrHouse111',
-          linkText: 'GitHub Repositories'
+          name: 'Serbian Plastics Exchange (Berza Plastičara)',
+          domain: 'B2B industrial marketplace',
+          desc: 'Specialized digital exchange for polymer raw materials, regranulates, and machinery in Serbia, combining a Native Android app with an ultra-fast Zero-Bloat PWA (<55 KB).',
+          tech: 'Kotlin · Jetpack Compose · Firebase · PWA',
+          url: 'https://github.com/MrHouse111'
         },
         {
-          type: 'MECHANICAL AUTOMATION & CAD',
-          title: 'Parametric Industrial Extrusion Line CAD Suite',
-          desc: 'Python engineering suite generating automated calculations and 2D/3D technical schematics for industrial LDPE extruders — combining real factory floor management with software automation.',
-          stack: ['Python', 'Parametric CAD', 'Polymer Thermodynamics', 'Industrial Automation'],
-          link: 'https://github.com/MrHouse111',
-          linkText: 'Technical Overview'
+          name: 'Parametric Extrusion Line CAD Automation',
+          domain: 'Mechanical & software engineering',
+          desc: 'Python engineering package for automated calculations and parametric 2D/3D technical schematics of industrial LDPE extrusion lines, built on hands-on factory production leadership.',
+          tech: 'Python · Parametric CAD · Polymer Processes',
+          url: 'https://github.com/MrHouse111'
         },
         {
-          type: 'DEEP / DARK WEB RESEARCH & OSINT',
-          title: 'Threat Intelligence & Breach Exposure Systems',
-          desc: 'Custom OSINT and cyber-intelligence research tools engineered for correlating compromised datasets, auditing credential exposure, and monitoring emerging security threats across Deep Web and Dark Web environments.',
-          stack: ['Deep & Dark Web OSINT', 'Threat Intelligence', 'Data Forensics', 'AppSec'],
-          link: 'https://github.com/MrHouse111',
-          linkText: 'Security R&D'
+          name: 'OSINT & Breach Exposure Analytics',
+          domain: 'Cybersecurity & Deep/Dark Web',
+          desc: 'Internal research toolset for automated credential exposure auditing, leaked dataset correlation, and organizational digital footprint assessment.',
+          tech: 'Python · OSINT · REST API · Security Auditing',
+          url: 'https://github.com/MrHouse111'
         }
       ]
     },
-    credentials: {
-      eyebrow: 'VERIFIED ACCREDITATIONS & TRACK RECORD',
-      title: 'International Recognition & Industrial Leadership',
-      awardsTitle: 'Official Honours & Certifications',
-      awards: [
+    track: {
+      index: '03 / ACCREDITATIONS, GOOGLE DEVELOPER PROGRAM & CAREER',
+      heading: 'Verified recognition and industrial track record',
+      timeline: [
         {
-          org: 'Meta / Facebook Security (Whitehat Hall of Fame)',
-          title: 'Critical WhatsApp 2FA Bypass Vulnerability Discovery',
           year: '2024',
-          desc: 'Independently uncovered and responsibly disclosed a critical authentication logic flaw bypassing Two-Factor Authentication on WhatsApp. Verified, patched, and awarded by the Meta Security Team.'
+          title: 'Meta / Facebook Whitehat Security Hall of Fame',
+          org: 'Meta Platforms Security Team (WhatsApp Bug Bounty)',
+          detail:
+            'Independently discovered and responsibly disclosed a critical authentication flaw enabling Two-Factor Authentication (2FA) bypass on WhatsApp. Verified, patched, and awarded by Meta.'
         },
         {
-          org: 'Google Certified',
-          title: 'Google AI Developer & Google Cloud Developer',
-          year: 'Active',
-          desc: 'Certified proficiency in scalable Google Cloud architecture, multimodal LLM integration (Gemini API), and production AI agent workflows.'
+          year: '2024 - 2026',
+          title: 'Google Certified AI Developer, Cloud Developer & Python Automation',
+          org: 'Google Cloud / Google Developers / Coursera',
+          detail:
+            'Certified proficiency in building AI agent workflows (Gemini API), scalable Google Cloud infrastructure, and Python systems automation.'
         },
         {
-          org: 'Google / Coursera Professional Certificate',
-          title: 'Google IT Automation with Python',
-          year: '2024',
-          desc: 'Professional credential covering Python systems automation, data pipelines, and infrastructure management.'
+          year: '2023 - Present',
+          title: 'Independent AI, Full-Stack & Security Systems Engineer',
+          org: 'Software Architecture & R&D · Nova Pazova',
+          detail:
+            'End-to-end engineering of web and mobile platforms (ŠtaKlopati, Serbian Plastics Exchange), application security assessments, and R&D in high-dimensional AI data correlation.'
+        },
+        {
+          year: '2023 - 2024',
+          title: 'Head of Production & Process Optimization',
+          org: '100-PLAST · Nova Pazova',
+          detail:
+            'Managed industrial polymer extrusion lines, hydraulic presses, and regranulate processing; calibrated thermodynamic machine parameters and digitized yield tracking.'
+        },
+        {
+          year: '2021 - 2023',
+          title: 'Wastewater Treatment Plant Manager & Laboratory Technician',
+          org: 'ALUMIL YU INDUSTRY A.D. · Nova Pazova',
+          detail:
+            'Autonomously operated industrial chemical-physical water treatment infrastructure (WWTP), automated dosing systems, and laboratory quality diagnostics.'
         }
       ],
-      googleBadgesBox: {
-        tag: 'GOOGLE BUILDERS HUB • PREMIUM TIER VERIFIED',
-        title: '11 Official Google Developer & AI Badges',
-        desc: 'Verified Premium Tier member of the Google Developer Program with official badges spanning Gemini AI Agent readiness, Google Cloud Innovation, and modern Android engineering:',
-        items: [
-          'Google Developer Program — Premium Tier (Dec 2026)',
-          'Gemini Agent Ready (Feb 2026)',
-          'Innovators Intermediate AI Skills Quest',
-          'Google Cloud Innovator',
-          'Project IDX User',
-          'Cloud Shell in Cloud Documentation',
-          'Android Studio — Rabbit Releases (Oct 2026)',
-          'Android Studio User',
-          'Chrome DevTools User',
-          'Joined Google Developer Program',
-          'Google Developer Learning (Tier 3)'
-        ]
-      },
-      experienceTitle: 'Engineering & Industrial Career',
-      experience: [
-        {
-          period: '2023 – Present',
-          role: 'Lead AI, Full-Stack & Security Systems Architect',
-          company: 'Independent R&D & Systems Engineering • Nova Pazova',
-          desc: 'Architecting end-to-end web and mobile platforms (ŠtaKlopati, Serbian Plastics Exchange), multi-agent AI workflows, security audits, and deep data correlation R&D.'
-        },
-        {
-          period: '2023 – 2024',
-          role: 'Head of Production & Process Optimization',
-          company: '100-PLAST • Nova Pazova',
-          desc: 'Directed industrial polymer extrusion lines, hydraulic presses, and thermodynamic calibration while digitizing production yield tracking.'
-        },
-        {
-          period: '2021 – 2023',
-          role: 'WWTP Plant Manager & Laboratory Technician',
-          company: 'ALUMIL YU INDUSTRY A.D. • Nova Pazova',
-          desc: 'Managed industrial chemical-physical water treatment infrastructure, laboratory diagnostics, automated dosing systems, and executive compliance reporting.'
-        }
+      badgesTitle: 'Google Builders Hub (Premium Tier) - 11 verified badges',
+      badgesDesc:
+        'Active Premium Tier member of the Google Developer Program with verified badges across Gemini AI agent engineering, Google Cloud innovation, and Android development.',
+      badgesList: [
+        'Google Developer Program Premium Tier (Dec 2026)',
+        'Gemini Agent Ready (Feb 2026)',
+        'Innovators Intermediate AI Skills Quest',
+        'Google Cloud Innovator',
+        'Project IDX User',
+        'Cloud Shell in Cloud Documentation',
+        'Android Studio Rabbit Releases (Oct 2026)',
+        'Android Studio User',
+        'Chrome DevTools User',
+        'Joined Google Developer Program',
+        'Google Developer Learning (Tier 3)'
       ]
     },
     contact: {
-      eyebrow: 'DIRECT EXECUTIVE & R&D CONTACT',
-      title: 'Available for a Meeting & Long-Term R&D Collaboration',
-      desc: 'Whether exploring pioneering AI research, autonomous aerial logistics, or long-term engineering collaboration within an ambitious R&D team — feel free to reach out directly to schedule a meeting.',
-      emailLabel: 'Direct Email',
-      phoneLabel: 'Direct Phone / WhatsApp / Viber',
-      locationLabel: 'Base',
-      locationValue: 'Nova Pazova, Serbia (15 min from Belgrade / Šimanovci)',
-      footerNote: '© 2026 Dušan Balešević • AI Systems & Security Architect • Teslian R&D'
+      index: '04 / DIRECT CONTACT',
+      heading: 'Meetings and long-term collaboration',
+      text: 'Available for a direct meeting regarding long-term engineering and R&D collaboration, joining an R&D team, or joint execution of the commercial and research projects presented above.',
+      emailLabel: 'Email',
+      phoneLabel: 'Phone / WhatsApp / Viber',
+      locationLabel: 'Location',
+      locationVal: 'Nova Pazova, Serbia',
+      copy: '© 2026 Dušan Balešević. All rights reserved.'
     }
   }
 };
 
 export default function Home() {
   const [lang, setLang] = useState('sr');
-  const [menuOpen, setMenuOpen] = useState(false);
-  const t = CONTENT[lang];
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const t = DATA[lang];
 
   return (
     <>
@@ -401,8 +365,7 @@ export default function Home() {
         <title>{t.meta.title}</title>
         <meta name="description" content={t.meta.description} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#06080D" />
-        <meta name="color-scheme" content="dark" />
+        <meta name="theme-color" content="#0A0C10" />
         <meta property="og:title" content={t.meta.title} />
         <meta property="og:description" content={t.meta.description} />
         <meta property="og:image" content="/dusan-balesevic.jpg" />
@@ -410,455 +373,360 @@ export default function Home() {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
           rel="stylesheet"
         />
       </Head>
 
-      <div className="min-h-screen bg-obsidian bg-architect-grid text-slate-200 selection:bg-sky-400 selection:text-slate-950 relative overflow-x-hidden">
-        {/* Suptilni ambijentalni R&D svetlosni akcenti */}
-        <div className="pointer-events-none fixed -top-40 right-0 h-[520px] w-[520px] rounded-full bg-sky-500/[0.07] blur-[140px]" />
-        <div className="pointer-events-none fixed top-[40%] -left-40 h-[480px] w-[480px] rounded-full bg-amber-500/[0.05] blur-[150px]" />
-
-        {/* HEADER / NAVIGATION */}
-        <header className="sticky top-0 z-50 border-b border-white/[0.07] bg-[#06080D]/85 backdrop-blur-xl">
-          <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-            <a href="#top" className="flex items-center gap-3.5 group">
-              <img
-                src="/dusan-balesevic.jpg"
-                alt="Dušan Balešević"
-                width={40}
-                height={40}
-                className="h-10 w-10 rounded-full object-cover ring-2 ring-sky-400/40 group-hover:ring-sky-400 transition"
-              />
-              <div className="leading-tight">
-                <span className="block text-base font-extrabold tracking-tight text-white">
-                  DUŠAN BALEŠEVIĆ
-                </span>
-                <span className="block font-mono text-[11px] text-sky-400">
-                  AI &amp; R&amp;D Systems Architect
-                </span>
-              </div>
+      <div className="min-h-screen bg-graphite text-slate-200 selection:bg-sky-400 selection:text-slate-950">
+        {/* TOP NAVIGATION BAR */}
+        <header className="sticky top-0 z-50 border-b border-line bg-graphite/95 backdrop-blur-md">
+          <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+            <a href="#top" className="flex items-center gap-3">
+              <span className="text-sm font-bold tracking-tight text-white">
+                DUŠAN BALEŠEVIĆ
+              </span>
+              <span className="hidden sm:inline text-slate-600">/</span>
+              <span className="hidden sm:inline font-mono text-xs text-slate-400">
+                AI &amp; Security Systems
+              </span>
             </a>
 
-            <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-              <a href="#top" className="hover:text-white transition-colors">{t.nav.about}</a>
-              <a href="#tesla-rd" className="hover:text-amber-400 transition-colors">{t.nav.tesla}</a>
-              <a href="#ventures" className="hover:text-sky-400 transition-colors">{t.nav.ventures}</a>
-              <a href="#credentials" className="hover:text-white transition-colors">{t.nav.credentials}</a>
+            <nav className="hidden md:flex items-center gap-7 text-[13px] font-medium text-slate-300">
+              <a href="#rd" className="hover:text-white transition-colors">{t.nav.research}</a>
+              <a href="#projects" className="hover:text-white transition-colors">{t.nav.projects}</a>
+              <a href="#track" className="hover:text-white transition-colors">{t.nav.track}</a>
               <a href="#contact" className="hover:text-white transition-colors">{t.nav.contact}</a>
             </nav>
 
             <div className="hidden md:flex items-center gap-3">
               <button
                 type="button"
-                onClick={() => setLang((prev) => (prev === 'sr' ? 'en' : 'sr'))}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2 font-mono text-xs font-semibold text-slate-300 hover:border-white/25 hover:text-white transition cursor-pointer"
+                onClick={() => setLang((p) => (p === 'sr' ? 'en' : 'sr'))}
+                className="rounded-md border border-line bg-panel px-2.5 py-1.5 font-mono text-xs text-slate-300 hover:border-slate-600 hover:text-white transition cursor-pointer"
               >
-                <Globe className="h-3.5 w-3.5 text-sky-400" />
-                {lang === 'sr' ? 'SRB / ENG' : 'ENG / SRB'}
+                {lang === 'sr' ? 'SR | EN' : 'EN | SR'}
               </button>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-4 py-2 text-xs font-bold uppercase tracking-wider text-slate-950 hover:bg-sky-400 transition shadow-lg shadow-sky-500/20"
+                className="rounded-md bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-950 hover:bg-slate-200 transition"
               >
-                {t.hero.ctaPrimary}
+                {t.hero.ctaContact}
               </a>
             </div>
 
             <div className="flex items-center gap-2 md:hidden">
               <button
                 type="button"
-                onClick={() => setLang((prev) => (prev === 'sr' ? 'en' : 'sr'))}
-                className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1.5 font-mono text-xs text-slate-200"
+                onClick={() => setLang((p) => (p === 'sr' ? 'en' : 'sr'))}
+                className="rounded border border-line bg-panel px-2 py-1 font-mono text-xs text-slate-300"
               >
                 {lang.toUpperCase()}
               </button>
               <button
                 type="button"
-                onClick={() => setMenuOpen((prev) => !prev)}
-                className="rounded-lg p-2 text-slate-300 hover:text-white"
-                aria-label="Toggle Menu"
+                onClick={() => setMobileOpen((p) => !p)}
+                className="p-1.5 text-slate-300 hover:text-white"
+                aria-label="Menu"
               >
-                {menuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+                {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
               </button>
             </div>
           </div>
 
-          {menuOpen ? (
-            <div className="border-t border-white/10 bg-[#080B12] px-4 py-5 space-y-3 md:hidden">
-              <a href="#top" onClick={() => setMenuOpen(false)} className="block py-2 text-sm font-semibold text-slate-200">{t.nav.about}</a>
-              <a href="#tesla-rd" onClick={() => setMenuOpen(false)} className="block py-2 text-sm font-semibold text-amber-400">{t.nav.tesla}</a>
-              <a href="#ventures" onClick={() => setMenuOpen(false)} className="block py-2 text-sm font-semibold text-sky-400">{t.nav.ventures}</a>
-              <a href="#credentials" onClick={() => setMenuOpen(false)} className="block py-2 text-sm font-semibold text-slate-200">{t.nav.credentials}</a>
-              <a href="#contact" onClick={() => setMenuOpen(false)} className="block rounded-xl bg-sky-500 px-4 py-2.5 text-center text-sm font-bold text-slate-950">{t.hero.ctaPrimary}</a>
+          {mobileOpen ? (
+            <div className="border-t border-line bg-panel px-4 py-4 space-y-2.5 md:hidden">
+              <a href="#rd" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.research}</a>
+              <a href="#projects" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.projects}</a>
+              <a href="#track" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.track}</a>
+              <a href="#contact" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm font-semibold text-sky-400">{t.nav.contact}</a>
             </div>
           ) : null}
         </header>
 
-        {/* HERO SEKCIJA SA VERODOSTOJNIM PORTRETOM */}
-        <section id="top" className="relative mx-auto max-w-7xl px-4 pt-14 pb-20 sm:px-6 lg:px-8 lg:pt-24 lg:pb-28">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
-            {/* Leva kolona: Tekst i pozicioniranje */}
-            <div className="lg:col-span-7">
-              <div className="mb-6 inline-flex flex-wrap items-center gap-2.5 rounded-full border border-amber-400/25 bg-amber-400/[0.07] px-4 py-1.5">
-                <Activity className="h-3.5 w-3.5 text-amber-400" />
-                <span className="font-mono text-xs font-bold tracking-wider text-amber-300">
-                  {t.hero.badge}
+        {/* HERO SECTION */}
+        <section id="top" className="mx-auto max-w-6xl px-4 pt-12 pb-16 sm:px-6 lg:pt-20 lg:pb-20">
+          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-7 lg:pt-2">
+              <div className="mb-5 flex flex-wrap items-center gap-3 text-xs text-slate-400">
+                <span className="inline-flex items-center gap-2 font-medium text-slate-200">
+                  <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                  {t.hero.status}
                 </span>
-                <span className="text-slate-600">•</span>
-                <span className="text-xs font-medium text-slate-300">{t.hero.location}</span>
+                <span className="text-slate-600">/</span>
+                <span className="font-mono">{t.hero.location}</span>
               </div>
 
-              <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-7xl leading-[1.08]">
+              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[54px] leading-[1.1]">
                 {t.hero.name}
               </h1>
 
-              <p className="mt-4 text-xl font-bold text-sky-400 sm:text-2xl">
-                {t.hero.rolePrimary}
-              </p>
-              <p className="mt-1 text-base font-medium text-amber-300/90 sm:text-lg">
-                {t.hero.roleSecondary}
+              <p className="mt-4 text-lg font-medium text-sky-400 sm:text-xl leading-snug max-w-2xl">
+                {t.hero.title}
               </p>
 
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-                {t.hero.summary}
+              <p className="mt-5 text-[15px] leading-7 text-slate-300 sm:text-base max-w-2xl">
+                {t.hero.lead}
               </p>
 
-              <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+              <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a
                   href="#contact"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl bg-sky-500 px-7 py-4 text-sm font-extrabold uppercase tracking-wider text-slate-950 hover:bg-sky-400 transition shadow-xl shadow-sky-500/20"
+                  className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-semibold text-slate-950 hover:bg-slate-200 transition"
                 >
-                  {t.hero.ctaPrimary}
-                  <ChevronRight className="h-4 w-4" />
+                  {t.hero.ctaContact}
+                  <ArrowRight className="h-4 w-4" />
                 </a>
                 <a
-                  href="#tesla-rd"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-7 py-4 text-sm font-bold text-white hover:border-amber-400/50 hover:bg-white/[0.06] transition"
+                  href="#projects"
+                  className="inline-flex items-center gap-2 rounded-md border border-line bg-panel px-5 py-3 text-sm font-medium text-slate-200 hover:border-slate-600 hover:text-white transition"
                 >
-                  {t.hero.ctaSecondary}
+                  {t.hero.ctaProjects}
                 </a>
                 <a
                   href="https://www.linkedin.com/in/mrhouse111/"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-sky-500/30 bg-sky-500/10 px-5 py-4 text-sm font-bold text-sky-300 hover:bg-sky-500/20 transition"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-line px-4 py-3 text-sm font-medium text-slate-300 hover:border-slate-600 hover:text-white transition"
                 >
-                  <Linkedin className="h-4 w-4" /> LinkedIn
+                  LinkedIn <ArrowUpRight className="h-4 w-4 text-slate-400" />
                 </a>
               </div>
             </div>
 
-            {/* Desna kolona: Executive Portret Dušana Baleševića */}
+            {/* Čist inženjerski portret bez neonskog blur šarenila */}
             <div className="lg:col-span-5">
-              <div className="relative mx-auto max-w-md">
-                <div className="absolute -inset-1.5 rounded-3xl bg-gradient-to-tr from-sky-500/30 via-amber-400/20 to-emerald-500/30 blur-xl opacity-70" />
-                <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-surface shadow-2xl">
+              <div className="mx-auto max-w-sm lg:ml-auto lg:mr-0">
+                <div className="overflow-hidden rounded-lg border border-line bg-panel">
                   <img
                     src="/dusan-balesevic.jpg"
-                    alt="Dušan Balešević — AI Systems & Security Architect"
-                    width={640}
-                    height={640}
+                    alt="Dušan Balešević"
+                    width={520}
+                    height={520}
                     {...{ fetchpriority: 'high' }}
                     decoding="async"
-                    className="aspect-square w-full object-cover object-center"
+                    className="aspect-[5/5] w-full object-cover object-center"
                   />
-                  <div className="border-t border-white/10 bg-[#0A0E17]/95 px-6 py-4 backdrop-blur-md">
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <p className="text-sm font-bold text-white">Dušan Balešević</p>
-                        <p className="font-mono text-xs text-slate-400">Meta Whitehat • Google Certified AI</p>
-                      </div>
-                      <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-semibold text-emerald-400">
-                        <span className="h-2 w-2 rounded-full bg-emerald-400" />
-                        VERIFIED
-                      </span>
+                  <div className="border-t border-line bg-[#0D1016] px-4 py-3 flex items-center justify-between">
+                    <div>
+                      <p className="text-xs font-semibold text-white">{t.hero.captionRole}</p>
+                      <p className="font-mono text-[11px] text-slate-400 mt-0.5">{t.hero.captionLoc}</p>
                     </div>
+                    <span className="font-mono text-[11px] text-sky-400">SRB</span>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* KREDIBILITET & KLJUČNE METRIKE (TRUST BAR) */}
-          <div className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {t.hero.stats.map((st, idx) => (
-              <div
-                key={idx}
-                className="rounded-2xl border border-white/[0.08] bg-surface/90 px-6 py-5 backdrop-blur-md"
-              >
-                <p className="font-mono text-lg font-extrabold text-white sm:text-xl">{st.value}</p>
-                <p className="mt-1 text-xs font-medium text-slate-400 sm:text-sm">{st.label}</p>
+          {/* Specifikaciona traka sa vertikalnim linijama umesto 4 AI kartice */}
+          <div className="mt-14 border-y border-line grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-line">
+            {t.hero.metrics.map((m, i) => (
+              <div key={i} className={`py-4 ${i === 0 ? 'sm:pr-5' : 'sm:px-5'}`}>
+                <p className="font-mono text-[11px] uppercase tracking-wider text-slate-400">{m.k}</p>
+                <p className="mt-1 text-sm font-semibold text-white">{m.v}</p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* SEKCIJA 2: TESLIJANSKA VIZIJA & DEEP-TECH AI R&D */}
-        <section id="tesla-rd" className="border-y border-white/[0.07] bg-[#080B13] py-24">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="max-w-3xl">
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-amber-400">
-                {t.teslaSection.eyebrow}
-              </p>
-              <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-                {t.teslaSection.title}
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-slate-400 sm:text-lg">
-                {t.teslaSection.subtitle}
-              </p>
-            </div>
-
-            {/* Teslijanski Manifest Kartica */}
-            <div className="mt-12 rounded-3xl border border-amber-400/25 bg-gradient-to-br from-amber-500/[0.07] via-surface to-surface p-8 sm:p-10">
-              <div className="flex flex-col gap-6 md:flex-row md:items-start">
-                <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl border border-amber-400/30 bg-amber-400/10 text-amber-300">
-                  <Activity className="h-7 w-7" />
-                </div>
-                <div>
-                  <h3 className="text-xl font-extrabold text-white sm:text-2xl">
-                    {t.teslaSection.manifestoTitle}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base max-w-4xl">
-                    {t.teslaSection.manifestoText}
-                  </p>
-                </div>
+        {/* SECTION 01: TESLIJANSKI PRISTUP & DEEP-TECH AI R&D (Asimetrični 4:8 Split) */}
+        <section id="rd" className="border-t border-line bg-[#0C0F15] py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+              <div className="lg:col-span-4">
+                <p className="font-mono text-xs text-sky-400">{t.rd.index}</p>
+                <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl leading-snug">
+                  {t.rd.heading}
+                </h2>
+                <p className="mt-4 text-sm leading-6 text-slate-300">
+                  {t.rd.intro1}
+                </p>
+                <p className="mt-3 text-sm leading-6 text-slate-400">
+                  {t.rd.intro2}
+                </p>
               </div>
-            </div>
 
-            {/* Tri R&D Stuba: Korelacija Podataka, AI Security & Deep/Dark Web Research */}
-            <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
-              {t.teslaSection.pillars.map((pillar, idx) => (
-                <div
-                  key={idx}
-                  className="flex flex-col justify-between rounded-3xl border border-white/10 bg-surface p-8 hover:border-sky-400/40 transition"
-                >
-                  <div>
-                    <div className="inline-flex items-center gap-2 rounded-lg border border-sky-400/25 bg-sky-400/10 px-3 py-1 font-mono text-[11px] font-bold text-sky-300">
-                      {idx === 0 ? <Database className="h-3.5 w-3.5" /> : idx === 1 ? <Lock className="h-3.5 w-3.5" /> : <Shield className="h-3.5 w-3.5" />}
-                      {pillar.tag}
+              <div className="lg:col-span-8 space-y-5">
+                {t.rd.items.map((item, idx) => (
+                  <div
+                    key={idx}
+                    className="rounded-lg border border-line bg-panel p-6 sm:p-7"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-3">
+                      <span className="font-mono text-xs text-slate-400">{item.area}</span>
+                      <span className="font-mono text-xs font-semibold text-sky-400">{item.code}</span>
                     </div>
-                    <h3 className="mt-5 text-2xl font-extrabold text-white">
-                      {pillar.title}
+                    <h3 className="mt-4 text-lg font-bold text-white sm:text-xl">
+                      {item.title}
                     </h3>
-                    <p className="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
-                      {pillar.desc}
+                    <p className="mt-2.5 text-sm leading-6 text-slate-300">
+                      {item.body}
+                    </p>
+                    <p className="mt-4 border-l-2 border-sky-400/60 pl-3 font-mono text-xs text-slate-400">
+                      {item.spec}
                     </p>
                   </div>
-
-                  <div className="mt-8 rounded-2xl border border-white/[0.07] bg-black/40 px-4 py-3.5">
-                    <p className="font-mono text-xs leading-relaxed text-amber-300/90">
-                      {pillar.note}
-                    </p>
-                  </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </section>
 
-        {/* SEKCIJA 3: PIONIRSKI PROJEKTI & TRŽIŠNI MONOPOLI */}
-        <section id="ventures" className="py-24">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="max-w-3xl">
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-sky-400">
-                {t.ventures.eyebrow}
-              </p>
-              <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-                {t.ventures.title}
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-slate-400 sm:text-lg">
-                {t.ventures.subtitle}
-              </p>
-            </div>
+        {/* SECTION 02: PRODUKCIONI SISTEMI I PROJEKTI */}
+        <section id="projects" className="border-t border-line py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <p className="font-mono text-xs text-sky-400">{t.systems.index}</p>
+            <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              {t.systems.heading}
+            </h2>
 
-            {/* Glavni Pionirski Projekat: ŠtaKlopati + Dron Habovi */}
-            <div className="mt-12 rounded-3xl border border-sky-400/30 bg-gradient-to-b from-sky-500/[0.07] to-surface p-8 sm:p-12">
-              <div className="flex flex-wrap items-center justify-between gap-4">
-                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-1.5 font-mono text-xs font-bold text-emerald-300">
-                  <Rocket className="h-3.5 w-3.5" />
-                  {t.ventures.featured.badge}
+            {/* Glavni projekat: ŠtaKlopati */}
+            <div className="mt-10 rounded-lg border border-line bg-panel p-6 sm:p-9">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-4">
+                <span className="font-mono text-xs font-semibold text-sky-400">
+                  {t.systems.featuredTag}
                 </span>
                 <span className="font-mono text-xs text-slate-400">
-                  Google Play Production v5.0 • Web &amp; R&amp;D Architecture
+                  {t.systems.featuredStack}
                 </span>
               </div>
 
-              <h3 className="mt-6 text-2xl font-extrabold text-white sm:text-4xl">
-                {t.ventures.featured.title}
+              <h3 className="mt-5 text-xl font-bold text-white sm:text-2xl">
+                {t.systems.featuredTitle}
               </h3>
-              <p className="mt-4 max-w-4xl text-base leading-relaxed text-slate-300">
-                {t.ventures.featured.desc}
+              <p className="mt-3 max-w-4xl text-sm leading-6 text-slate-300 sm:text-[15px]">
+                {t.systems.featuredDesc}
               </p>
 
-              <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-                <div className="rounded-2xl border border-white/10 bg-[#070A11] p-6">
-                  <p className="font-mono text-xs font-bold uppercase text-sky-400">01 // SADAŠNJOST &amp; SKALIRANJE</p>
-                  <h4 className="mt-2 text-lg font-bold text-white">{t.ventures.featured.phase1Title}</h4>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-300">{t.ventures.featured.phase1Desc}</p>
+              <div className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-2">
+                <div className="rounded-md border border-line bg-graphite p-5">
+                  <p className="font-mono text-[11px] font-semibold text-slate-400">
+                    {t.systems.stage1Label}
+                  </p>
+                  <h4 className="mt-1.5 text-base font-bold text-white">
+                    {t.systems.stage1Title}
+                  </h4>
+                  <p className="mt-2 text-sm leading-6 text-slate-300">
+                    {t.systems.stage1Text}
+                  </p>
                 </div>
 
-                <div className="rounded-2xl border border-amber-400/25 bg-[#070A11] p-6">
-                  <p className="font-mono text-xs font-bold uppercase text-amber-400">02 // GLOBALNI PIONIR &amp; DRON LOGISTIKA</p>
-                  <h4 className="mt-2 text-lg font-bold text-white">{t.ventures.featured.phase2Title}</h4>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-300">{t.ventures.featured.phase2Desc}</p>
+                <div className="rounded-md border border-sky-400/30 bg-graphite p-5">
+                  <p className="font-mono text-[11px] font-semibold text-sky-400">
+                    {t.systems.stage2Label}
+                  </p>
+                  <h4 className="mt-1.5 text-base font-bold text-white">
+                    {t.systems.stage2Title}
+                  </h4>
+                  <p className="mt-2 text-sm leading-6 text-slate-300">
+                    {t.systems.stage2Text}
+                  </p>
                 </div>
               </div>
 
-              <div className="mt-8 flex flex-wrap gap-2">
-                {t.ventures.featured.stack.map((tech, i) => (
-                  <span
-                    key={i}
-                    className="rounded-xl border border-white/10 bg-black/40 px-3.5 py-1.5 font-mono text-xs text-slate-300"
-                  >
-                    {tech}
-                  </span>
-                ))}
-              </div>
-
-              <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center gap-4">
+              <div className="mt-7">
                 <a
-                  href={t.ventures.featured.primaryLink}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-6 py-3.5 text-sm font-extrabold text-slate-950 hover:bg-sky-400 transition"
+                  href={t.systems.featuredHref}
+                  className="inline-flex items-center gap-2 rounded-md bg-sky-400 px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-sky-300 transition"
                 >
-                  {t.ventures.featured.primaryLinkText}
-                  <ExternalLink className="h-4 w-4" />
+                  {t.systems.featuredBtn}
+                  <ArrowUpRight className="h-4 w-4" />
                 </a>
               </div>
             </div>
 
-            {/* Ostala 3 Verifikovana Industrijska & Cyber-Research Sistema */}
-            <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
-              {t.ventures.others.map((proj, idx) => (
-                <div
-                  key={idx}
-                  className="flex flex-col justify-between rounded-3xl border border-white/10 bg-surface p-8 hover:border-white/25 transition"
-                >
-                  <div>
-                    <span className="font-mono text-xs font-bold text-sky-400">{proj.type}</span>
-                    <h3 className="mt-3 text-2xl font-bold text-white">{proj.title}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">{proj.desc}</p>
-                  </div>
-
-                  <div className="mt-6">
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {proj.stack.map((s, j) => (
-                        <span
-                          key={j}
-                          className="rounded-lg border border-white/10 bg-black/40 px-3 py-1 font-mono text-xs text-slate-300"
-                        >
-                          {s}
-                        </span>
-                      ))}
+            {/* Tabelarni inženjerski pregled ostalih projekata */}
+            <div className="mt-12">
+              <h3 className="text-base font-semibold text-white mb-4">
+                {t.systems.tableHeading}
+              </h3>
+              <div className="divide-y divide-line border-y border-line">
+                {t.systems.otherProjects.map((p, i) => (
+                  <div
+                    key={i}
+                    className="py-6 grid grid-cols-1 gap-4 lg:grid-cols-12 lg:items-start"
+                  >
+                    <div className="lg:col-span-4">
+                      <a
+                        href={p.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 text-base font-bold text-white hover:text-sky-400 transition"
+                      >
+                        {p.name}
+                        <ArrowUpRight className="h-4 w-4 text-slate-400" />
+                      </a>
+                      <p className="font-mono text-xs text-slate-400 mt-1">{p.domain}</p>
                     </div>
-                    <a
-                      href={proj.link}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-2 text-sm font-bold text-sky-400 hover:text-sky-300 transition"
-                    >
-                      {proj.linkText} <ExternalLink className="h-4 w-4" />
-                    </a>
+                    <div className="lg:col-span-5">
+                      <p className="text-sm leading-6 text-slate-300">{p.desc}</p>
+                    </div>
+                    <div className="lg:col-span-3 lg:text-right">
+                      <span className="font-mono text-xs text-slate-400">{p.tech}</span>
+                    </div>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </section>
 
-        {/* SEKCIJA 4: AKREDITACIJE, META WHITEHAT & INDUSTRIJSKO ISKUSTVO */}
-        <section id="credentials" className="border-t border-white/[0.07] bg-[#080B13] py-24">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="max-w-3xl mb-14">
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-emerald-400">
-                {t.credentials.eyebrow}
-              </p>
-              <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-                {t.credentials.title}
-              </h2>
+        {/* SECTION 03: BIOGRAFIJA, AKREDITACIJE I GOOGLE BUILDERS HUB BEDŽEVI */}
+        <section id="track" className="border-t border-line bg-[#0C0F15] py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <p className="font-mono text-xs text-sky-400">{t.track.index}</p>
+            <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              {t.track.heading}
+            </h2>
+
+            {/* Čista vremenska osa sa horizontalnim linijama */}
+            <div className="mt-10 divide-y divide-line border-y border-line">
+              {t.track.timeline.map((row, idx) => (
+                <div key={idx} className="py-6 grid grid-cols-1 gap-2 md:grid-cols-12">
+                  <div className="md:col-span-3">
+                    <span className="font-mono text-xs font-medium text-sky-400">{row.year}</span>
+                  </div>
+                  <div className="md:col-span-9">
+                    <h3 className="text-base font-bold text-white">{row.title}</h3>
+                    <p className="font-mono text-xs text-slate-400 mt-0.5">{row.org}</p>
+                    <p className="mt-2.5 text-sm leading-6 text-slate-300">{row.detail}</p>
+                  </div>
+                </div>
+              ))}
             </div>
 
-            <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-              {/* Priznanja i Sertifikati */}
-              <div className="lg:col-span-6 space-y-5">
-                <h3 className="flex items-center gap-2.5 text-xl font-bold text-white mb-6">
-                  <Shield className="h-5 w-5 text-emerald-400" />
-                  {t.credentials.awardsTitle}
-                </h3>
-                {t.credentials.awards.map((aw, idx) => (
-                  <div
-                    key={idx}
-                    className="rounded-2xl border border-white/10 bg-surface p-6"
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-xs font-bold text-emerald-400">{aw.org}</span>
-                      <span className="rounded-md bg-white/5 px-2.5 py-0.5 font-mono text-xs text-slate-300">{aw.year}</span>
-                    </div>
-                    <h4 className="mt-2 text-lg font-bold text-white">{aw.title}</h4>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-300">{aw.desc}</p>
-                  </div>
-                ))}
-              </div>
-
-              {/* Industrijsko i Inženjersko Iskustvo */}
-              <div className="lg:col-span-6 space-y-5">
-                <h3 className="flex items-center gap-2.5 text-xl font-bold text-white mb-6">
-                  <Briefcase className="h-5 w-5 text-sky-400" />
-                  {t.credentials.experienceTitle}
-                </h3>
-                {t.credentials.experience.map((exp, idx) => (
-                  <div
-                    key={idx}
-                    className="rounded-2xl border border-white/10 bg-surface p-6"
-                  >
-                    <span className="font-mono text-xs font-semibold text-sky-400">{exp.period}</span>
-                    <h4 className="mt-1.5 text-lg font-bold text-white">{exp.role}</h4>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 mt-0.5">{exp.company}</p>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-300">{exp.desc}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Zvanični Google Builders Hub Bedževi (Vizuelni dokaz + 11 bedževa) */}
-            <div className="mt-14 rounded-3xl border border-sky-400/25 bg-surface p-8 sm:p-10">
-              <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            {/* Google Builders Hub 11 Bedževa u čistom tehničkom okviru */}
+            <div className="mt-12 rounded-lg border border-line bg-panel p-6 sm:p-8">
+              <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-5">
-                  <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-400/10 px-3.5 py-1 font-mono text-[11px] font-bold text-sky-300">
-                    <CheckCircle2 className="h-3.5 w-3.5" />
-                    {t.credentials.googleBadgesBox.tag}
-                  </span>
-                  <h3 className="mt-4 text-2xl font-extrabold text-white sm:text-3xl">
-                    {t.credentials.googleBadgesBox.title}
+                  <p className="font-mono text-xs text-sky-400">GOOGLE DEVELOPER PROGRAM</p>
+                  <h3 className="mt-2 text-lg font-bold text-white sm:text-xl">
+                    {t.track.badgesTitle}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
-                    {t.credentials.googleBadgesBox.desc}
+                  <p className="mt-2.5 text-sm leading-6 text-slate-300">
+                    {t.track.badgesDesc}
                   </p>
-                  <div className="mt-6 flex flex-wrap gap-2">
-                    {t.credentials.googleBadgesBox.items.map((bItem, bIdx) => (
-                      <span
-                        key={bIdx}
-                        className="rounded-xl border border-white/10 bg-[#070A11] px-3 py-1.5 font-mono text-xs text-slate-200"
-                      >
-                        {bItem}
-                      </span>
+                  <ul className="mt-5 space-y-1.5 font-mono text-xs text-slate-300">
+                    {t.track.badgesList.map((b, j) => (
+                      <li key={j} className="flex items-center gap-2">
+                        <span className="h-1 w-1 rounded-full bg-sky-400 flex-shrink-0" />
+                        <span>{b}</span>
+                      </li>
                     ))}
-                  </div>
+                  </ul>
                 </div>
 
                 <div className="lg:col-span-7">
-                  <div className="overflow-hidden rounded-2xl border border-white/15 bg-[#121316] p-2 shadow-2xl">
+                  <div className="overflow-hidden rounded-md border border-line bg-[#141518] p-1.5">
                     <img
                       src="/google-developer-badges.jpg"
-                      alt="Google Builders Hub — 11 Zvaničnih Google Developer Bedževa Dušana Baleševića"
+                      alt="Google Builders Hub - 11 bedževa Dušana Baleševića"
                       width={852}
                       height={733}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-auto rounded-xl object-contain"
+                      className="w-full h-auto rounded"
                     />
                   </div>
                 </div>
@@ -867,88 +735,80 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SEKCIJA 5: EXECUTIVE KONTAKT VIZIT-KARTA */}
-        <footer id="contact" className="border-t border-white/10 bg-[#05070B] py-20">
-          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-            <div className="rounded-3xl border border-white/15 bg-surface p-8 sm:p-12 shadow-2xl">
-              <div className="flex flex-col items-start gap-8 md:flex-row md:items-center">
-                <img
-                  src="/dusan-balesevic.jpg"
-                  alt="Dušan Balešević"
-                  width={112}
-                  height={112}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-24 w-24 sm:h-28 sm:w-28 rounded-2xl object-cover ring-2 ring-sky-400/50 flex-shrink-0"
-                />
-                <div>
-                  <p className="font-mono text-xs font-bold uppercase tracking-widest text-sky-400">
-                    {t.contact.eyebrow}
-                  </p>
-                  <h2 className="mt-2 text-2xl font-extrabold text-white sm:text-4xl">
-                    {t.contact.title}
+        {/* SECTION 04: DIREKTAN KONTAKT */}
+        <footer id="contact" className="border-t border-line bg-graphite py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="rounded-lg border border-line bg-panel p-6 sm:p-10">
+              <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+                <div className="lg:col-span-7">
+                  <p className="font-mono text-xs text-sky-400">{t.contact.index}</p>
+                  <h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl">
+                    {t.contact.heading}
                   </h2>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
-                    {t.contact.desc}
+                  <p className="mt-3 text-sm leading-6 text-slate-300 max-w-xl">
+                    {t.contact.text}
                   </p>
+                </div>
+
+                <div className="lg:col-span-5 space-y-3">
+                  <a
+                    href="mailto:dusanbalesevic7@gmail.com"
+                    className="flex items-center justify-between rounded-md border border-line bg-graphite px-4 py-3.5 hover:border-sky-400/60 transition"
+                  >
+                    <div>
+                      <p className="text-[11px] text-slate-400">{t.contact.emailLabel}</p>
+                      <p className="font-mono text-sm font-semibold text-white">dusanbalesevic7@gmail.com</p>
+                    </div>
+                    <Mail className="h-4 w-4 text-slate-400" />
+                  </a>
+
+                  <a
+                    href="tel:+381654002972"
+                    className="flex items-center justify-between rounded-md border border-line bg-graphite px-4 py-3.5 hover:border-sky-400/60 transition"
+                  >
+                    <div>
+                      <p className="text-[11px] text-slate-400">{t.contact.phoneLabel}</p>
+                      <p className="font-mono text-sm font-semibold text-white">+381 65 400 2972 (065/400-2972)</p>
+                    </div>
+                    <Phone className="h-4 w-4 text-slate-400" />
+                  </a>
                 </div>
               </div>
 
-              <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <a
-                  href="mailto:dusanbalesevic7@gmail.com"
-                  className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#080B12] p-5 hover:border-sky-400/50 transition group"
-                >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/10 text-sky-400 group-hover:bg-sky-500 group-hover:text-slate-950 transition">
-                    <Mail className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <p className="text-xs font-medium text-slate-400">{t.contact.emailLabel}</p>
-                    <p className="font-mono text-sm font-bold text-white sm:text-base">dusanbalesevic7@gmail.com</p>
-                  </div>
-                </a>
-
-                <a
-                  href="tel:+381654002972"
-                  className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#080B12] p-5 hover:border-emerald-400/50 transition group"
-                >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-400 group-hover:bg-emerald-500 group-hover:text-slate-950 transition">
-                    <Smartphone className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <p className="text-xs font-medium text-slate-400">{t.contact.phoneLabel}</p>
-                    <p className="font-mono text-sm font-bold text-white sm:text-base">+381 65 400 2972 (065/400-2972)</p>
-                  </div>
-                </a>
-              </div>
-
-              <div className="mt-6 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 sm:flex-row sm:items-center">
-                <p className="text-xs text-slate-400">
-                  <strong className="text-slate-200">{t.contact.locationLabel}:</strong> {t.contact.locationValue}
-                </p>
-                <div className="flex items-center gap-3">
+              <div className="mt-8 flex flex-col justify-between gap-4 border-t border-line pt-6 text-xs text-slate-400 sm:flex-row sm:items-center">
+                <div>
+                  <span className="text-slate-300 font-medium">{t.contact.locationLabel}:</span>{' '}
+                  <span>{t.contact.locationVal}</span>
+                </div>
+                <div className="flex items-center gap-5 font-mono">
                   <a
                     href="https://www.linkedin.com/in/mrhouse111/"
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-slate-200 hover:border-sky-400 hover:text-white transition"
+                    className="text-slate-300 hover:text-white transition"
                   >
-                    <Linkedin className="h-4 w-4 text-sky-400" /> LinkedIn
+                    LinkedIn ↗
                   </a>
                   <a
                     href="https://github.com/MrHouse111"
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-slate-200 hover:border-white/30 hover:text-white transition"
+                    className="text-slate-300 hover:text-white transition"
                   >
-                    <Github className="h-4 w-4" /> GitHub
+                    GitHub ↗
+                  </a>
+                  <a
+                    href="/staklopati/"
+                    className="text-sky-400 hover:text-sky-300 transition"
+                  >
+                    ŠtaKlopati Hub ↗
                   </a>
                 </div>
               </div>
             </div>
 
-            <p className="mt-10 text-center font-mono text-xs text-slate-500">
-              {t.contact.footerNote}
+            <p className="mt-8 font-mono text-xs text-slate-500">
+              {t.contact.copy}
             </p>
           </div>
         </footer>

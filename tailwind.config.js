@@ -6,18 +6,15 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['Inter', '"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       colors: {
-        obsidian: '#06080D',
-        surface: '#0D111A',
-        surfaceLight: '#131926',
-        tesla: {
-          blue: '#38BDF8',
-          gold: '#F59E0B',
-          emerald: '#10B981'
-        }
+        graphite: '#0A0C10',
+        panel: '#10141B',
+        panelAlt: '#141922',
+        line: '#1E2532',
+        steel: '#38BDF8'
       }
     },
   },
