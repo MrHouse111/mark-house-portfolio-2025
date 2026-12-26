@@ -43,6 +43,7 @@ U 2024. godini zvanično sam nagrađen i uvršten u Meta / Facebook Whitehat Sec
 🔬 R&D i Pionirski Sistemi:
 • Višedimenzionalna AI Korelacija Podataka (Deep-Tech R&D): Razvoj napredne AI metodologije za otkrivanje skrivenih korelacionih zakonitosti u velikim, heterogenim skupovima podataka — istraživački sistem projektovan za HPC / visoku AI procesorsku snagu sa potencijalom fundamentalnih naučnih otkrića.
 • ŠtaKlopati (Produkciona Platforma & Koncept Dron Habova): Autor i arhitekta nacionalne gastro i lokalne medijske mreže (Android aplikacija na Google Play v5.0, Next.js/Web, Supabase, striming radio), projektovane u dve etape — od 90–99% digitalne pokrivenosti tržišta bez provizija, do centralizovanih gradskih Food Habova sa krovnim terminalima za autonomnu dostavu hrane kargo dronovima.
+• Deep Web & Dark Web Research / Cyber Threat Intelligence: Razvoj analitičkih i OSINT sistema za dubinsko istraživanje Deep Web i Dark Web izvora, rano otkrivanje kompromitovanih podataka, forenziku curenja informacija i proaktivnu odbranu kritičnih sistema.
 • AI Sajber-Bezbednost & Multi-Agent Orkestracija: Projektovanje sigurnih autentifikacionih/telemetrijskih protokola i autonomnih AI agenata (Gemini API, Google Cloud).
 • Industrijski Softver & Mašinska CAD Automatizacija: Autor B2B platforme „Berza Plastičara Srbije“ (Kotlin Jetpack Compose + Zero-Bloat PWA) i Python parametarskih sistema za automatsko 2D/3D projektovanje industrijskih LDPE ekstruzionih linija.
 
@@ -54,7 +55,7 @@ U 2024. godini zvanično sam nagrađen i uvršten u Meta / Facebook Whitehat Sec
 
 ---
 [EN]
-AI Systems & Security Architect and Deep-Tech R&D Innovator building resilient digital ecosystems, multi-agent AI architectures, and high-dimensional data correlation systems. Inducted into the Meta Whitehat Hall of Fame (WhatsApp 2FA Bypass, 2024) and Google Certified AI & Cloud Engineer, guided by Nikola Tesla’s systemic engineering philosophy.
+AI Systems & Security Architect and Deep-Tech R&D Innovator building resilient digital ecosystems, multi-agent AI architectures, high-dimensional data correlation systems, and Deep/Dark Web threat intelligence research tools. Inducted into the Meta Whitehat Hall of Fame (WhatsApp 2FA Bypass, 2024) and Google Certified AI & Cloud Engineer (Google Developer Program Premium Tier), guided by Nikola Tesla’s systemic engineering philosophy.
 
 ✉️ Direct Contact: dusanbalesevic7@gmail.com | 📞 +381 65 400 2972
 ```

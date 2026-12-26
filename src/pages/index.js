@@ -77,6 +77,12 @@ const CONTENT = {
           title: 'AI Sajber-Bezbednost & Multi-Agent Orkestracija',
           desc: 'Projektovanje autonomnih više-agentnih AI sistema, determinističke validacije podataka i zaštite kritičnih komunikacionih i telemetrijskih kanala. Zasnovano na direktnom istraživačkom iskustvu u pronalaženju kritičnih propusta u globalnim sistemima (Meta / WhatsApp autentifikacioni protokoli).',
           note: 'Primena: Vazduhoplovni R&D sistemi, autonomna logistika, korporativna i državna AI infrastruktura.'
+        },
+        {
+          tag: 'CYBER THREAT INTELLIGENCE & OSINT',
+          title: 'Deep Web & Dark Web Istraživanje',
+          desc: 'Specijalizovana istraživanja i razvoj analitičkih alata za dubinsko mapiranje Deep Web i Dark Web izvora, rano otkrivanje kompromitovanih korporativnih/infrastrukturnih podataka (Data Breach Forensics) i proaktivnu identifikaciju sajber-pretnji pre njihove eskalacije.',
+          note: 'Fokus: Etički defanzivni R&D, zaštita kritične infrastrukture i dubinska OSINT forenzika.'
         }
       ]
     },
@@ -115,6 +121,14 @@ const CONTENT = {
           stack: ['Python', 'Parametarski CAD', 'Termodinamika Polimera', 'Industrijski Procesi'],
           link: 'https://github.com/MrHouse111',
           linkText: 'Tehnički Pregled'
+        },
+        {
+          type: 'DEEP / DARK WEB RESEARCH & OSINT',
+          title: 'Threat Intelligence & Breach Exposure Sistemi',
+          desc: 'Razvoj namenskih OSINT i sajber-istraživačkih sistema za indeksiranje i korelaciju kompromitovanih baza podataka, analizu izloženosti kredencijala i praćenje bezbednosnih rizika na Deep Web i Dark Web mrežama u svrhe korporativne zaštite.',
+          stack: ['Deep & Dark Web OSINT', 'Threat Intelligence', 'Data Forensics', 'AppSec'],
+          link: 'https://github.com/MrHouse111',
+          linkText: 'Bezbednosni R&D'
         }
       ]
     },
@@ -244,6 +258,12 @@ const CONTENT = {
           title: 'AI Cybersecurity & Multi-Agent Orchestration',
           desc: 'Engineering closed-loop multi-agent AI orchestrators, deterministic validation pipelines, and resilient authentication/telemetry protection — backed by proven vulnerability discovery in global infrastructure (Meta / WhatsApp 2FA protocols).',
           note: 'Applications: Aerospace R&D systems, autonomous drone logistics, enterprise AI infrastructure.'
+        },
+        {
+          tag: 'CYBER THREAT INTELLIGENCE & OSINT',
+          title: 'Deep Web & Dark Web Research',
+          desc: 'Specialized research and analytical tooling for mapping Deep Web and Dark Web intelligence sources, early corporate/infrastructure credential exposure detection (Data Breach Forensics), and proactive cyber-threat tracking.',
+          note: 'Focus: Ethical defensive R&D, critical infrastructure protection, and deep OSINT forensics.'
         }
       ]
     },
@@ -282,6 +302,14 @@ const CONTENT = {
           stack: ['Python', 'Parametric CAD', 'Polymer Thermodynamics', 'Industrial Automation'],
           link: 'https://github.com/MrHouse111',
           linkText: 'Technical Overview'
+        },
+        {
+          type: 'DEEP / DARK WEB RESEARCH & OSINT',
+          title: 'Threat Intelligence & Breach Exposure Systems',
+          desc: 'Custom OSINT and cyber-intelligence research tools engineered for correlating compromised datasets, auditing credential exposure, and monitoring emerging security threats across Deep Web and Dark Web environments.',
+          stack: ['Deep & Dark Web OSINT', 'Threat Intelligence', 'Data Forensics', 'AppSec'],
+          link: 'https://github.com/MrHouse111',
+          linkText: 'Security R&D'
         }
       ]
     },
@@ -599,16 +627,16 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Dva R&D Stuba: Korelacija Podataka (Nobel-klasa potencijala) & AI Security */}
-            <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
+            {/* Tri R&D Stuba: Korelacija Podataka, AI Security & Deep/Dark Web Research */}
+            <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
               {t.teslaSection.pillars.map((pillar, idx) => (
                 <div
                   key={idx}
-                  className="flex flex-col justify-between rounded-3xl border border-white/10 bg-surface p-8 sm:p-10 hover:border-sky-400/40 transition"
+                  className="flex flex-col justify-between rounded-3xl border border-white/10 bg-surface p-8 hover:border-sky-400/40 transition"
                 >
                   <div>
                     <div className="inline-flex items-center gap-2 rounded-lg border border-sky-400/25 bg-sky-400/10 px-3 py-1 font-mono text-[11px] font-bold text-sky-300">
-                      {idx === 0 ? <Database className="h-3.5 w-3.5" /> : <Lock className="h-3.5 w-3.5" />}
+                      {idx === 0 ? <Database className="h-3.5 w-3.5" /> : idx === 1 ? <Lock className="h-3.5 w-3.5" /> : <Shield className="h-3.5 w-3.5" />}
                       {pillar.tag}
                     </div>
                     <h3 className="mt-5 text-2xl font-extrabold text-white">
@@ -702,8 +730,8 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Ostala 2 Verifikovana Industrijska Sistema */}
-            <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2">
+            {/* Ostala 3 Verifikovana Industrijska & Cyber-Research Sistema */}
+            <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
               {t.ventures.others.map((proj, idx) => (
                 <div
                   key={idx}
