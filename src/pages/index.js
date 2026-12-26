@@ -74,17 +74,17 @@ const DATA = {
       index: '02 / RAZVIJENI SISTEMI I PLATFORME',
       heading: 'Produkcioni softver i pionirski tržišni modeli',
       featuredTag: 'GLAVNI KOMERCIJALNI I LOGISTIČKI PROJEKAT',
-      featuredTitle: 'ŠtaKlopati: Nacionalna ugostiteljska mreža i koncept centralizovanih Dron Habova',
+      featuredTitle: 'ŠtaKlopati: Nacionalna ugostiteljska mreža i centralizovani logistički Habovi',
       featuredDesc:
         'Kompletno izgrađena domaća platforma (aktivna Android aplikacija na Google Play prodavnici v5.0, veb portal, lokalni striming radio i gradska mreža). Projekat je arhitekturno postavljen u dve etape, stvarajući poslovni i logistički model kakav još niko u svetu nije sproveo u praksi:',
       stage1Label: 'ETAPA 1 / SADAŠNJOST',
       stage1Title: 'Digitalna pokrivenost 90 do 99% restorana u Srbiji',
       stage1Text:
         'Potpuno besplatan upis za sve restorane po gradovima Srbije, bez uzimanja 30% provizije na porudžbine i bez troškova sopstvene kurirske službe. Platforma ostvaruje prihod kroz istaknute pozicije, lokalne gradske banere, striming radio visokog zadržavanja i viralni barter model.',
-      stage2Label: 'ETAPA 2 / LOGISTIČKI MONOPOL',
-      stage2Title: 'Lokalni ŠtaKlopati Habovi sa krovnim stanicama za kargo dronove',
+      stage2Label: 'ETAPA 2 / CENTRALIZOVANA LOGISTIKA I NIŽI TROŠKOVI',
+      stage2Title: 'Lokalni ŠtaKlopati Habovi: ujedinjena dostava, električna autonomna vozila i dronovi',
       stage2Text:
-        'Po zauzimanju nacionalnog digitalnog tržišta, u gradovima se formiraju namenski ŠtaKlopati Habovi koji na jednoj lokaciji okupljaju glavne kuhinje brze hrane tog grada. Time se prvo drastično ubrzava zemaljska dostava sa jedne tačke, a krov objekta postaje centralni terminal za utovar, dopunu i poletanje kargo dronova. Polazak svih letelica sa jedne centralne zgrade rešava ključni problem masovne vazdušne dostave hrane i otvara prostor globalnog pionirstva.',
+        'Po zauzimanju nacionalnog digitalnog tržišta, u gradovima se formiraju namenski ŠtaKlopati Habovi koji na jednoj lokaciji okupljaju glavne kuhinje brze hrane tog grada. Ujedinjeni dostavljači tada preuzimaju i razvoze hranu za sve kuhinje zajedno odjednom, čime se troškovi isporuke drastično smanjuju, dok Hab istovremeno služi kao polazna stanica za električna autonomna dostavna vozila na zemlji i krovni terminal za kargo dronove.',
       featuredStack: 'Android (Google Play v5.0) · Next.js · Supabase PostgreSQL · AI obrada menija · Striming Radio',
       featuredBtn: 'Otvori ŠtaKlopati Partner Hub',
       featuredHref: '/staklopati/',
@@ -245,17 +245,17 @@ const DATA = {
       index: '02 / ENGINEERED SYSTEMS & PLATFORMS',
       heading: 'Production platforms and pioneering market models',
       featuredTag: 'FLAGSHIP COMMERCIAL & LOGISTICS PLATFORM',
-      featuredTitle: 'ŠtaKlopati: National gastronomy network & centralized Drone Hub architecture',
+      featuredTitle: 'ŠtaKlopati: National gastronomy network & centralized multi-modal Delivery Hubs',
       featuredDesc:
         'A production digital platform (live Android app on Google Play Store v5.0, web portal, local streaming radio, and city network) structured in two stages to build a category monopoly not yet executed anywhere globally:',
       stage1Label: 'STAGE 1 / CURRENT',
       stage1Title: 'Digital coverage of 90 to 99% of restaurants across Serbia',
       stage1Text:
         '100% free onboarding for restaurants across all cities without 30% order commissions and with zero courier fleet costs. Revenue is generated via sponsored placements, city-targeted B2B banners, high-retention streaming radio, and a viral barter loop.',
-      stage2Label: 'STAGE 2 / LOGISTICS MONOPOLY',
-      stage2Title: 'Local ŠtaKlopati Hubs with rooftop cargo drone terminals',
+      stage2Label: 'STAGE 2 / CENTRALIZED LOGISTICS & COST REDUCTION',
+      stage2Title: 'Local ŠtaKlopati Hubs: unified couriers, electric autonomous vehicles & cargo drones',
       stage2Text:
-        'Once national digital adoption is established, dedicated local ŠtaKlopati Hubs consolidate a city’s primary fast-food kitchens into a single facility. Ground couriers dispatch from one central point first, while the rooftop operates as a centralized charging and launch terminal for cargo drones, solving the core bottleneck of urban aerial food delivery.',
+        'Once national digital adoption is established, dedicated local ŠtaKlopati Hubs consolidate a city’s primary fast-food kitchens into a single facility. Unified couriers dispatch orders for all kitchens together at once to drastically reduce delivery costs, while the Hub simultaneously operates as a charging and dispatch base for ground electric autonomous delivery vehicles and rooftop cargo drones.',
       featuredStack: 'Android (Google Play v5.0) · Next.js · Supabase PostgreSQL · AI Menu Processing · Streaming Radio',
       featuredBtn: 'Open ŠtaKlopati Partner Hub',
       featuredHref: '/staklopati/',
