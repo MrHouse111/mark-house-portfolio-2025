@@ -20,7 +20,7 @@ import {
   Settings,
   Layers,
   Lock,
-  Sparkles,
+  Activity,
   Building2,
   Rocket
 } from 'lucide-react';
@@ -502,7 +502,7 @@ export default function Home() {
             {/* Leva kolona: Tekst i pozicioniranje */}
             <div className="lg:col-span-7">
               <div className="mb-6 inline-flex flex-wrap items-center gap-2.5 rounded-full border border-amber-400/25 bg-amber-400/[0.07] px-4 py-1.5">
-                <Sparkles className="h-3.5 w-3.5 text-amber-400" />
+                <Activity className="h-3.5 w-3.5 text-amber-400" />
                 <span className="font-mono text-xs font-bold tracking-wider text-amber-300">
                   {t.hero.badge}
                 </span>
@@ -614,7 +614,7 @@ export default function Home() {
             <div className="mt-12 rounded-3xl border border-amber-400/25 bg-gradient-to-br from-amber-500/[0.07] via-surface to-surface p-8 sm:p-10">
               <div className="flex flex-col gap-6 md:flex-row md:items-start">
                 <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl border border-amber-400/30 bg-amber-400/10 text-amber-300">
-                  <Sparkles className="h-7 w-7" />
+                  <Activity className="h-7 w-7" />
                 </div>
                 <div>
                   <h3 className="text-xl font-extrabold text-white sm:text-2xl">
