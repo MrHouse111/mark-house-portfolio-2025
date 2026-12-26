@@ -1,12 +1,11 @@
 {
-  "name": "mark-house-portfolio",
-  "version": "1.0.0",
+  "name": "dusan-balesevic-portfolio",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "export": "next build && next export"
+    "start": "next start"
   },
   "dependencies": {
     "next": "^14.0.3",
