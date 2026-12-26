@@ -102,7 +102,7 @@ const CONTENT = {
         phase2Desc:
           'Okupljanje gradskih restorana i kuhinja brze hrane u namenske lokalne ŠtaKlopati Habove (centralizovane gastro-centre) sa krovnim stanicama za dopunu i autonomno poletanje kargo dronova. Polazak svih porudžbina sa jedne centralne tačke rešava ključnu prepreku urbane vazdušne dostave hrane i pozicionira strateškog partnera kao prvog svetskog pionira u ovoj oblasti.',
         stack: ['Android (Google Play v5.0)', 'Next.js / Web', 'Supabase PostgreSQL', 'AI Menu Agents', 'Streaming Radio', 'Drone Hub R&D'],
-        primaryLink: 'https://staklopati-hub.vercel.app',
+        primaryLink: '/staklopati/',
         primaryLinkText: 'Otvori ŠtaKlopati Partner Hub'
       },
       others: [
@@ -283,7 +283,7 @@ const CONTENT = {
         phase2Desc:
           'Consolidating city fast-food kitchens into dedicated ŠtaKlopati Hubs equipped with rooftop charging and launch terminals for autonomous cargo drones. Dispatching from a single centralized point per city solves the core economic bottleneck of urban aerial food delivery worldwide.',
         stack: ['Android (Google Play v5.0)', 'Next.js / Web', 'Supabase PostgreSQL', 'AI Menu Agents', 'Streaming Radio', 'Drone Hub R&D'],
-        primaryLink: 'https://staklopati-hub.vercel.app',
+        primaryLink: '/staklopati/',
         primaryLinkText: 'Open ŠtaKlopati Partner Hub'
       },
       others: [

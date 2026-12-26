@@ -11,7 +11,7 @@
    - **Telefon:** `+381 65 400 2972`
    - **Lokacija:** Nova Pazova, Vojvodina, Serbia
    - **Website 1 (Lični R&D Portfolio):** `https://dusan-balesevic.vercel.app`
-   - **Website 2 (ŠtaKlopati Partner Hub):** `https://staklopati-hub.vercel.app`
+   - **Website 2 (ŠtaKlopati Partner Hub):** `https://dusan-balesevic.vercel.app/staklopati/`
 4. **Napomena za Custom URL (`linkedin.com/in/...`):** Trenutno svi linkovi u portfoliju i porukama vode na tvoj postojeći aktivni URL `https://www.linkedin.com/in/mrhouse111/` kako nijedan link ne bi pukao. *(Ako kasnije promeniš URL na LinkedIn-u u `in/dusan-balesevic`, javi da jednim klikom ažuriramo i u kodu).*
 
 ---
