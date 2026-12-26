@@ -1,4 +1,4 @@
-// SIMULATOR BOOT ANIMATION, KALKULATOR EKONOMIJE & UTM REF EVIDENCIJA
+// SIMULATOR BOOT ANIMACIJA, IZBOR GRADA, KALKULATOR EKONOMIJE I EVIDENCIJA KANALA
 document.addEventListener("DOMContentLoaded", () => {
   const bootOverlay = document.getElementById("bootOverlay");
   if (bootOverlay) {
@@ -6,8 +6,8 @@ document.addEventListener("DOMContentLoaded", () => {
       bootOverlay.style.opacity = "0";
       setTimeout(() => {
         bootOverlay.style.display = "none";
-      }, 450);
-    }, 1100);
+      }, 400);
+    }, 950);
   }
 
   if (document.getElementById("gradoviSlider")) {
@@ -25,6 +25,18 @@ document.addEventListener("DOMContentLoaded", () => {
     // Tiha degradacija ako je storage blokiran
   }
 });
+
+function selectSimCity(btnEl, cityName) {
+  const cityLabel = document.getElementById("simActiveCity");
+  if (cityLabel) {
+    cityLabel.innerText = `${cityName} · Lokalni centar`;
+  }
+  const allBtns = document.querySelectorAll(".sim-city-btn");
+  allBtns.forEach((b) => b.classList.remove("active"));
+  if (btnEl) {
+    btnEl.classList.add("active");
+  }
+}
 
 function switchTab(tabName) {
   const tabs = ["restorani", "radio", "oglasi"];
@@ -46,10 +58,22 @@ function switchTab(tabName) {
   });
 }
 
+function setRangeProgress(sliderEl) {
+  if (!sliderEl) return;
+  const min = parseFloat(sliderEl.min || "0");
+  const max = parseFloat(sliderEl.max || "100");
+  const val = parseFloat(sliderEl.value || "0");
+  const pct = ((val - min) / (max - min)) * 100;
+  sliderEl.style.setProperty("--progress", `${pct.toFixed(1)}%`);
+}
+
 function updateCalc() {
   const gradoviEl = document.getElementById("gradoviSlider");
   const restoraniEl = document.getElementById("restoraniSlider");
   if (!gradoviEl || !restoraniEl) return;
+
+  setRangeProgress(gradoviEl);
+  setRangeProgress(restoraniEl);
 
   const gradovi = parseInt(gradoviEl.value, 10);
   const premiumPerCity = parseInt(restoraniEl.value, 10);
@@ -58,13 +82,13 @@ function updateCalc() {
   document.getElementById("restoraniValue").innerText = premiumPerCity;
 
   // Jedinice ekonomije (Etapa 1, bez troškova kurirske flote):
-  // AdMob po gradu ~ 225 € (Radio + Aplikacija zadržavanje)
+  // AdMob po gradu ~ 225 EUR (Radio + Aplikacija zadržavanje)
   const admobTotal = gradovi * 225;
 
-  // B2B lokalni baneri po gradu ~ 300 €
+  // B2B lokalni baneri po gradu ~ 300 EUR
   const bannerTotal = gradovi * 300;
 
-  // Sponzorisani restorani ~ 50 € prosek
+  // Istaknuti restorani ~ 50 EUR prosek
   const premiumTotal = gradovi * (premiumPerCity * 50);
 
   const mrr = admobTotal + bannerTotal + premiumTotal;

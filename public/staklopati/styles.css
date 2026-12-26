@@ -3,11 +3,60 @@
   --bg-card: #10141b;
   --bg-card-alt: #141922;
   --steel: #38bdf8;
+  --brand-teal: #19e6d2;
+  --brand-emerald: #00c696;
   --green-status: #10b981;
   --text-white: #f8fafc;
   --text-light: #cbd5e1;
   --text-gray: #94a3b8;
   --border-color: #1e2532;
+}
+
+/* =========================================================
+   ŠTAKLOPATI.RS BREND IDENTITET (različito od ličnog portfolija)
+   ========================================================= */
+body.staklopati-hub {
+  --bg-dark: #080e13;
+  --bg-card: #0e1922;
+  --bg-card-alt: #0b141c;
+  --steel: #19e6d2;
+  --brand-teal: #19e6d2;
+  --brand-emerald: #00c696;
+  --text-white: #f2f7f7;
+  --text-light: #d0dfdf;
+  --text-gray: #8fa6ad;
+  --border-color: #192d38;
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-dark);
+  accent-color: var(--brand-teal);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Diskretna tehnička mreža iz staklopati.rs (44x44px) */
+body.staklopati-hub::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(25, 230, 210, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(25, 230, 210, 0.03) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
+  z-index: -2;
+}
+
+/* Blagi tirkizni ambijent u vrhu stranice karakterističan za staklopati.rs */
+body.staklopati-hub::after {
+  content: "";
+  position: fixed;
+  width: 760px;
+  height: 760px;
+  left: -240px;
+  top: -280px;
+  background: radial-gradient(circle, rgba(25, 230, 210, 0.10) 0%, rgba(0, 198, 150, 0.03) 40%, transparent 68%);
+  pointer-events: none;
+  z-index: -1;
 }
 
 * {
@@ -30,30 +79,40 @@ body {
 }
 
 .container {
-  max-width: 1100px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 .text-center { text-align: center; }
 .text-steel { color: var(--steel); }
+.text-teal { color: var(--brand-teal); }
 .flex-between { display: flex; justify-content: space-between; align-items: center; }
+
+/* Prepoznatljivi Pacifico ispis logotipa sa staklopati.rs */
+.brand-script {
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  color: var(--brand-teal);
+  letter-spacing: 0.01em;
+}
 
 .mono-kicker {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   font-weight: 500;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   color: var(--steel);
   margin-bottom: 10px;
 }
 
 /* NAVBAR */
 .navbar {
-  background: rgba(10, 12, 16, 0.94);
-  backdrop-filter: blur(10px);
+  background: rgba(8, 14, 19, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-color);
-  padding: 15px 0;
+  padding: 13px 0;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -70,13 +129,34 @@ body {
   gap: 10px;
   text-decoration: none;
   color: var(--text-white);
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: -0.01em;
 }
 
-.logo .highlight { color: var(--steel); }
-.logo-sep { color: #334155; font-weight: 400; }
+.nav-logo-medal {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid rgba(25, 230, 210, 0.48);
+  box-shadow: 0 0 14px rgba(25, 230, 210, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nav-logo-medal img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.logo .brand-script {
+  font-size: 1.38rem;
+  line-height: 1;
+}
+
+.logo-sep { color: #2b4554; font-weight: 400; }
 
 .badge-alfa {
   font-family: 'JetBrains Mono', monospace;
@@ -95,7 +175,7 @@ body {
 .nav-links a {
   color: var(--text-gray);
   text-decoration: none;
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   font-weight: 500;
   transition: color 0.15s;
 }
@@ -103,40 +183,76 @@ body {
 .nav-links a:hover { color: var(--text-white); }
 
 .btn-portfolio {
-  background: var(--bg-card);
-  color: var(--text-white) !important;
-  border: 1px solid var(--border-color);
-  padding: 6px 12px;
-  border-radius: 6px;
+  background: rgba(25, 230, 210, 0.08);
+  color: var(--brand-teal) !important;
+  border: 1px solid rgba(25, 230, 210, 0.36);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 600 !important;
+  transition: background 0.15s, color 0.15s, border-color 0.15s !important;
 }
 
 .btn-portfolio:hover {
-  border-color: #475569;
+  background: var(--brand-teal);
+  color: #061416 !important;
+  border-color: var(--brand-teal);
 }
 
 /* HERO */
 .hero {
-  padding: 72px 0 60px;
+  padding: 64px 0 58px;
   border-bottom: 1px solid var(--border-color);
 }
 
-.hero-inner {
-  max-width: 820px;
+.hero-split {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 36px;
+  align-items: center;
+}
+
+@media (max-width: 920px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hub-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: rgba(25, 230, 210, 0.07);
+  border: 1px solid rgba(25, 230, 210, 0.26);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--brand-teal);
+  margin-bottom: 18px;
+}
+
+.hub-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brand-emerald);
+  box-shadow: 0 0 8px rgba(0, 198, 150, 0.8);
+  flex-shrink: 0;
 }
 
 .hero h1 {
-  font-size: clamp(1.9rem, 4vw, 2.9rem);
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
   font-weight: 700;
-  letter-spacing: -0.025em;
-  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
   line-height: 1.16;
 }
 
 .hero-sub {
   color: var(--text-light);
-  font-size: 1rem;
-  max-width: 720px;
-  margin-bottom: 30px;
+  font-size: 0.98rem;
+  max-width: 660px;
+  margin-bottom: 26px;
   line-height: 1.7;
 }
 
@@ -149,12 +265,12 @@ body {
 .btn-primary {
   background: var(--text-white);
   color: #090b10;
-  padding: 11px 20px;
+  padding: 11px 22px;
   border-radius: 6px;
   font-weight: 600;
   text-decoration: none;
   font-size: 0.88rem;
-  transition: background 0.15s;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -164,16 +280,29 @@ body {
   background: #e2e8f0;
 }
 
+body.staklopati-hub .btn-primary {
+  background: var(--brand-teal);
+  color: #041517;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+body.staklopati-hub .btn-primary:hover {
+  background: #3df0de;
+  box-shadow: 0 0 20px rgba(25, 230, 210, 0.32);
+  transform: translateY(-1px);
+}
+
 .btn-secondary {
   background: var(--bg-card);
   color: var(--text-white);
   border: 1px solid var(--border-color);
-  padding: 11px 20px;
+  padding: 11px 22px;
   border-radius: 6px;
   font-weight: 500;
   text-decoration: none;
   font-size: 0.88rem;
-  transition: border-color 0.15s;
+  transition: border-color 0.15s, transform 0.15s;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -183,9 +312,141 @@ body {
   border-color: #475569;
 }
 
+body.staklopati-hub .btn-secondary {
+  border-radius: 999px;
+  border-color: rgba(25, 230, 210, 0.28);
+  background: rgba(14, 25, 34, 0.85);
+}
+
+body.staklopati-hub .btn-secondary:hover {
+  border-color: rgba(25, 230, 210, 0.6);
+  transform: translateY(-1px);
+}
+
+/* 3 staklopati.rs stat bedža ispod CTA */
+.hero-brand-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 600px) {
+  .hero-brand-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.brand-stat-item {
+  background: linear-gradient(180deg, rgba(14, 25, 34, 0.9), rgba(9, 18, 25, 0.9));
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.brand-stat-item strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--brand-teal);
+  font-weight: 700;
+}
+
+.brand-stat-item span {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-gray);
+  margin-top: 2px;
+}
+
+/* Desna Hero kartica sa okruglim ŠtaKlopati logotipom i gradovima */
+.hero-brand-showcase {
+  background:
+    radial-gradient(circle at 50% 24%, rgba(25, 230, 210, 0.16), transparent 58%),
+    linear-gradient(180deg, #0e1a24 0%, #091219 100%);
+  border: 1px solid rgba(25, 230, 210, 0.28);
+  border-radius: 18px;
+  padding: 28px 24px 24px;
+  text-align: center;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.42);
+}
+
+.brand-emblem-ring {
+  width: 154px;
+  height: 154px;
+  margin: 0 auto;
+  border-radius: 50%;
+  padding: 4px;
+  background: radial-gradient(circle at 30% 30%, rgba(25, 230, 210, 0.45), rgba(0, 198, 150, 0.12));
+  border: 1px solid rgba(25, 230, 210, 0.45);
+  box-shadow: 0 0 28px rgba(25, 230, 210, 0.22);
+  overflow: hidden;
+}
+
+.brand-emblem-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.brand-script-hero {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.25rem;
+  color: #ffffff;
+  margin-top: 10px;
+  line-height: 1.15;
+  text-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+}
+
+.brand-motto {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--brand-teal);
+  margin-top: 4px;
+}
+
+.brand-cities-preview {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(25, 230, 210, 0.14);
+}
+
+.brand-cities-label {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-gray);
+  margin-bottom: 10px;
+}
+
+.brand-city-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+}
+
+/* Prepoznatljive tamno-smaragdne gradske pilule sa staklopati.rs */
+.city-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+  background: linear-gradient(180deg, rgba(16, 74, 74, 0.92), rgba(8, 55, 56, 0.95));
+  border: 1px solid rgba(25, 230, 210, 0.24);
+}
+
+.city-pill.active {
+  border-color: rgba(25, 230, 210, 0.75);
+  box-shadow: 0 0 12px rgba(25, 230, 210, 0.24);
+}
+
 /* SECTION HEADINGS */
 .section-head {
-  max-width: 720px;
+  max-width: 740px;
   margin-bottom: 36px;
 }
 
@@ -204,7 +465,7 @@ body {
 /* STRATEGY SECTION */
 .section-strategy {
   padding: 68px 0;
-  background: #0c0f15;
+  background: rgba(11, 20, 28, 0.72);
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -217,12 +478,13 @@ body {
 .strategy-card {
   background: var(--bg-card);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 28px;
 }
 
 .strategy-card.phase-two {
-  border-color: rgba(56, 189, 248, 0.35);
+  border-color: rgba(25, 230, 210, 0.36);
+  border-left: 4px solid var(--brand-teal);
 }
 
 .card-top-meta {
@@ -241,7 +503,7 @@ body {
 }
 
 .strategy-card h3 {
-  font-size: 1.2rem;
+  font-size: 1.18rem;
   font-weight: 700;
   margin-bottom: 12px;
 }
@@ -263,40 +525,221 @@ body {
   font-size: 0.86rem;
   color: var(--text-gray);
   padding-left: 14px;
-  border-left: 2px solid var(--border-color);
+  border-left: 2px solid rgba(25, 230, 210, 0.25);
 }
 
 .strategy-list li strong {
   color: var(--text-white);
 }
 
-/* SIMULATOR */
+/* VIZUELNI PRIKAZ DRON HABA IZ STAKLOPATI.RS */
+.hub-vision-banner {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 28px;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid rgba(25, 230, 210, 0.28);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+@media (max-width: 860px) {
+  .hub-vision-banner {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hub-vision-media {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.hub-vision-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.hub-vision-copy h3 {
+  font-size: 1.28rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hub-vision-copy p {
+  color: var(--text-light);
+  font-size: 0.9rem;
+  line-height: 1.68;
+}
+
+.hub-vision-specs {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+.hub-vision-specs span {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--brand-teal);
+}
+
+.hub-vision-specs strong {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--text-white);
+  margin-top: 3px;
+}
+
+/* SIMULATOR SECTION */
 .section-simulator {
   padding: 68px 0;
   border-bottom: 1px solid var(--border-color);
 }
 
-.simulator-wrapper {
-  display: flex;
-  justify-content: flex-start;
+.simulator-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 40px;
+  align-items: center;
 }
 
+@media (max-width: 900px) {
+  .simulator-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.simulator-intro h2 {
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.simulator-intro > p {
+  color: var(--text-light);
+  font-size: 0.94rem;
+  margin-bottom: 22px;
+}
+
+.sim-city-selector-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 22px;
+}
+
+.sim-selector-label {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--text-gray);
+  margin-bottom: 10px;
+}
+
+.sim-city-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sim-city-btn {
+  padding: 8px 15px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(16, 74, 74, 0.92), rgba(8, 55, 56, 0.95));
+  border: 1px solid rgba(25, 230, 210, 0.25);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+
+.sim-city-btn:hover {
+  border-color: rgba(25, 230, 210, 0.55);
+  transform: translateY(-1px);
+}
+
+.sim-city-btn.active {
+  border-color: var(--brand-teal);
+  box-shadow: 0 0 16px rgba(25, 230, 210, 0.32);
+  background: linear-gradient(180deg, rgba(20, 104, 100, 0.96), rgba(8, 66, 68, 0.96));
+}
+
+.sim-feature-points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sim-feature-points li {
+  font-size: 0.86rem;
+  color: var(--text-gray);
+  padding-left: 14px;
+  border-left: 2px solid rgba(25, 230, 210, 0.35);
+}
+
+.sim-feature-points li strong {
+  color: var(--text-white);
+}
+
+.simulator-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* Okvir telefona u autentičnom stilu staklopati.rs */
 .s26-screen {
   width: 100%;
-  max-width: 420px;
-  min-height: 510px;
-  background: #0e1219;
-  border: 1px solid #283244;
-  border-radius: 14px;
-  padding: 18px;
+  max-width: 390px;
+  min-height: 550px;
+  background:
+    radial-gradient(circle at 50% 10%, rgba(25, 230, 210, 0.16), transparent 52%),
+    linear-gradient(180deg, #091118 0%, #060b10 100%);
+  border: 1px solid rgba(25, 230, 210, 0.28);
+  border-radius: 34px;
+  padding: 16px 18px 22px;
   position: relative;
   overflow: hidden;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.55);
+}
+
+.phone-notch-bar {
+  width: 112px;
+  height: 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  margin: 0 auto 14px;
+}
+
+.phone-home-bar {
+  width: 120px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  margin: 18px auto 0;
 }
 
 .boot-overlay {
   position: absolute;
   inset: 0;
-  background: #0b0e14;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(25, 230, 210, 0.18), transparent 55%),
+    #070d12;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -304,10 +747,25 @@ body {
   transition: opacity 0.35s ease;
 }
 
+.boot-logo-circle {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+  overflow: hidden;
+  border: 1px solid rgba(25, 230, 210, 0.5);
+  box-shadow: 0 0 22px rgba(25, 230, 210, 0.25);
+}
+
+.boot-logo-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .boot-logo {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-white);
+  font-size: 1.65rem;
   display: block;
   margin-bottom: 12px;
 }
@@ -315,8 +773,8 @@ body {
 .spinner {
   width: 24px;
   height: 24px;
-  border: 2px solid rgba(56, 189, 248, 0.2);
-  border-top-color: var(--steel);
+  border: 2px solid rgba(25, 230, 210, 0.2);
+  border-top-color: var(--brand-teal);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   margin: 0 auto 10px;
@@ -337,22 +795,40 @@ body {
   margin-bottom: 14px;
 }
 
+.app-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-mini-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(25, 230, 210, 0.45);
+}
+
 .app-brand {
   display: flex;
   flex-direction: column;
-  font-weight: 700;
-  font-size: 0.92rem;
 }
 
-.city-tag { font-size: 0.72rem; color: var(--text-gray); font-weight: 400; }
+.app-script-sm {
+  font-size: 1.15rem;
+  line-height: 1.1;
+}
+
+.city-tag { font-size: 0.71rem; color: var(--text-gray); font-weight: 400; margin-top: 2px; }
+
 .lang-btn {
   font-family: 'JetBrains Mono', monospace;
-  background: #161d29;
-  border: 1px solid var(--border-color);
+  background: rgba(25, 230, 210, 0.1);
+  border: 1px solid rgba(25, 230, 210, 0.3);
   padding: 2px 8px;
-  border-radius: 4px;
-  font-size: 0.7rem;
-  color: var(--text-light);
+  border-radius: 999px;
+  font-size: 0.68rem;
+  color: var(--brand-teal);
 }
 
 .tab-bar {
@@ -363,36 +839,38 @@ body {
 }
 
 .tab-btn {
-  background: #131822;
+  background: rgba(14, 25, 34, 0.9);
   color: var(--text-gray);
   border: 1px solid var(--border-color);
   padding: 8px 6px;
-  border-radius: 6px;
-  font-size: 0.74rem;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.73rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.15s;
 }
 
 .tab-btn.active {
-  background: #1a2333;
-  color: var(--text-white);
-  border-color: var(--steel);
+  background: linear-gradient(180deg, rgba(16, 74, 74, 0.95), rgba(8, 55, 56, 0.95));
+  color: #ffffff;
+  border-color: var(--brand-teal);
+  box-shadow: 0 0 12px rgba(25, 230, 210, 0.22);
 }
 
 .tab-content { display: none; }
 .tab-content.active { display: block; }
 
 .card-restaurant {
-  background: #121721;
+  background: rgba(14, 25, 34, 0.88);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 14px;
   margin-bottom: 10px;
 }
 
 .card-restaurant.premium {
-  border-color: rgba(56, 189, 248, 0.45);
+  border-color: rgba(25, 230, 210, 0.45);
 }
 
 .card-header {
@@ -408,60 +886,73 @@ body {
 
 .badge-premium, .badge-basic {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.63rem;
+  font-size: 0.62rem;
   font-weight: 600;
-  padding: 2px 6px;
-  border-radius: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
 }
 
 .badge-premium {
-  color: var(--steel);
-  background: rgba(56, 189, 248, 0.1);
+  color: var(--brand-teal);
+  background: rgba(25, 230, 210, 0.12);
+  border: 1px solid rgba(25, 230, 210, 0.28);
 }
 
 .badge-basic {
   color: var(--text-gray);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.05);
 }
 
 .badge-open {
   font-size: 0.66rem;
-  color: var(--green-status);
+  color: var(--brand-emerald);
   font-weight: 600;
 }
 
-.time-info { font-size: 0.74rem; color: var(--text-gray); margin-bottom: 10px; }
+.time-info { font-size: 0.73rem; color: var(--text-gray); margin-bottom: 10px; }
 .card-actions { display: flex; gap: 8px; }
 
 .btn-menu, .btn-call {
   flex: 1;
-  padding: 7px;
-  border-radius: 6px;
-  font-size: 0.74rem;
+  padding: 8px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.73rem;
   font-weight: 600;
   cursor: pointer;
   border: 1px solid var(--border-color);
 }
 
-.btn-menu { background: #18202e; color: var(--text-white); }
-.btn-call { background: var(--text-white); color: #0a0c10; border-color: var(--text-white); }
+.btn-menu {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-white);
+}
+
+.btn-call {
+  background: var(--brand-teal);
+  color: #041517;
+  border-color: var(--brand-teal);
+  font-weight: 700;
+}
 
 .btn-add-restaurant {
   width: 100%;
-  background: transparent;
-  border: 1px dashed #2d384b;
-  color: var(--text-gray);
+  background: rgba(25, 230, 210, 0.04);
+  border: 1px dashed rgba(25, 230, 210, 0.32);
+  color: var(--brand-teal);
   padding: 10px;
-  border-radius: 6px;
-  font-size: 0.75rem;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 500;
   cursor: pointer;
-  margin-top: 4px;
+  margin-top: 6px;
 }
 
 .radio-card {
-  background: #121721;
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
+  background: rgba(14, 25, 34, 0.88);
+  border: 1px solid rgba(25, 230, 210, 0.28);
+  border-radius: 14px;
   padding: 28px 16px;
 }
 
@@ -469,14 +960,15 @@ body {
   display: flex;
   justify-content: center;
   align-items: flex-end;
-  gap: 4px;
+  gap: 5px;
   height: 32px;
   margin-bottom: 14px;
 }
 
 .radio-visualizer .bar {
   width: 4px;
-  background: var(--steel);
+  border-radius: 2px;
+  background: var(--brand-teal);
   animation: eq 0.9s ease-in-out infinite alternate;
 }
 
@@ -494,17 +986,17 @@ body {
 .yt-premium-tag {
   display: inline-block;
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
-  border: 1px solid var(--border-color);
-  color: var(--text-gray);
-  padding: 4px 9px;
-  border-radius: 4px;
+  font-size: 0.67rem;
+  border: 1px solid rgba(25, 230, 210, 0.28);
+  color: var(--brand-teal);
+  padding: 4px 10px;
+  border-radius: 999px;
 }
 
 .job-card {
-  background: #121721;
+  background: rgba(14, 25, 34, 0.88);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 14px;
   margin-bottom: 10px;
 }
@@ -512,7 +1004,7 @@ body {
 .job-tag {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.64rem;
-  color: var(--steel);
+  color: var(--brand-teal);
   display: block;
   margin-bottom: 4px;
 }
@@ -523,21 +1015,70 @@ body {
 /* CALCULATOR */
 .section-calculator {
   padding: 68px 0;
-  background: #0c0f15;
+  background: rgba(11, 20, 28, 0.72);
   border-bottom: 1px solid var(--border-color);
 }
 
 .calc-box {
-  max-width: 720px;
+  max-width: 740px;
   background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border: 1px solid rgba(25, 230, 210, 0.26);
+  border-radius: 14px;
   padding: 28px;
 }
 
 .calc-control { margin-bottom: 20px; }
 .calc-control label { display: block; font-size: 0.88rem; margin-bottom: 8px; color: var(--text-light); }
-.calc-control input[type="range"] { width: 100%; accent-color: var(--steel); cursor: pointer; }
+.calc-control label strong { color: var(--brand-teal); font-family: 'JetBrains Mono', monospace; }
+.calc-control input[type="range"] {
+  width: 100%;
+  accent-color: var(--brand-teal);
+  cursor: pointer;
+}
+
+/* Fallback za pregledače bez accent-color podrške (Modern Web Guidance) */
+@supports not (accent-color: #19e6d2) {
+  .calc-control input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+  }
+  .calc-control input[type="range"]::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(to right, var(--brand-teal) var(--progress, 50%), #1e3340 var(--progress, 50%));
+    border-radius: 4px;
+  }
+  .calc-control input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: var(--brand-teal);
+    cursor: pointer;
+    margin-top: -4px;
+  }
+  .calc-control input[type="range"]::-moz-range-track {
+    width: 100%;
+    height: 8px;
+    background: #1e3340;
+    border-radius: 4px;
+  }
+  .calc-control input[type="range"]::-moz-range-progress {
+    background-color: var(--brand-teal);
+    height: 8px;
+    border-radius: 4px;
+  }
+  .calc-control input[type="range"]::-moz-range-thumb {
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: var(--brand-teal);
+    border: none;
+    cursor: pointer;
+  }
+}
 
 .calc-results {
   margin-top: 24px;
@@ -564,7 +1105,7 @@ body {
   margin-top: 6px;
   padding-top: 14px;
   border-top: 1px solid var(--border-color);
-  font-size: 1rem;
+  font-size: 1.02rem;
   font-weight: 700;
 }
 
@@ -582,7 +1123,7 @@ body {
   align-items: start;
   background: var(--bg-card);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 14px;
   padding: 32px;
 }
 
@@ -598,8 +1139,8 @@ body {
   max-width: 220px;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: 6px;
-  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  border: 1px solid rgba(25, 230, 210, 0.28);
   display: block;
 }
 
@@ -631,7 +1172,7 @@ body {
 }
 
 .btn-portfolio-inline {
-  color: var(--steel);
+  color: var(--brand-teal);
   font-weight: 600;
   font-size: 0.86rem;
   text-decoration: none;
@@ -643,10 +1184,29 @@ body {
 /* FOOTER */
 .footer {
   border-top: 1px solid var(--border-color);
-  padding: 26px 0;
-  background: #080a0e;
+  padding: 24px 0;
+  background: #060b0f;
   font-size: 0.8rem;
   color: var(--text-gray);
+}
+
+.footer-brand-line {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.footer-mini-logo {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(25, 230, 210, 0.4);
+}
+
+.footer-script {
+  font-size: 1.05rem;
 }
 
 .footer-links {
@@ -661,13 +1221,38 @@ body {
   text-decoration: none;
 }
 
-.footer a:hover { color: var(--text-white); }
+.footer a:hover { color: var(--brand-teal); }
+
+/* Pristupačnost u Windows High Contrast / Forced Colors režimu */
+@media (forced-colors: active) {
+  .strategy-card,
+  .hero-brand-showcase,
+  .hub-vision-banner,
+  .s26-screen,
+  .calc-box,
+  .founder-box,
+  .dossier-card,
+  .dossier-hero-card,
+  .dossier-cta-card {
+    border: 1px solid CanvasText;
+  }
+  .tab-btn.active,
+  .sim-city-btn.active {
+    outline: 2px solid Highlight;
+  }
+}
 
 /* =========================================================
    MEMORANDUM / PARTNER DOSSIER STYLES (partner-dossier.html)
+   Zadržava čist grafitno-čelični izvršni R&D stil
    ========================================================= */
 .dossier-body {
+  --bg-dark: #0a0c10;
+  --bg-card: #10141b;
+  --steel: #38bdf8;
+  --border-color: #1e2532;
   background: var(--bg-dark);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 .dossier-container {

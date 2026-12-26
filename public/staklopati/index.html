@@ -4,25 +4,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
-  <title>ŠtaKlopati | Pregled platforme i poslovnog modela | Dušan Balešević</title>
-  <meta name="description" content="ŠtaKlopati: Nacionalna digitalna ugostiteljska mreža bez provizija i dvoetapni koncept lokalnih Habova za buduću dostavu dronovima. Autor: Dušan Balešević.">
-  <meta property="og:title" content="ŠtaKlopati | Pregled platforme i poslovnog modela">
-  <meta property="og:description" content="Od nacionalne digitalne baze restorana bez provizije do centralizovanih gradskih Habova za vazdušnu dostavu.">
-  <meta property="og:image" content="/dusan-balesevic.jpg">
+  <meta name="theme-color" content="#080E13">
+  <title>ŠtaKlopati | Partnerski Hub i Poslovni Model | Dušan Balešević</title>
+  <meta name="description" content="ŠtaKlopati Partnerski Hub: Nacionalna digitalna ugostiteljska mreža bez provizija i dvoetapni koncept lokalnih Habova za buduću dostavu dronovima. Autor: Dušan Balešević.">
+  <meta property="og:title" content="ŠtaKlopati | Partnerski Hub i Poslovni Model">
+  <meta property="og:description" content="Svi restorani na jednom mestu: od nacionalne baze bez provizije do centralizovanih gradskih Habova za vazdušnu dostavu.">
+  <meta property="og:image" content="/staklopati/staklopati-logo.jpg">
+  <link rel="icon" type="image/jpeg" href="/staklopati/staklopati-logo.jpg">
   <link rel="stylesheet" href="/staklopati/styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="staklopati-hub">
 
-  <!-- HEADER / NAVIGATION -->
+  <!-- HEADER / NAVIGATION (staklopati.rs brend identitet) -->
   <header class="navbar">
     <div class="container flex-between nav-wrap">
       <a href="#top" class="logo">
-        <span class="logo-text">Šta<span class="highlight">Klopati</span></span>
+        <span class="nav-logo-medal">
+          <img src="/staklopati/staklopati-logo.jpg" alt="ŠtaKlopati logo" width="38" height="38" decoding="async">
+        </span>
+        <span class="brand-script">ŠtaKlopati</span>
         <span class="logo-sep">/</span>
-        <span class="badge-alfa">PREGLED SISTEMA</span>
+        <span class="badge-alfa">PARTNERSKI HUB</span>
       </a>
       <nav class="nav-links">
         <a href="#strategija">Model razvoja</a>
@@ -37,16 +42,68 @@
   <!-- HERO SECTION -->
   <section id="top" class="hero">
     <div class="container">
-      <div class="hero-inner">
-        <p class="mono-kicker">PRODUKCIONA ANDROID VERZIJA v5.0 (GOOGLE PLAY) · VEB · STRIMING RADIO</p>
-        <h1>Jedinstvena nacionalna mreža restorana danas.<br><span class="text-steel">Infrastruktura za centralizovanu dostavu sutra.</span></h1>
-        <p class="hero-sub">
-          ŠtaKlopati okuplja 90 do 99% ugostiteljskih objekata po gradovima Srbije bez uzimanja 30% provizije na porudžbine i bez troškova sopstvene kurirske flote, uz jasan plan prelaska na centralizovane gradske Habove u drugoj fazi razvoja.
-        </p>
-        <div class="hero-actions">
-          <a href="#strategija" class="btn-primary">Dvoetapni plan razvoja →</a>
-          <a href="#simulator" class="btn-secondary">Interaktivni prikaz aplikacije</a>
+      <div class="hero-split">
+        <div class="hero-inner">
+          <div class="hub-status-pill">
+            <span class="hub-status-dot" aria-hidden="true"></span>
+            <span>Produkciona Android verzija v5.0 (Google Play) · Veb · Striming Radio</span>
+          </div>
+
+          <h1>Jedinstvena nacionalna mreža restorana danas.<br><span class="text-teal">Infrastruktura za centralizovanu dostavu sutra.</span></h1>
+
+          <p class="hero-sub">
+            ŠtaKlopati okuplja 90 do 99% ugostiteljskih objekata po gradovima Srbije na jednom mestu, bez uzimanja 30% provizije na porudžbine i bez troškova sopstvene kurirske flote, uz jasan prelazak na centralizovane gradske Habove u drugoj etapi razvoja.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#strategija" class="btn-primary">Dvoetapni plan razvoja →</a>
+            <a href="#simulator" class="btn-secondary">Interaktivni prikaz aplikacije</a>
+          </div>
+
+          <div class="hero-brand-stats">
+            <div class="brand-stat-item">
+              <strong>20.000+</strong>
+              <span>Ciljno tržište lokala u Srbiji</span>
+            </div>
+            <div class="brand-stat-item">
+              <strong>0% provizije</strong>
+              <span>Besplatan osnovni upis restorana</span>
+            </div>
+            <div class="brand-stat-item">
+              <strong>100% keširano</strong>
+              <span>Brz rad i pozadinski radio strim</span>
+            </div>
+          </div>
         </div>
+
+        <!-- AUTENTIČNA ŠTAKLOPATI BREND KARTICA IZ STAKLOPATI.RS -->
+        <aside class="hero-brand-showcase" aria-label="ŠtaKlopati vizuelni identitet">
+          <div class="brand-emblem-ring">
+            <img
+              src="/staklopati/staklopati-logo.jpg"
+              alt="ŠtaKlopati - Svi restorani na jednom mestu"
+              width="164"
+              height="164"
+              fetchpriority="high"
+              decoding="async"
+              class="brand-emblem-img"
+            >
+          </div>
+          <div class="brand-script-hero">ŠtaKlopati</div>
+          <p class="brand-motto">Svi restorani na jednom mestu</p>
+
+          <div class="brand-cities-preview">
+            <span class="brand-cities-label">Aktivna mreža opština i gradova u širenju:</span>
+            <div class="brand-city-pills">
+              <span class="city-pill active">Nova Pazova</span>
+              <span class="city-pill">Stara Pazova</span>
+              <span class="city-pill">Inđija</span>
+              <span class="city-pill">Batajnica</span>
+              <span class="city-pill">Novi Banovci</span>
+              <span class="city-pill">Ruma</span>
+            </div>
+          </div>
+        </aside>
       </div>
     </div>
   </section>
@@ -56,8 +113,8 @@
     <div class="container">
       <div class="section-head">
         <p class="mono-kicker">01 / ARHITEKTURA POSLOVNOG MODELA</p>
-        <h2>Dve faze izgradnje tržišnog monopola</h2>
-        <p>Sistem rešava konkretan današnji problem previsokih marži agregatora dostave, dok u drugoj etapi uspostavlja fizičku i logističku tačku kakva još ne postoji na tržištu.</p>
+        <h2>Dve etape izgradnje tržišnog monopola</h2>
+        <p>Sistem rešava konkretan današnji problem previsokih marži agregatora dostave, dok u drugoj etapi uspostavlja fizičku i vazdušnu logističku tačku kakva još ne postoji na tržištu.</p>
       </div>
 
       <div class="strategy-grid">
@@ -94,106 +151,167 @@
           </ul>
         </div>
       </div>
+
+      <!-- VIZUELNI PRIKAZ ETAPE 2 IZ STAKLOPATI.RS (drone_hub) -->
+      <div class="hub-vision-banner">
+        <div class="hub-vision-media">
+          <img
+            src="/staklopati/staklopati-drone-hub.jpg"
+            alt="Konceptualni prikaz ŠtaKlopati Haba sa krovnim terminalom za kargo dronove"
+            width="880"
+            height="880"
+            loading="lazy"
+            decoding="async"
+            class="hub-vision-img"
+          >
+        </div>
+        <div class="hub-vision-copy">
+          <p class="mono-kicker">KONCEPTUALNI PRIKAZ OBJEKTA · ETAPA 2</p>
+          <h3>Dvoetažni ŠtaKlopati Hab sa automatizovanim krovnim poletalištem</h3>
+          <p>
+            Objekat spaja najtraženije gradske kuhinje brze hrane pod jednim krovom sa direktnim vertikalnim transportom porudžbina na krovnu platformu. Na krovu se vrši automatski utovar termo-paketa, zamena ili dopuna baterija i kontrolisano poletanje kargo dronova ka krajnjim kupcima.
+          </p>
+          <div class="hub-vision-specs">
+            <div>
+              <span>PRIZEMLJE I SPRAT</span>
+              <strong>Objedinjene kuhinje i preuzimanje</strong>
+            </div>
+            <div>
+              <span>KROVNA PLATFORMA</span>
+              <strong>Utovarna traka i stanice za kargo dronove</strong>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- SIMULATOR SECTION -->
   <section id="simulator" class="section-simulator">
     <div class="container">
-      <div class="section-head">
-        <p class="mono-kicker">02 / KORISNIČKI INTERFEJS</p>
-        <h2>Interaktivni prikaz mobilne aplikacije</h2>
-        <p>Pregled tri osnovna modula unutar produkcione Android aplikacije (restorani, pozadinski radio strim i lokalni oglasi).</p>
-      </div>
+      <div class="simulator-layout">
+        <div class="simulator-intro">
+          <p class="mono-kicker">02 / KORISNIČKI INTERFEJS APLIKACIJE</p>
+          <h2>Prepoznatljiv izgled ŠtaKlopati mobilne aplikacije</h2>
+          <p>
+            Interfejs koristi tamno-tirkiznu temu prilagođenu brzom izboru opštine, pregledu restorana i cenovnika jednim dodirom, kao i slušanju lokalnog Radio ŠtaKlopati programa u pozadini.
+          </p>
 
-      <div class="simulator-wrapper">
-        <div class="s26-screen">
-          <!-- BOOT OVERLAY -->
-          <div id="bootOverlay" class="boot-overlay">
-            <div class="text-center">
-              <span class="boot-logo">ŠtaKlopati</span>
-              <div class="spinner"></div>
-              <span class="boot-sub">Učitavanje interfejsa...</span>
+          <div class="sim-city-selector-box">
+            <span class="sim-selector-label">Promeni aktivan grad u prikazu telefona:</span>
+            <div class="sim-city-buttons">
+              <button type="button" class="sim-city-btn active" onclick="selectSimCity(this, 'Nova Pazova')">Nova Pazova</button>
+              <button type="button" class="sim-city-btn" onclick="selectSimCity(this, 'Stara Pazova')">Stara Pazova</button>
+              <button type="button" class="sim-city-btn" onclick="selectSimCity(this, 'Inđija')">Inđija</button>
+              <button type="button" class="sim-city-btn" onclick="selectSimCity(this, 'Batajnica')">Batajnica</button>
             </div>
           </div>
 
-          <!-- APP HEADER -->
-          <div class="app-header">
-            <div class="app-brand">
-              <span class="text-steel">ŠtaKlopati</span>
-              <span class="city-tag">Srbija · Gradska mreža</span>
-            </div>
-            <div class="app-controls">
-              <span class="lang-btn">SRB</span>
-            </div>
-          </div>
+          <ul class="sim-feature-points">
+            <li><strong>Trenutni poziv i meni:</strong> Korisnik vidi radno vreme, kompletnu ponudu sa cenama i jednim dodirom poziva restoran bez posrednika.</li>
+            <li><strong>Lokalni centar po opštinama:</strong> Svaki grad ima sopstvenu listu lokala, lokalnih oglasa za posao i B2B banera.</li>
+            <li><strong>Pozadinski striming radio:</strong> Zadržava korisnike u aplikaciji tokom celog dana, višestruko podižući vrednost oglasnog prostora.</li>
+          </ul>
+        </div>
 
-          <!-- 3 TAB SWITCHER -->
-          <div class="tab-bar">
-            <button class="tab-btn active" onclick="switchTab('restorani')">Restorani</button>
-            <button class="tab-btn" onclick="switchTab('radio')">Radio</button>
-            <button class="tab-btn" onclick="switchTab('oglasi')">Lokalni oglasi</button>
-          </div>
+        <div class="simulator-wrapper">
+          <div class="s26-screen">
+            <div class="phone-notch-bar" aria-hidden="true"></div>
 
-          <!-- TAB CONTENT: RESTORANI -->
-          <div id="tab-restorani" class="tab-content active">
-            <div class="card-restaurant premium">
-              <div class="card-header">
-                <span class="badge-premium">ISTAKNUTI PARTNER</span>
-                <span class="badge-open">Otvoreno</span>
-                <h3>Pizzeria &amp; Grill Bambino</h3>
-              </div>
-              <p class="time-info">08:00 - 24:00 · Sopstvena dostava (0% provizije)</p>
-              <div class="card-actions">
-                <button class="btn-menu">Jelovnik i cene</button>
-                <button class="btn-call">Pozovi lokal</button>
+            <!-- BOOT OVERLAY SA STAKLOPATI LOGOTIPOM -->
+            <div id="bootOverlay" class="boot-overlay">
+              <div class="text-center">
+                <div class="boot-logo-circle">
+                  <img src="/staklopati/staklopati-logo.jpg" alt="ŠtaKlopati" width="76" height="76">
+                </div>
+                <span class="boot-logo brand-script">ŠtaKlopati</span>
+                <div class="spinner"></div>
+                <span class="boot-sub">Učitavanje gradske mreže...</span>
               </div>
             </div>
 
-            <div class="card-restaurant">
-              <div class="card-header">
-                <span class="badge-basic">OSNOVNI UPIS</span>
-                <span class="badge-open">Otvoreno</span>
-                <h3>Leskovački roštilj Kod Dode</h3>
+            <!-- APP HEADER -->
+            <div class="app-header">
+              <div class="app-brand-row">
+                <img src="/staklopati/staklopati-logo.jpg" alt="ŠtaKlopati" width="34" height="34" class="app-mini-logo">
+                <div class="app-brand">
+                  <span class="brand-script app-script-sm">ŠtaKlopati</span>
+                  <span id="simActiveCity" class="city-tag">Nova Pazova · Lokalni centar</span>
+                </div>
               </div>
-              <p class="time-info">09:00 - 23:00 · Besplatan upis u bazu</p>
-              <div class="card-actions">
-                <button class="btn-menu">Jelovnik i cene</button>
-                <button class="btn-call">Pozovi lokal</button>
+              <div class="app-controls">
+                <span class="lang-btn">SRB</span>
               </div>
             </div>
 
-            <button class="btn-add-restaurant">
-              + Prijavi novi restoran ili ažuriraj cenovnik
-            </button>
-          </div>
+            <!-- 3 TAB SWITCHER -->
+            <div class="tab-bar">
+              <button type="button" class="tab-btn active" onclick="switchTab('restorani')">Restorani</button>
+              <button type="button" class="tab-btn" onclick="switchTab('radio')">Radio</button>
+              <button type="button" class="tab-btn" onclick="switchTab('oglasi')">Lokalni oglasi</button>
+            </div>
 
-          <!-- TAB CONTENT: RADIO -->
-          <div id="tab-radio" class="tab-content">
-            <div class="radio-card text-center">
-              <div class="radio-visualizer">
-                <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+            <!-- TAB CONTENT: RESTORANI -->
+            <div id="tab-restorani" class="tab-content active">
+              <div class="card-restaurant premium">
+                <div class="card-header">
+                  <span class="badge-premium">ISTAKNUTI PARTNER</span>
+                  <span class="badge-open">Otvoreno</span>
+                  <h3>Pizzeria &amp; Grill Bambino</h3>
+                </div>
+                <p class="time-info">08:00 - 24:00 · Sopstvena dostava (0% provizije)</p>
+                <div class="card-actions">
+                  <button type="button" class="btn-menu">Jelovnik i cene</button>
+                  <button type="button" class="btn-call">Pozovi lokal</button>
+                </div>
               </div>
-              <h4>Radio ŠtaKlopati · Lokalni strim</h4>
-              <p class="playing-info">Uživo program: muzika, lokalne informacije i uključenja</p>
-              <span class="yt-premium-tag">Radi u pozadini pri zaključanom ekranu telefona</span>
-            </div>
-          </div>
 
-          <!-- TAB CONTENT: OGLASI -->
-          <div id="tab-oglasi" class="tab-content">
-            <div class="job-card">
-              <span class="job-tag">POSAO U UGOSTITELJSTVU</span>
-              <h4>Potreban roštilj majstor i dostavljač</h4>
-              <p class="job-sub">Direktan oglas lokalnog restorana za publiku iz istog grada</p>
-            </div>
-            <div class="job-card">
-              <span class="job-tag">LOKALNI B2B PROSTOR</span>
-              <h4>Zakup gradskog banera za lokalne firme</h4>
-              <p class="job-sub">Svaki grad u aplikaciji ima sopstveni izdvojen oglasni prostor</p>
-            </div>
-          </div>
+              <div class="card-restaurant">
+                <div class="card-header">
+                  <span class="badge-basic">BESPLATAN UPIS</span>
+                  <span class="badge-open">Otvoreno</span>
+                  <h3>Leskovački roštilj Kod Dode</h3>
+                </div>
+                <p class="time-info">09:00 - 23:00 · Direktan kontakt restorana</p>
+                <div class="card-actions">
+                  <button type="button" class="btn-menu">Jelovnik i cene</button>
+                  <button type="button" class="btn-call">Pozovi lokal</button>
+                </div>
+              </div>
 
+              <button type="button" class="btn-add-restaurant">
+                + Prijavi novi restoran ili ažuriraj cenovnik
+              </button>
+            </div>
+
+            <!-- TAB CONTENT: RADIO -->
+            <div id="tab-radio" class="tab-content">
+              <div class="radio-card text-center">
+                <div class="radio-visualizer">
+                  <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                </div>
+                <h4>Radio ŠtaKlopati · Lokalni strim</h4>
+                <p class="playing-info">Uživo program: muzika, lokalne informacije i uključenja</p>
+                <span class="yt-premium-tag">Radi u pozadini pri zaključanom ekranu telefona</span>
+              </div>
+            </div>
+
+            <!-- TAB CONTENT: OGLASI -->
+            <div id="tab-oglasi" class="tab-content">
+              <div class="job-card">
+                <span class="job-tag">POSAO U UGOSTITELJSTVU</span>
+                <h4>Potreban roštilj majstor i dostavljač</h4>
+                <p class="job-sub">Direktan oglas lokalnog restorana za publiku iz istog grada</p>
+              </div>
+              <div class="job-card">
+                <span class="job-tag">LOKALNI B2B PROSTOR</span>
+                <h4>Zakup gradskog banera za lokalne firme</h4>
+                <p class="job-sub">Svaki grad u aplikaciji ima sopstveni izdvojen oglasni prostor</p>
+              </div>
+            </div>
+
+            <div class="phone-home-bar" aria-hidden="true"></div>
+          </div>
         </div>
       </div>
     </div>
@@ -210,12 +328,12 @@
 
       <div class="calc-box">
         <div class="calc-control">
-          <label>Broj aktivnih gradova u mreži: <strong id="gradoviValue">30</strong></label>
+          <label for="gradoviSlider">Broj aktivnih gradova u mreži: <strong id="gradoviValue">30</strong></label>
           <input type="range" id="gradoviSlider" min="1" max="60" value="30" oninput="updateCalc()">
         </div>
 
         <div class="calc-control">
-          <label>Prosečan broj istaknutih restorana po gradu (50 € mesečno): <strong id="restoraniValue">5</strong></label>
+          <label for="restoraniSlider">Prosečan broj istaknutih restorana po gradu (50 € mesečno): <strong id="restoraniValue">5</strong></label>
           <input type="range" id="restoraniSlider" min="1" max="15" value="5" oninput="updateCalc()">
         </div>
 
@@ -234,7 +352,7 @@
           </div>
           <div class="res-total">
             <span>Ukupan mesečni prihod (MRR):</span>
-            <strong id="mrrRes" class="text-steel">23.250 € / mesec</strong>
+            <strong id="mrrRes" class="text-teal">23.250 € / mesec</strong>
           </div>
           <div class="res-annual">
             <span>Godišnji nivo prihoda (skalabilno do ~78.000 € mesečno na punom nacionalnom nivou):</span>
@@ -270,7 +388,7 @@
           <div class="founder-cta-row">
             <a href="mailto:dusanbalesevic7@gmail.com" class="btn-primary">dusanbalesevic7@gmail.com</a>
             <a href="tel:+381654002972" class="btn-secondary">+381 65 400 2972</a>
-            <a href="https://dusan-balesevic.vercel.app/" class="btn-portfolio-inline">Inženjerski portfolio i R&amp;D radovi →</a>
+            <a href="https://dusan-balesevic.vercel.app/" class="btn-portfolio-inline">Lični R&amp;D portfolio autora →</a>
           </div>
         </div>
       </div>
@@ -280,7 +398,11 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container flex-between nav-wrap">
-      <p>© 2026 ŠtaKlopati · Autor: Dušan Balešević (Nova Pazova, Srbija)</p>
+      <div class="footer-brand-line">
+        <img src="/staklopati/staklopati-logo.jpg" alt="ŠtaKlopati" width="24" height="24" class="footer-mini-logo">
+        <span class="brand-script footer-script">ŠtaKlopati</span>
+        <span>· Autor: Dušan Balešević (Nova Pazova, Srbija)</span>
+      </div>
       <p class="footer-links">
         <a href="mailto:dusanbalesevic7@gmail.com">dusanbalesevic7@gmail.com</a>
         <span>·</span>
