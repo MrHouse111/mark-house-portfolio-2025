@@ -834,8 +834,12 @@ body.staklopati-hub .btn-secondary:hover {
 .tab-bar {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
+  gap: 5px;
   margin-bottom: 16px;
+}
+
+.tab-bar.tab-bar-four {
+  grid-template-columns: repeat(4, 1fr);
 }
 
 .tab-btn {
@@ -947,6 +951,78 @@ body.staklopati-hub .btn-secondary:hover {
   font-weight: 500;
   cursor: pointer;
   margin-top: 6px;
+}
+
+/* GRADSKI ČAT & DM INBOKS SIMULATOR STILOVI */
+.chat-profile-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  background: rgba(25, 230, 210, 0.08);
+  border: 1px solid rgba(25, 230, 210, 0.32);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.chat-approved-tag {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 600;
+  color: var(--brand-teal);
+  letter-spacing: 0.03em;
+}
+
+.chat-user-line {
+  font-size: 0.72rem;
+  color: var(--text-light);
+  margin-top: 2px;
+}
+
+.chat-inbox-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 600;
+  background: var(--brand-teal);
+  color: #041517;
+  padding: 4px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.chat-msg-card {
+  background: rgba(14, 25, 34, 0.88);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 11px 13px;
+  margin-bottom: 9px;
+}
+
+.chat-msg-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-size: 0.73rem;
+}
+
+.chat-msg-top strong {
+  color: var(--brand-teal);
+}
+
+.chat-msg-top span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--text-gray);
+}
+
+.chat-msg-card p {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  line-height: 1.48;
 }
 
 .radio-card {

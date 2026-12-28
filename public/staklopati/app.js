@@ -39,7 +39,7 @@ function selectSimCity(btnEl, cityName) {
 }
 
 function switchTab(tabName) {
-  const tabs = ["restorani", "radio", "oglasi"];
+  const tabs = ["restorani", "chat", "radio", "oglasi"];
   tabs.forEach((t) => {
     const el = document.getElementById(`tab-${t}`);
     if (el) el.classList.remove("active");

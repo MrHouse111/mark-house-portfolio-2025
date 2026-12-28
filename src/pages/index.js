@@ -14,7 +14,7 @@ const DATA = {
     meta: {
       title: 'Dušan Balešević | AI & Security Inženjer, R&D',
       description:
-        'Inženjerski portfolio i R&D radovi Dušana Baleševića. Veštačka inteligencija, duboka korelacija podataka, sajber-bezbednost (Meta Whitehat Hall of Fame), Teslijanski sistemski pristup i produkcione platforme.'
+        'Inženjerski portfolio i R&D radovi Dušana Baleševića (programerski pseudonim Mark House). Veštačka inteligencija, nelinearna korelacija kompleksnih sistema, sajber-bezbednost (Meta Whitehat Hall of Fame), Teslijanski pristup i produkcione platforme.'
     },
     nav: {
       research: 'Istraživanja i R&D',
@@ -23,72 +23,73 @@ const DATA = {
       contact: 'Kontakt'
     },
     hero: {
-      status: 'Dostupan za stratešku R&D saradnju',
+      status: 'Otvoren za stratešku R&D saradnju i pionirske projekte',
       location: 'Nova Pazova, Srbija',
       name: 'Dušan Balešević',
-      title: 'AI & Security Inženjer. Istraživač kompleksnih sistema i Teslinog nasleđa.',
-      lead: 'Bavim se razvojem produkcionih softverskih platformi, arhitekturom veštačke inteligencije za duboku korelaciju podataka i bezbednošću komunikacionih sistema. Zvanično sam nagrađen od strane kompanije Meta (Facebook / WhatsApp) u okviru Whitehat Hall of Fame programa i nosilac sam Google AI i Cloud sertifikata.',
-      ctaContact: 'Zakaži sastanak',
-      ctaProjects: 'Pregled projekata',
-      captionRole: 'Inženjer softverskih i AI sistema',
+      handleNote: 'Programerski i security-research pseudonim na GitHub-u: Mark House (@MrHouse111)',
+      title: 'AI & Security Inženjer. Graditelj nekonvencionalnih sistema i istraživač Teslinog nasleđa.',
+      lead: 'Ne prihvatam ulogu još jedne cigle u zidu, niti ciljam na male stvari poput običnog posla ili unapred dodeljene uloge u tuđem šablonu. Ono što me izdvaja jeste sposobnost da uočim veze tamo gde ih većina ljudi ne vidi i da naizgled najluđe ideje sopstvenim rukama i kodom pretvorim u žive, dokazive sisteme. Zvanično sam nagrađen od kompanije Meta (Facebook / WhatsApp Whitehat Hall of Fame) i nosilac sam Google AI i Cloud sertifikata.',
+      ctaContact: 'Predlog za sastanak',
+      ctaProjects: 'Razvijeni sistemi',
+      captionRole: 'AI & Security Inženjer (Dev handle: Mark House)',
       captionLoc: 'Nova Pazova (15 min od Beograda i Šimanovaca)',
       metrics: [
         { k: 'Sajber-bezbednost', v: 'Meta Whitehat Hall of Fame (2024)' },
         { k: 'Google ekosistem', v: 'Developer Program Premium Tier (11 bedževa)' },
-        { k: 'Produkcija', v: 'Web, Native Android (Kotlin/Flutter) i Cloud' },
-        { k: 'Istraživački fokus', v: 'Teslijanski principi i AI korelacija podataka' }
+        { k: 'R&D korelacije', v: '2,5M+ tačaka / ~20 fizičkih i društvenih domena' },
+        { k: 'Produkcija', v: 'Web, Native Android (Google Play) i Cloud' }
       ]
     },
     rd: {
-      index: '01 / ISTRAŽIVAČKI RAD I INŽENJERSKA FILOZOFIJA',
-      heading: 'Teslijanski pristup sistemima i napredni AI R&D',
+      index: '01 / LIČNI PEČAT, TESLIJANSKI PRISTUP I ISTRAŽIVAČKI RAD',
+      heading: 'Pretvaranje smelih hipoteza u merljive inženjerske sisteme',
       intro1:
-        'Kao Teslijanac i dugogodišnji proučavalac naučnog rada Nikole Tesle, tehničkim problemima ne pristupam kroz gotove šablone, već kroz posmatranje sistema kao celine: uzročno-posledičnih veza, rezonancije, energetske i informacione efikasnosti.',
+        'Većina ljudi prihvata postavljene granice i traži svoje sigurno mesto unutar postojećeg zida. Moj pristup je suprotan: zanima me ono što drugi previđaju ili proglašavaju nemogućim dok se ne napravi i ne dokaže u praksi.',
       intro2:
-        'Pored komercijalnog softvera koji samostalno izvodim od nule do produkcije, radim na istraživačkim projektima koji spajaju fiziku, industrijske procese, sajber-bezbednost i savremene AI modele.',
+        'Kao Teslijanac i dugogodišnji proučavalac naučnog rada Nikole Tesle, problemima ne pristupam kroz gotove korporativne kalupe, već posmatram prirodu, tehniku i društvo kao jedinstven spregnuti sistem: kroz rezonanciju, fazna kašnjenja, uzročno-posledične lance i energetsko-informacionu efikasnost.',
       items: [
         {
           code: 'R&D-01',
-          area: 'Visokodimenzionalna obrada podataka',
-          title: 'Duboka korelacija podataka uz pomoć AI sistema',
-          body: 'Razvio sam sopstvenu metodologiju i arhitekturu AI sistema namenjenu otkrivanju skrivenih korelacionih zakonitosti u velikim i naizgled nepovezanim skupovima podataka. Koncept je postavljen tako da za eksperimentalni dokaz u punoj skali zahteva veću AI procesorsku snagu (HPC / GPU resurse). Ukoliko se polazna hipoteza eksperimentalno potvrdi na takvoj infrastrukturi, rezultat ulazi u domen fundamentalnog naučnog otkrića najvišeg svetskog (Nobel) ranga.',
-          spec: 'Status: Postavljena algoritamska i teorijska osnova. Detalje modela predstavljam isključivo uživo na sastanku.'
+          area: 'Nelinearna dinamika, geofizika i spregnuti kompleksni sistemi',
+          title: 'Duboka korelacija raznorodnih fizičkih i društvenih procesa pomoću AI sistema',
+          body: 'Polazeći od Tesline ideje da prividno nepovezani prirodni i ljudski procesi deluju kao spregnuti oscilatori unutar istog sistema, razvio sam eksperimentalni AI motor za otkrivanje posrednih, višestepeno povezanih zakonitosti između potpuno različitih oblasti. Prototip je već izgrađen i testiran na više od 2,5 miliona istorijskih zapisa i preko 1,5 miliona nelinearnih hipoteza kroz skoro 20 domena: geomagnetnu i solarnu aktivnost, seizmičke i hidrološke oscilacije udaljenih slivova, atmosferske i barometarske šokove, kolektivnu ljudsku pažnju sa biološkim kašnjenjem i makro-tržišna kretanja. Svaki nalaz prolazi višegodišnju slepu proveru na zaključanim podacima uz stroge sintetičke šum-kontrole (Block-Bootstrap placebo test). Za širenje modela na hiljade globalnih senzorskih serija visoke rezolucije potrebna je ozbiljna HPC / GPU procesorska snaga, a puna eksperimentalna potvrda uočene zakonitosti na toj skali nosi potencijal fundamentalnog naučnog otkrića najvišeg svetskog (Nobel) ranga.',
+          spec: 'Napomena: Zbog obima rezultata i prirode živog eksperimentalnog modela koji nije prikladno svoditi na kratak javni tekst, rad sistema i nalaze bih vrlo rado pokazao i prošao uživo na sastanku.'
         },
         {
           code: 'R&D-02',
           area: 'Defanzivni sajber R&D i autonomni agenti',
           title: 'Bezbednost protokola, telemetrije i multi-agentnih AI mreža',
-          body: 'Projektovanje zatvorenih više-agentnih AI sistema sa determinističkom kontrolom izlaza, kao i revizija sigurnosti autentifikacionih i komunikacionih kanala. Praktični rad je međunarodno potvrđen pronalaskom kritičnog propusta dvofaktorske zaštite (2FA Bypass) na aplikaciji WhatsApp.',
-          spec: 'Primena: Vazduhoplovni i autonomni sistemi, zaštita kritične infrastrukture, korporativni R&D.'
+          body: 'Projektovanje zatvorenih više-agentnih AI sistema sa determinističkom kontrolom izlaza, kao i dubinska revizija sigurnosti autentifikacionih i komunikacionih kanala. Praktični rad je međunarodno potvrđen samostalnim pronalaskom kritičnog propusta dvofaktorske zaštite (2FA Bypass) na aplikaciji WhatsApp.',
+          spec: 'Primena: Vazduhoplovni i autonomni sistemi, zaštita kritične infrastrukture i R&D komunikacija.'
         },
         {
           code: 'R&D-03',
           area: 'Threat Intelligence i OSINT forenzika',
           title: 'Deep Web i Dark Web istraživanja',
-          body: 'Istraživački rad i razvoj namenskih analitičkih alata za dubinsko pretraživanje i praćenje Deep Web i Dark Web izvora, korelaciju kompromitovanih baza podataka, analizu izloženosti kredencijala i rano upozoravanje na bezbednosne pretnje.',
-          spec: 'Metodologija: Etičko bezbednosno istraživanje, forenzika curenja podataka i proaktivna zaštita sistema.'
+          body: 'Razvoj namenskih analitičkih alata za dubinsko praćenje Deep Web i Dark Web izvora, korelaciju kompromitovanih baza podataka, analizu izloženosti kredencijala i rano upozoravanje na bezbednosne pretnje.',
+          spec: 'Metodologija: Etičko bezbednosno istraživanje, forenzika curenja podataka i proaktivna odbrana.'
         }
       ]
     },
     systems: {
       index: '02 / RAZVIJENI SISTEMI I PLATFORME',
-      heading: 'Produkcioni softver i pionirski tržišni modeli',
-      featuredTag: 'GLAVNI KOMERCIJALNI I LOGISTIČKI PROJEKAT',
-      featuredTitle: 'ŠtaKlopati: Nacionalna ugostiteljska mreža i centralizovani logistički Habovi',
+      heading: 'Produkcioni softver i unikatni tržišni modeli',
+      featuredTag: 'GLAVNI MEDIJSKO-UGOSTITELJSKI I LOGISTIČKI EKOSISTEM',
+      featuredTitle: 'ŠtaKlopati: Svi restorani, lokalni radio i gradski čat na jednom mestu + centralizovani Habovi',
       featuredDesc:
-        'Kompletno izgrađena domaća platforma (aktivna Android aplikacija na Google Play prodavnici v5.0, veb portal, lokalni striming radio i gradska mreža). Projekat je arhitekturno postavljen u dve etape, stvarajući poslovni i logistički model kakav još niko u svetu nije sproveo u praksi:',
-      stage1Label: 'ETAPA 1 / SADAŠNJOST',
-      stage1Title: 'Digitalna pokrivenost 90 do 99% restorana u Srbiji',
+        'Kompletno izgrađena produkciona platforma (Android aplikacija na Google Play prodavnici v5.0, veb portal i striming radio). Za razliku od svetskih aplikacija za dostavu koje zbog provizije od 30% rade samo sa malim brojem odabranih lokala, ŠtaKlopati daje besplatan osnovni upis svim restoranima u gradu, spajajući svakodnevnu publiku, medij i buduću logistiku u dve etape:',
+      stage1Label: 'ETAPA 1 / USPEŠAN PILOT I NACIONALNI MEDIJSKI DOMET',
+      stage1Title: 'Ceo izbor restorana u gradu, Radio i Google-odobren Gradski čat bez registracije',
       stage1Text:
-        'Potpuno besplatan upis za sve restorane po gradovima Srbije, bez uzimanja 30% provizije na porudžbine i bez troškova sopstvene kurirske službe. Platforma ostvaruje prihod kroz istaknute pozicije, lokalne gradske banere, striming radio visokog zadržavanja i viralni barter model.',
+        'U Novoj Pazovi je uspešno izveden živ pilot gde je pokrivena gotovo cela opština sa jelovnicima i model se odlično pokazao, dok su okolni gradovi postavljeni u bazu i spremni za brzo širenje uz pozivni tim. Korisnici (radnici, direktori, porodice, mladi) ulaze jer jedino ovde vide ceo izbor hrane u svom mestu, a ostaju svakog dana uz pozadinski Radio ŠtaKlopati i Gradski čat sa profilima i DM inboksom (dojave o udesima, zastojima i patrolama, lokalno druženje i upoznavanje). Google je zvanično odobrio ovaj sistem profila i inboksa jer radi bez registracije i ostavljanja ličnih podataka (uređaj po instalaciji dobija svoj ID i početni profil nalik Reddit-u, uz slobodnu izmenu imena i slike), čime platforma dopire i do sve one publike koja više ne gleda TV, ne čita portale i ne sluša klasičan radio.',
       stage2Label: 'ETAPA 2 / CENTRALIZOVANA LOGISTIKA I NIŽI TROŠKOVI',
-      stage2Title: 'Lokalni ŠtaKlopati Habovi: ujedinjena dostava, električna autonomna vozila i dronovi',
+      stage2Title: 'Lokalni ŠtaKlopati Habovi: ujedinjeni dostavljači, autonomna EV vozila i dronovi',
       stage2Text:
-        'Po zauzimanju nacionalnog digitalnog tržišta, u gradovima se formiraju namenski ŠtaKlopati Habovi koji na jednoj lokaciji okupljaju glavne kuhinje brze hrane tog grada. Ujedinjeni dostavljači tada preuzimaju i razvoze hranu za sve kuhinje zajedno odjednom, čime se troškovi isporuke drastično smanjuju, dok Hab istovremeno služi kao polazna stanica za električna autonomna dostavna vozila na zemlji i krovni terminal za kargo dronove.',
-      featuredStack: 'Android (Google Play v5.0) · Next.js · Supabase PostgreSQL · AI obrada menija · Striming Radio',
-      featuredBtn: 'Otvori ŠtaKlopati Partner Hub',
+        'Na izgrađenu nacionalnu bazu korisnika i lokala nadovezuju se lokalni ŠtaKlopati Habovi koji okupljaju glavne kuhinje brze hrane jednog grada na jednoj adresi. Iz Haba ujedinjeni dostavljači preuzimaju i razvoze porudžbine za sve kuhinje objedinjeno u istoj turi, čime se troškovi isporuke drastično smanjuju, dok sam objekat služi kao polazna baza za električna autonomna dostavna vozila na zemlji i krovni terminal za kargo dronove.',
+      featuredStack: 'Android (Google Play v5.0) · Device-ID Chat & DM · Striming Radio · Next.js · Supabase',
+      featuredBtn: 'Otvori ŠtaKlopati Partnerski Hub',
       featuredHref: '/staklopati/',
-      tableHeading: 'Ostali realizovani inženjerski projekti',
+      tableHeading: 'Ostali inženjerski projekti (GitHub repozitorijumi pod pseudonimom Mark House / @MrHouse111)',
       otherProjects: [
         {
           name: 'Berza Plastičara Srbije',
@@ -133,10 +134,10 @@ const DATA = {
         },
         {
           year: '2023 - Danas',
-          title: 'Samostalni AI, Full-Stack i Security Inženjer',
+          title: 'Samostalni AI, Full-Stack i Security Inženjer (pseudonim: Mark House / @MrHouse111)',
           org: 'Arhitektura softverskih sistema i R&D · Nova Pazova',
           detail:
-            'Kompletan razvoj produkcionih veb i mobilnih ekosistema (ŠtaKlopati, Berza Plastičara Srbije), bezbednosna testiranja i istraživački rad na dubokoj AI korelaciji podataka.'
+            'Kompletan razvoj produkcionih veb i mobilnih ekosistema od nule do Google Play objave (ŠtaKlopati, Berza Plastičara Srbije), bezbednosna istraživanja i razvoj eksperimentalnog AI motora za nelinearnu korelaciju višemilionskih serija podataka.'
         },
         {
           year: '2023 - 2024',
@@ -157,13 +158,13 @@ const DATA = {
       badgesDesc:
         'Aktivni član Premium Tier nivoa Google Developer Programa sa potvrđenim praktičnim bedževima za razvoj Gemini AI agenata, Google Cloud inovacije i Android inženjering.',
       badgesList: [
-        'Google Developer Program Premium Tier (Dec 2026)',
-        'Gemini Agent Ready (Feb 2026)',
+        'Google Developer Program Premium Tier',
+        'Gemini Agent Ready',
         'Innovators Intermediate AI Skills Quest',
         'Google Cloud Innovator',
         'Project IDX User',
         'Cloud Shell in Cloud Documentation',
-        'Android Studio Rabbit Releases (Okt 2026)',
+        'Android Studio Rabbit Releases',
         'Android Studio User',
         'Chrome DevTools User',
         'Joined Google Developer Program',
@@ -172,20 +173,20 @@ const DATA = {
     },
     contact: {
       index: '04 / DIREKTAN KONTAKT',
-      heading: 'Razgovor i dugoročna saradnja',
-      text: 'Otvoren sam za sastanak povodom dugoročne inženjerske i R&D saradnje, ulaska u razvojni tim ili zajedničke realizacije opisanih komercijalnih i istraživačkih projekata.',
+      heading: 'Sastanak i dugoročna saradnja',
+      text: 'Otvoren sam za razgovor uživo povodom dugoročne R&D i inženjerske saradnje, uključivanja u razvojni tim i zajedničkog podizanja opisanih komercijalnih i istraživačkih sistema.',
       emailLabel: 'Elektronska pošta',
       phoneLabel: 'Telefon / WhatsApp / Viber',
       locationLabel: 'Lokacija',
       locationVal: 'Nova Pazova, Srbija',
-      copy: '© 2026 Dušan Balešević. Sva prava zadržana.'
+      copy: '© 2026 Dušan Balešević (GitHub dev handle: Mark House / @MrHouse111).'
     }
   },
   en: {
     meta: {
       title: 'Dušan Balešević | AI & Security Systems Engineer, R&D',
       description:
-        'Engineering portfolio and R&D work of Dušan Balešević. Artificial intelligence, deep data correlation, cybersecurity (Meta Whitehat Hall of Fame), Teslian systems thinking, and production software platforms.'
+        'Engineering portfolio and R&D work of Dušan Balešević (developer handle Mark House). Artificial intelligence, non-linear multi-domain data correlation, cybersecurity (Meta Whitehat Hall of Fame), Teslian systems engineering, and production platforms.'
     },
     nav: {
       research: 'Research & R&D',
@@ -194,72 +195,73 @@ const DATA = {
       contact: 'Contact'
     },
     hero: {
-      status: 'Available for strategic R&D collaboration',
+      status: 'Open for strategic R&D collaboration and pioneering builds',
       location: 'Nova Pazova, Serbia',
       name: 'Dušan Balešević',
-      title: 'AI & Security Engineer. Complex systems builder and Nikola Tesla heritage researcher.',
-      lead: 'I design production software platforms, high-dimensional AI data correlation architectures, and resilient communication security protocols. Officially inducted into the Meta (Facebook / WhatsApp) Whitehat Hall of Fame and Google Certified in AI and Cloud engineering.',
-      ctaContact: 'Schedule a meeting',
-      ctaProjects: 'View systems',
-      captionRole: 'AI & Software Systems Engineer',
+      handleNote: 'Developer & security-research handle on GitHub: Mark House (@MrHouse111)',
+      title: 'AI & Security Engineer. Unconventional systems builder and Nikola Tesla heritage researcher.',
+      lead: 'I refuse to be just another brick in the wall, and I do not aim for small conventional roles where one merely repeats existing templates. What sets my work apart is spotting systemic connections most people overlook and turning seemingly impossible ideas into working, verifiable software and engineering reality. Inducted into the Meta (Facebook / WhatsApp) Whitehat Hall of Fame and Google Certified in AI and Cloud.',
+      ctaContact: 'Propose a meeting',
+      ctaProjects: 'Engineered systems',
+      captionRole: 'AI & Security Engineer (Dev handle: Mark House)',
       captionLoc: 'Nova Pazova, Serbia (15 min from Belgrade)',
       metrics: [
         { k: 'Cybersecurity', v: 'Meta Whitehat Hall of Fame (2024)' },
         { k: 'Google Ecosystem', v: 'Developer Program Premium Tier (11 badges)' },
-        { k: 'Production Stack', v: 'Web, Native Android (Kotlin/Flutter) & Cloud' },
-        { k: 'Research Focus', v: 'Teslian Principles & AI Data Correlation' }
+        { k: 'Correlation R&D', v: '2.5M+ data points across ~20 domains' },
+        { k: 'Production Stack', v: 'Web, Native Android (Google Play) & Cloud' }
       ]
     },
     rd: {
-      index: '01 / RESEARCH & ENGINEERING PHILOSOPHY',
-      heading: 'Teslian systems engineering and deep-tech AI R&D',
+      index: '01 / MINDSET, TESLIAN PHILOSOPHY & RESEARCH',
+      heading: 'Turning bold hypotheses into measurable engineering systems',
       intro1:
-        'As a dedicated Teslian and long-term researcher of Nikola Tesla’s scientific work, I approach technical challenges by examining the complete system: causal relationships, resonance, and energy-information efficiency rather than copying conventional templates.',
+        'Most people accept predefined limits and settle into a fixed slot inside an existing wall. My focus is the exact opposite: investigating what others overlook and building concrete systems that prove unconventional ideas in practice.',
       intro2:
-        'Alongside commercial platforms built from scratch to production, my R&D work connects physical and industrial processes, defensive cybersecurity, and advanced AI architectures.',
+        'As a dedicated Teslian and long-term researcher of Nikola Tesla’s scientific work, I treat nature, technology, and human behavior as a single coupled system governed by resonance, phase lags, causal chains, and energy-information efficiency.',
       items: [
         {
           code: 'R&D-01',
-          area: 'High-dimensional data science',
-          title: 'Deep data correlation via AI systems',
-          body: 'Developed an original methodology and AI architecture aimed at discovering hidden correlation laws across large, heterogeneous datasets. Full-scale experimental verification requires dedicated high-performance AI compute (HPC / GPU infrastructure). If experimentally confirmed at scale, the hypothesis carries the potential for fundamental scientific discovery of the highest international (Nobel-tier) impact.',
-          spec: 'Status: Algorithmic and theoretical foundation established. Architecture presented exclusively in person.'
+          area: 'Non-linear dynamics, geophysics & coupled complex systems',
+          title: 'Deep cross-domain correlation of physical and social processes via AI',
+          body: 'Guided by Tesla’s principle that seemingly isolated natural and social phenomena act as coupled oscillators within one system, I built an experimental AI discovery engine to isolate indirect, multi-step correlations across unrelated domains. The prototype has already processed over 2.5 million historical records and 1.5+ million non-linear hypotheses across nearly 20 domains: solar and geomagnetic activity, seismic and hydrological basin oscillations, atmospheric barometric shocks, collective human attention with biological phase lags, and macro-market dynamics. Findings are validated across multi-year blind walk-forward periods against strict Block-Bootstrap synthetic-noise placebo controls. Scaling this search space to thousands of high-frequency global sensor streams requires dedicated HPC / GPU compute, carrying the potential for fundamental scientific discovery of the highest global (Nobel-class) impact.',
+          spec: 'Note: Because a live experimental engine and large validation datasets cannot be fairly reduced to a brief public summary, I would gladly demonstrate the working model and results in person during a meeting.'
         },
         {
           code: 'R&D-02',
           area: 'Defensive cyber R&D & autonomous agents',
           title: 'Protocol security, telemetry protection, and multi-agent AI',
-          body: 'Engineering closed-loop multi-agent AI systems with deterministic validation, paired with deep authentication and communication protocol auditing. Validated internationally through discovering a critical Two-Factor Authentication (2FA) bypass flaw in WhatsApp.',
+          body: 'Engineering closed-loop multi-agent AI systems with deterministic output control alongside deep authentication and communication protocol auditing. Validated internationally by discovering a critical Two-Factor Authentication (2FA) bypass flaw in WhatsApp.',
           spec: 'Scope: Aerospace and autonomous systems, critical infrastructure protection, enterprise R&D.'
         },
         {
           code: 'R&D-03',
           area: 'Threat Intelligence & OSINT forensics',
           title: 'Deep Web and Dark Web research',
-          body: 'Research and development of analytical tooling for monitoring Deep Web and Dark Web sources, correlating compromised databases, auditing credential exposure, and providing early cyber-threat intelligence.',
-          spec: 'Methodology: Ethical defensive security research, data breach forensics, and proactive system defense.'
+          body: 'Development of analytical tooling for monitoring Deep Web and Dark Web sources, correlating compromised databases, auditing credential exposure, and providing early cyber-threat intelligence.',
+          spec: 'Methodology: Ethical defensive security research, data breach forensics, and proactive defense.'
         }
       ]
     },
     systems: {
       index: '02 / ENGINEERED SYSTEMS & PLATFORMS',
-      heading: 'Production platforms and pioneering market models',
-      featuredTag: 'FLAGSHIP COMMERCIAL & LOGISTICS PLATFORM',
-      featuredTitle: 'ŠtaKlopati: National gastronomy network & centralized multi-modal Delivery Hubs',
+      heading: 'Production platforms and unique market models',
+      featuredTag: 'FLAGSHIP LOCAL MEDIA, GASTRONOMY & LOGISTICS ECOSYSTEM',
+      featuredTitle: 'ŠtaKlopati: Complete city restaurant directory, Radio & zero-registration City Chat + Delivery Hubs',
       featuredDesc:
-        'A production digital platform (live Android app on Google Play Store v5.0, web portal, local streaming radio, and city network) structured in two stages to build a category monopoly not yet executed anywhere globally:',
-      stage1Label: 'STAGE 1 / CURRENT',
-      stage1Title: 'Digital coverage of 90 to 99% of restaurants across Serbia',
+        'A production digital platform (live Android app on Google Play v5.0, web portal, and streaming radio). Unlike global delivery apps that charge 30% commission and list only a small fraction of venues, ŠtaKlopati offers free baseline listing to every restaurant in town, uniting daily local audience reach and future logistics in two stages:',
+      stage1Label: 'STAGE 1 / PROVEN PILOT & NATIONAL AUDIENCE REACH',
+      stage1Title: 'Every restaurant in town, Radio, and Google-approved zero-registration City Chat',
       stage1Text:
-        '100% free onboarding for restaurants across all cities without 30% order commissions and with zero courier fleet costs. Revenue is generated via sponsored placements, city-targeted B2B banners, high-retention streaming radio, and a viral barter loop.',
+        'A live pilot in Nova Pazova successfully onboarded nearly the entire municipality with full menus and strong traction, while neighboring towns are pre-seeded in the database ready for rapid call-team scaling. Residents open the app because it is the only place showing the complete food choice in town, and stay daily for background Radio ŠtaKlopati and the City Chat with user profiles and 1-on-1 DM Inbox (live traffic/accident/patrol alerts, local socializing, and dating). Google officially approved this profile and inbox architecture on Google Play because it requires zero registration or personal data (each device receives a unique install ID with a Reddit-style starter profile customizable at any time), reaching audiences that no longer watch TV, read web portals, or listen to FM radio.',
       stage2Label: 'STAGE 2 / CENTRALIZED LOGISTICS & COST REDUCTION',
       stage2Title: 'Local ŠtaKlopati Hubs: unified couriers, electric autonomous vehicles & cargo drones',
       stage2Text:
-        'Once national digital adoption is established, dedicated local ŠtaKlopati Hubs consolidate a city’s primary fast-food kitchens into a single facility. Unified couriers dispatch orders for all kitchens together at once to drastically reduce delivery costs, while the Hub simultaneously operates as a charging and dispatch base for ground electric autonomous delivery vehicles and rooftop cargo drones.',
-      featuredStack: 'Android (Google Play v5.0) · Next.js · Supabase PostgreSQL · AI Menu Processing · Streaming Radio',
+        'Built atop nationwide user and restaurant adoption, local ŠtaKlopati Hubs bring a city’s primary fast-food kitchens under one roof. Unified couriers dispatch orders for all kitchens in batched routes to drastically cut delivery cost per order, while the facility simultaneously serves as a base for ground electric autonomous delivery vehicles and rooftop cargo drones.',
+      featuredStack: 'Android (Google Play v5.0) · Device-ID Chat & DM · Streaming Radio · Next.js · Supabase',
       featuredBtn: 'Open ŠtaKlopati Partner Hub',
       featuredHref: '/staklopati/',
-      tableHeading: 'Other engineered production systems',
+      tableHeading: 'Other engineered systems (GitHub repositories under dev handle Mark House / @MrHouse111)',
       otherProjects: [
         {
           name: 'Serbian Plastics Exchange (Berza Plastičara)',
@@ -304,10 +306,10 @@ const DATA = {
         },
         {
           year: '2023 - Present',
-          title: 'Independent AI, Full-Stack & Security Systems Engineer',
+          title: 'Independent AI, Full-Stack & Security Engineer (handle: Mark House / @MrHouse111)',
           org: 'Software Architecture & R&D · Nova Pazova',
           detail:
-            'End-to-end engineering of web and mobile platforms (ŠtaKlopati, Serbian Plastics Exchange), application security assessments, and R&D in high-dimensional AI data correlation.'
+            'End-to-end engineering of production web and mobile ecosystems (ŠtaKlopati, Serbian Plastics Exchange), security research, and development of a multi-domain non-linear AI correlation engine across 2.5M+ data points.'
         },
         {
           year: '2023 - 2024',
@@ -328,13 +330,13 @@ const DATA = {
       badgesDesc:
         'Active Premium Tier member of the Google Developer Program with verified badges across Gemini AI agent engineering, Google Cloud innovation, and Android development.',
       badgesList: [
-        'Google Developer Program Premium Tier (Dec 2026)',
-        'Gemini Agent Ready (Feb 2026)',
+        'Google Developer Program Premium Tier',
+        'Gemini Agent Ready',
         'Innovators Intermediate AI Skills Quest',
         'Google Cloud Innovator',
         'Project IDX User',
         'Cloud Shell in Cloud Documentation',
-        'Android Studio Rabbit Releases (Oct 2026)',
+        'Android Studio Rabbit Releases',
         'Android Studio User',
         'Chrome DevTools User',
         'Joined Google Developer Program',
@@ -344,12 +346,12 @@ const DATA = {
     contact: {
       index: '04 / DIRECT CONTACT',
       heading: 'Meetings and long-term collaboration',
-      text: 'Available for a direct meeting regarding long-term engineering and R&D collaboration, joining an R&D team, or joint execution of the commercial and research projects presented above.',
+      text: 'Open for an in-person meeting regarding long-term R&D and engineering collaboration, joining a development team, and jointly scaling the commercial and research systems presented here.',
       emailLabel: 'Email',
       phoneLabel: 'Phone / WhatsApp / Viber',
       locationLabel: 'Location',
       locationVal: 'Nova Pazova, Serbia',
-      copy: '© 2026 Dušan Balešević. All rights reserved.'
+      copy: '© 2026 Dušan Balešević (GitHub dev handle: Mark House / @MrHouse111).'
     }
   }
 };
@@ -461,6 +463,10 @@ export default function Home() {
                 {t.hero.name}
               </h1>
 
+              <p className="mt-2 font-mono text-xs text-slate-400">
+                {t.hero.handleNote}
+              </p>
+
               <p className="mt-4 text-lg font-medium text-sky-400 sm:text-xl leading-snug max-w-2xl">
                 {t.hero.title}
               </p>
@@ -484,6 +490,14 @@ export default function Home() {
                   {t.hero.ctaProjects}
                 </a>
                 <a
+                  href="https://github.com/MrHouse111"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-line px-4 py-3 text-sm font-medium text-slate-300 hover:border-slate-600 hover:text-white transition"
+                >
+                  GitHub (@MrHouse111) <ArrowUpRight className="h-4 w-4 text-slate-400" />
+                </a>
+                <a
                   href="https://www.linkedin.com/in/mrhouse111/"
                   target="_blank"
                   rel="noreferrer"
@@ -494,7 +508,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Čist inženjerski portret bez neonskog blur šarenila */}
+            {/* Čist inženjerski portret */}
             <div className="lg:col-span-5">
               <div className="mx-auto max-w-sm lg:ml-auto lg:mr-0">
                 <div className="overflow-hidden rounded-lg border border-line bg-panel">
@@ -519,7 +533,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Specifikaciona traka sa vertikalnim linijama umesto 4 AI kartice */}
+          {/* Specifikaciona traka sa vertikalnim linijama */}
           <div className="mt-14 border-y border-line grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-line">
             {t.hero.metrics.map((m, i) => (
               <div key={i} className={`py-4 ${i === 0 ? 'sm:pr-5' : 'sm:px-5'}`}>
@@ -563,7 +577,7 @@ export default function Home() {
                     <p className="mt-2.5 text-sm leading-6 text-slate-300">
                       {item.body}
                     </p>
-                    <p className="mt-4 border-l-2 border-sky-400/60 pl-3 font-mono text-xs text-slate-400">
+                    <p className="mt-4 border-l-2 border-sky-400/60 pl-3 font-mono text-xs text-slate-400 leading-relaxed">
                       {item.spec}
                     </p>
                   </div>
@@ -782,20 +796,20 @@ export default function Home() {
                 </div>
                 <div className="flex items-center gap-5 font-mono">
                   <a
+                    href="https://github.com/MrHouse111"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-slate-300 hover:text-white transition"
+                  >
+                    GitHub (@MrHouse111) ↗
+                  </a>
+                  <a
                     href="https://www.linkedin.com/in/mrhouse111/"
                     target="_blank"
                     rel="noreferrer"
                     className="text-slate-300 hover:text-white transition"
                   >
                     LinkedIn ↗
-                  </a>
-                  <a
-                    href="https://github.com/MrHouse111"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-slate-300 hover:text-white transition"
-                  >
-                    GitHub ↗
                   </a>
                   <a
                     href="/staklopati/"
