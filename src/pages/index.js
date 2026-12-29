@@ -5,12 +5,13 @@ import {
   ArrowRight,
   Mail,
   Phone,
+  Play,
   Menu,
   X
 } from 'lucide-react';
 
-// Cim stigne link ka YouTube snimku, upisuje se ovde i dugme za video postaje odmah aktivno
-const YOUTUBE_ARCHIVE_URL = null;
+const YOUTUBE_ARCHIVE_URL = 'https://youtu.be/TYAM4iVIYBc';
+const YOUTUBE_VIDEO_ID = 'TYAM4iVIYBc';
 
 const DATA = {
   sr: {
@@ -270,6 +271,10 @@ const DATA = {
       imdbUrl: 'https://www.imdb.com/name/nm6779602/',
       videoBtnReady: 'Pogledaj arhivski video snimak (YouTube)',
       videoPendingNote: 'Arhivski video snimak iz 2014. (YouTube objava u pripremi)',
+      videoTag: 'ARHIVSKI VIDEO ZAPIS (2014) / YOUTUBE',
+      videoTitle: 'Arhivski snimak iz TV produkcije (2014) - Dušan Balešević („Baki")',
+      videoPlayLabel: 'Pokreni video u okviru stranice',
+      videoDirectLabel: 'Otvori direktno na YouTube-u',
       galleryHeading: 'Restaurisani arhivski kadrovi sa snimanja serije „Rok" i iz TV studija (2014)',
       galleryHint: 'Klikni na bilo koji kadar za pun prikaz (1280 x 720 HD)',
       closeLabel: 'Zatvori prikaz',
@@ -568,6 +573,10 @@ const DATA = {
       imdbUrl: 'https://www.imdb.com/name/nm6779602/',
       videoBtnReady: 'Watch archival video clip (YouTube)',
       videoPendingNote: '2014 archival video clip (YouTube upload in preparation)',
+      videoTag: 'ARCHIVAL VIDEO FOOTAGE (2014) / YOUTUBE',
+      videoTitle: '2014 Television Production Archival Video - Dušan Balešević ("Baki")',
+      videoPlayLabel: 'Play video inline',
+      videoDirectLabel: 'Open directly on YouTube',
       galleryHeading: 'Restored archival stills from "Rok" (2014) and television studio production',
       galleryHint: 'Click any frame for full 1280 x 720 HD view',
       closeLabel: 'Close preview',
@@ -615,6 +624,7 @@ export default function Home() {
   const [lang, setLang] = useState('sr');
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeStillIdx, setActiveStillIdx] = useState(null);
+  const [videoPlaying, setVideoPlaying] = useState(false);
   const lightboxRef = useRef(null);
   const t = DATA[lang];
 
@@ -1202,6 +1212,63 @@ export default function Home() {
                 </div>
               </div>
             </div>
+
+            {/* Click-to-play arhivski YouTube video blok (0 KB eksternih skripti pre klika) */}
+            {YOUTUBE_VIDEO_ID ? (
+              <div className="mt-8 overflow-hidden rounded-lg border border-line bg-panel">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line bg-[#0D1016] px-4 py-3 sm:px-5">
+                  <div>
+                    <p className="font-mono text-[11px] text-sky-400">{t.beyond.videoTag}</p>
+                    <p className="text-sm font-bold text-white">{t.beyond.videoTitle}</p>
+                  </div>
+                  <a
+                    href={YOUTUBE_ARCHIVE_URL}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-sky-400 hover:text-sky-300 transition"
+                  >
+                    {t.beyond.videoDirectLabel} (youtu.be/{YOUTUBE_VIDEO_ID})
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+
+                <div className="relative aspect-video w-full bg-black">
+                  {videoPlaying ? (
+                    <iframe
+                      src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_VIDEO_ID}?autoplay=1&rel=0`}
+                      title={t.beyond.videoTitle}
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                      className="h-full w-full border-0"
+                    />
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setVideoPlaying(true)}
+                      aria-label={t.beyond.videoPlayLabel}
+                      className="group relative flex h-full w-full items-center justify-center overflow-hidden text-left focus:outline-none focus:ring-2 focus:ring-sky-400 cursor-pointer"
+                    >
+                      <img
+                        src="/media/rok-2014-skuter-2.jpg"
+                        alt={t.beyond.videoTitle}
+                        width={1280}
+                        height={720}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover opacity-80 transition duration-300 group-hover:scale-[1.01] group-hover:opacity-90"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/30" />
+                      <div className="absolute inline-flex items-center gap-3 rounded-md border border-sky-400/60 bg-[#0A0C10]/90 px-5 py-3 text-sm font-semibold text-white shadow-xl transition group-hover:border-sky-400 group-hover:bg-[#10141B]">
+                        <span className="flex h-8 w-8 items-center justify-center rounded bg-sky-400 text-slate-950">
+                          <Play className="h-4 w-4 fill-current ml-0.5" />
+                        </span>
+                        <span>{t.beyond.videoPlayLabel}</span>
+                      </div>
+                    </button>
+                  )}
+                </div>
+              </div>
+            ) : null}
 
             {/* Galerija 4 restaurisana arhivska kadra (16:9, 1280x720) */}
             <div className="mt-10">
