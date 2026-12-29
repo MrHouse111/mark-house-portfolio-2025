@@ -152,9 +152,9 @@ const DATA = {
         {
           name: 'Rekonstrukcija LDPE Ekstrudera i Parametarski A0 CAD',
           repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
-          domain: 'Mašinsko-softverski inženjering · BRAĆA VUKOVIĆ DOO, Karađorđeva 103, Nova Pazova',
-          desc: 'Kompletna terenska rekonstrukcija i puštanje u rad linije za regranulaciju LDPE polimera (obrada kućišta tople seckalice, konusni reducir r160/r190 mm, prepravka ventilatora za zamenu sita, postolje silosa, trasa fi 110 i termička kalibracija 5 zona grejača 110 do 135 °C do prvih kvalitetnih granula bez slepljivanja), uz sopstveni Python generator ISO A0 (1189 x 841 mm) tehničkih nacrta.',
-          tech: 'Python · ReportLab A0 PDF · Mašinska obrada · 5-zonska kalibracija (110-135 °C)',
+          domain: 'Mašinsko-softverski inženjering · Partner: Mikra Plus (mikra-plus.ls.rs) · Objekat: BRAĆA VUKOVIĆ DOO, Nova Pazova',
+          desc: 'Kao fizičko lice i nezavisni partner firme Mikra Plus (inženjer Mikica, https://mikra-plus.ls.rs/rs/), angažovan za tehničke crteže i zajedničku terensku rekonstrukciju i puštanje u rad linije za regranulaciju LDPE polimera na adresi Karađorđeva 103 (obrada kućišta tople seckalice, konusni reducir r160/r190 mm, prepravka ventilatora za zamenu sita, postolje silosa, trasa fi 110 i termička kalibracija 5 zona grejača 110 do 135 °C do prvih kvalitetnih granula bez slepljivanja), uz sopstveni Python generator ISO A0 (1189 x 841 mm) tehničkih nacrta.',
+          tech: 'Python · ReportLab A0 PDF · Saradnja: Mikra Plus · 5-zonska kalibracija (110-135 °C)',
           url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
         },
         {
@@ -393,9 +393,9 @@ const DATA = {
         {
           name: 'LDPE Extruder Reconstruction & Parametric A0 CAD',
           repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
-          domain: 'Mechanical & software engineering · BRACA VUKOVIC DOO, Karadjordjeva 103, Nova Pazova',
-          desc: 'Full field reconstruction and live commissioning of an LDPE regranulation line (hot die-face pelletizer housing rework, r160/r190 mm conical reducer, lower blower screen-access modification, silo stand, fi 110 pipeline routing, and 5-zone thermal calibration 110 to 135 C producing uniform non-agglomerating pellets), paired with a Python ISO A0 (1189 x 841 mm) PDF schematic generator.',
-          tech: 'Python · ReportLab A0 PDF · Mechanical Rework · 5-Zone Calibration (110-135 C)',
+          domain: 'Mechanical & software engineering · Partner: Mikra Plus (mikra-plus.ls.rs) · Facility: BRACA VUKOVIC DOO, Nova Pazova',
+          desc: 'Independent engineering partner (individual contractor) working jointly with Mikra Plus (engineer Mikica, https://mikra-plus.ls.rs/rs/), engaged for ISO A0 technical drawings and joint field reconstruction/commissioning of an LDPE regranulation line at Karadjordjeva 103 (hot die-face pelletizer rework, r160/r190 mm conical reducer, lower blower screen-access modification, silo stand, fi 110 pipeline routing, and 5-zone thermal calibration 110 to 135 C producing uniform non-agglomerating pellets), paired with a Python ISO A0 (1189 x 841 mm) PDF schematic generator.',
+          tech: 'Python · ReportLab A0 PDF · Partner: Mikra Plus · 5-Zone Calibration (110-135 C)',
           url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
         },
         {
