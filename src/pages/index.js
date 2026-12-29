@@ -150,11 +150,11 @@ const DATA = {
           url: 'https://github.com/MrHouse111/ai-office-multi-agent-orchestrator'
         },
         {
-          name: 'Parametarska A0 CAD Automatizacija LDPE Ekstrudera',
+          name: 'Rekonstrukcija LDPE Ekstrudera i Parametarski A0 CAD',
           repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
-          domain: 'Mašinsko-softverski inženjering i industrijski procesi',
-          desc: 'Python inženjerski generator koji automatski sklapa, vektorizuje, kotira i iscrtava ISO A0 Landscape (1189 x 841 mm) PDF tehničke nacrte kompletnog postrojenja za ekstruziju i regranulaciju LDPE termoplastičnih masa (linija, pužni ekstruder i silos), uključujući gotov A0 PDF i rasterski pregled u repozitorijumu.',
-          tech: 'Python · ReportLab Vector PDF · Pillow · ISO A0 Tehnički Nacrti',
+          domain: 'Mašinsko-softverski inženjering · BRAĆA VUKOVIĆ DOO, Karađorđeva 103, Nova Pazova',
+          desc: 'Kompletna terenska rekonstrukcija i puštanje u rad linije za regranulaciju LDPE polimera (obrada kućišta tople seckalice, konusni reducir r160/r190 mm, prepravka ventilatora za zamenu sita, postolje silosa, trasa fi 110 i termička kalibracija 5 zona grejača 110 do 135 °C do prvih kvalitetnih granula bez slepljivanja), uz sopstveni Python generator ISO A0 (1189 x 841 mm) tehničkih nacrta.',
+          tech: 'Python · ReportLab A0 PDF · Mašinska obrada · 5-zonska kalibracija (110-135 °C)',
           url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
         },
         {
@@ -391,11 +391,11 @@ const DATA = {
           url: 'https://github.com/MrHouse111/ai-office-multi-agent-orchestrator'
         },
         {
-          name: 'Parametric A0 CAD Automation for LDPE Extrusion Plants',
+          name: 'LDPE Extruder Reconstruction & Parametric A0 CAD',
           repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
-          domain: 'Mechanical & software engineering automation',
-          desc: 'Python engineering generator assembling vector-bordered ISO A0 Landscape (1189 x 841 mm) PDF technical schematics for industrial LDPE polymer extrusion and regranulation lines (full line, screw extruder, and homogenization silo), including the generated A0 PDF and raster preview.',
-          tech: 'Python · ReportLab Vector PDF · Pillow · ISO A0 Schematics',
+          domain: 'Mechanical & software engineering · BRACA VUKOVIC DOO, Karadjordjeva 103, Nova Pazova',
+          desc: 'Full field reconstruction and live commissioning of an LDPE regranulation line (hot die-face pelletizer housing rework, r160/r190 mm conical reducer, lower blower screen-access modification, silo stand, fi 110 pipeline routing, and 5-zone thermal calibration 110 to 135 C producing uniform non-agglomerating pellets), paired with a Python ISO A0 (1189 x 841 mm) PDF schematic generator.',
+          tech: 'Python · ReportLab A0 PDF · Mechanical Rework · 5-Zone Calibration (110-135 C)',
           url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
         },
         {
