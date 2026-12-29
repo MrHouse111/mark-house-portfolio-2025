@@ -39,11 +39,11 @@ Inženjer softverskih i AI sistema, istraživač sajber-bezbednosti i dugogodiš
 
 Ne posmatram sebe kao još jednu ciglu u sistemu niti me pokreću uloge u kojima se samo ponavlja tuđi šablon. Moja glavna prednost je sposobnost da uočim sistemske veze tamo gde ih većina ljudi ne vidi i da smele, nekonvencionalne ideje sopstvenim rukama i kodom izvedem od nule do žive produkcije.
 
-U 2024. godini zvanično sam uvršten u Meta / Facebook Whitehat Security Hall of Fame nakon samostalnog pronalaska i odgovorne prijave kritičnog propusta dvofaktorske zaštite (2FA Bypass) na aplikaciji WhatsApp. Član sam Premium Tier nivoa Google Developer Programa (11 verifikovanih AI i Cloud bedževa), sa prethodnim rukovodećim iskustvom u realnoj fabričkoj proizvodnji.
+Zvanično sam nagrađen u okviru Meta / Facebook Bug Bounty programa (prijava #122212540058251853) nakon samostalnog pronalaska i odgovorne prijave višeplatformskog zaobilaženja biometrijske i PIN Chat Lock zaštite na aplikaciji WhatsApp. Član sam Premium Tier nivoa Google Developer Programa (11 verifikovanih AI i Cloud bedževa), sa prethodnim rukovodećim iskustvom u realnoj fabričkoj proizvodnji.
 
 Ključni R&D i produkcioni sistemi:
 • Eksperimentalna AI korelacija kompleksnih procesa: Razvoj nelinearnog AI motora ispitanog na preko 2,5 miliona istorijskih zapisa kroz skoro 20 fizičkih, geofizičkih, atmosferskih i društvenih domena (geomagnetna i solarna aktivnost, seizmika, hidrologija, barometarski šokovi i kolektivna dinamika) uz rigorozne sintetičke placebo kontrole.
-• ŠtaKlopati (Google Play v5.0, Web, Striming Radio i Gradski čat): Autor domaće platforme koja povezuje besplatan imenik svih restorana u gradu, pozadinski radio i Google-odobren gradski čat i DM sistem bez registracije (uspešno potvrđen pilot u Novoj Pazovi), uz drugu etapu centralizovanih gradskih Habova za ujedinjenu dostavu, električna autonomna vozila i kargo dronove.
+• ŠtaKlopati (Google Play v5.0, Web, Striming Radio, Gradski oglasi za posao i Gradski čat): Autor domaće platforme koja povezuje besplatan imenik svih restorana u gradu, pozadinski radio, lokalne oglase za posao i Google-odobren gradski čat i DM sistem bez registracije (uspešno potvrđen pilot u Novoj Pazovi), uz drugu etapu centralizovanih gradskih Habova za ujedinjenu dostavu, električna autonomna vozila i kargo dronove.
 • Sajber-bezbednost, Deep/Dark Web istraživanja i OSINT: Revizija autentifikacionih protokola, forenzika kompromitovanih baza i razvoj zatvorenih multi-agentnih AI mreža.
 • Industrijski softver i CAD automatizacija: Autor B2B platforme „Berza Plastičara Srbije“ (Kotlin Jetpack Compose + PWA) i Python parametarskih alata za 2D/3D tehničke šeme industrijskih ekstruzionih linija.
 

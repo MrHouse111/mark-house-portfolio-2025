@@ -14,11 +14,12 @@ const DATA = {
     meta: {
       title: 'Dušan Balešević | AI & Security Inženjer, R&D',
       description:
-        'Inženjerski portfolio i R&D radovi Dušana Baleševića (programerski pseudonim Mark House). Veštačka inteligencija, nelinearna korelacija kompleksnih sistema, sajber-bezbednost (Meta Whitehat Hall of Fame), Teslijanski pristup i produkcione platforme.'
+        'Inženjerski i R&D portfolio Dušana Baleševića (GitHub pseudonim Mark House / @MrHouse111). Veštačka inteligencija, nelinearna korelacija kompleksnih sistema, sajber-bezbednost (Meta Bug Bounty #122212540058251853), Teslijanski pristup i produkcione platforme.'
     },
     nav: {
-      research: 'Istraživanja i R&D',
-      projects: 'Sistemi i projekti',
+      research: 'R&D i filozofija',
+      stack: 'Oblasti i stek',
+      projects: 'Sistemi i kod',
       track: 'Priznanja i iskustvo',
       contact: 'Kontakt'
     },
@@ -28,102 +29,170 @@ const DATA = {
       name: 'Dušan Balešević',
       handleNote: 'Programerski i security-research pseudonim na GitHub-u: Mark House (@MrHouse111)',
       title: 'AI & Security Inženjer. Graditelj nekonvencionalnih sistema i istraživač Teslinog nasleđa.',
-      lead: 'Ne prihvatam ulogu još jedne cigle u zidu, niti ciljam na male stvari poput običnog posla ili unapred dodeljene uloge u tuđem šablonu. Ono što me izdvaja jeste sposobnost da uočim veze tamo gde ih većina ljudi ne vidi i da naizgled najluđe ideje sopstvenim rukama i kodom pretvorim u žive, dokazive sisteme. Zvanično sam nagrađen od kompanije Meta (Facebook / WhatsApp Whitehat Hall of Fame) i nosilac sam Google AI i Cloud sertifikata.',
+      lead: 'Ne prihvatam ulogu još jedne cigle u zidu, niti ciljam na male stvari poput običnog posla, funkcije ili unapred dodeljene uloge u tuđem šablonu. Ono što me izdvaja jeste sposobnost da uočim sistemske veze tamo gde ih većina ljudi uopšte ne vidi i da naizgled najluđe ideje sopstvenim rukama, inženjerskom disciplinom i kodom pretvorim u žive, dokazive sisteme. Nagrađen sam u okviru Meta / Facebook Bug Bounty programa (WhatsApp prijava #122212540058251853) i nosilac sam Google AI i Cloud sertifikata.',
       ctaContact: 'Predlog za sastanak',
-      ctaProjects: 'Razvijeni sistemi',
+      ctaProjects: 'Sistemi i GitHub kod',
+      ctaBounty: 'Meta Bug Bounty Repo',
       captionRole: 'AI & Security Inženjer (Dev handle: Mark House)',
       captionLoc: 'Nova Pazova (15 min od Beograda i Šimanovaca)',
       metrics: [
-        { k: 'Sajber-bezbednost', v: 'Meta Whitehat Hall of Fame (2024)' },
+        { k: 'Meta Whitehat / AppSec', v: 'WhatsApp Auth Bypass (#122212540058251853)' },
         { k: 'Google ekosistem', v: 'Developer Program Premium Tier (11 bedževa)' },
         { k: 'R&D korelacije', v: '2,5M+ tačaka / ~20 fizičkih i društvenih domena' },
-        { k: 'Produkcija', v: 'Web, Native Android (Google Play) i Cloud' }
+        { k: 'Produkcija', v: 'Kotlin/Compose, Next.js 15, Python CAD i AI Agenti' }
       ]
     },
     rd: {
       index: '01 / LIČNI PEČAT, TESLIJANSKI PRISTUP I ISTRAŽIVAČKI RAD',
       heading: 'Pretvaranje smelih hipoteza u merljive inženjerske sisteme',
       intro1:
-        'Većina ljudi prihvata postavljene granice i traži svoje sigurno mesto unutar postojećeg zida. Moj pristup je suprotan: zanima me ono što drugi previđaju ili proglašavaju nemogućim dok se ne napravi i ne dokaže u praksi.',
+        'Većina ljudi prihvata postavljene granice i traži svoje sigurno mesto unutar postojećeg zida. Moj pristup je suprotan: zanima me ono što drugi previđaju ili proglašavaju nemogućim dok se ne iskodira, ne izmeri i ne dokaže u praksi.',
       intro2:
         'Kao Teslijanac i dugogodišnji proučavalac naučnog rada Nikole Tesle, problemima ne pristupam kroz gotove korporativne kalupe, već posmatram prirodu, tehniku i društvo kao jedinstven spregnuti sistem: kroz rezonanciju, fazna kašnjenja, uzročno-posledične lance i energetsko-informacionu efikasnost.',
+      intro3:
+        'Spajam realno iskustvo rukovođenja fabričkim pogonima i procesnom opremom sa punim ciklusom razvoja softvera: od niske arhitekture baze, mobilnih klijenata i bezbednosne revizije protokola, do više-agentnih AI orkestratora.',
       items: [
         {
           code: 'R&D-01',
           area: 'Nelinearna dinamika, geofizika i spregnuti kompleksni sistemi',
           title: 'Duboka korelacija raznorodnih fizičkih i društvenih procesa pomoću AI sistema',
-          body: 'Polazeći od Tesline ideje da prividno nepovezani prirodni i ljudski procesi deluju kao spregnuti oscilatori unutar istog sistema, razvio sam eksperimentalni AI motor za otkrivanje posrednih, višestepeno povezanih zakonitosti između potpuno različitih oblasti. Prototip je već izgrađen i testiran na više od 2,5 miliona istorijskih zapisa i preko 1,5 miliona nelinearnih hipoteza kroz skoro 20 domena: geomagnetnu i solarnu aktivnost, seizmičke i hidrološke oscilacije udaljenih slivova, atmosferske i barometarske šokove, kolektivnu ljudsku pažnju sa biološkim kašnjenjem i makro-tržišna kretanja. Svaki nalaz prolazi višegodišnju slepu proveru na zaključanim podacima uz stroge sintetičke šum-kontrole (Block-Bootstrap placebo test). Za širenje modela na hiljade globalnih senzorskih serija visoke rezolucije potrebna je ozbiljna HPC / GPU procesorska snaga, a puna eksperimentalna potvrda uočene zakonitosti na toj skali nosi potencijal fundamentalnog naučnog otkrića najvišeg svetskog (Nobel) ranga.',
-          spec: 'Napomena: Zbog obima rezultata i prirode živog eksperimentalnog modela koji nije prikladno svoditi na kratak javni tekst, rad sistema i nalaze bih vrlo rado pokazao i prošao uživo na sastanku.'
+          body: 'Polazeći od Tesline ideje da prividno nepovezani prirodni i ljudski procesi deluju kao spregnuti oscilatori unutar istog sistema, razvio sam eksperimentalni AI motor za otkrivanje posrednih, višestepeno povezanih zakonitosti između potpuno različitih oblasti. Prototip je već izgrađen i ispitan na više od 2,5 miliona istorijskih zapisa i preko 1,5 miliona nelinearnih hipoteza kroz skoro 20 domena: geomagnetnu i solarnu aktivnost, seizmičke i hidrološke oscilacije udaljenih slivova, atmosferske i barometarske šokove, kolektivnu ljudsku pažnju sa biološkim kašnjenjem i makro-tržišna kretanja. Svaki nalaz prolazi višegodišnju slepu proveru na zaključanim podacima uz stroge sintetičke šum-kontrole (Block-Bootstrap placebo test). Za širenje modela na hiljade globalnih senzorskih serija visoke rezolucije potrebna je ozbiljna HPC / GPU procesorska snaga, a puna eksperimentalna potvrda uočene zakonitosti na toj skali nosi potencijal fundamentalnog naučnog otkrića najvišeg svetskog (Nobel) ranga.',
+          spec: 'Napomena: Zbog obima rezultata i prirode živog eksperimentalnog modela koji nije zahvalno svoditi na kratak javni opis, rad sistema i nalaze bih vrlo rado pokazao i prošao uživo na sastanku.'
         },
         {
           code: 'R&D-02',
-          area: 'Defanzivni sajber R&D i autonomni agenti',
-          title: 'Bezbednost protokola, telemetrije i multi-agentnih AI mreža',
-          body: 'Projektovanje zatvorenih više-agentnih AI sistema sa determinističkom kontrolom izlaza, kao i dubinska revizija sigurnosti autentifikacionih i komunikacionih kanala. Praktični rad je međunarodno potvrđen samostalnim pronalaskom kritičnog propusta dvofaktorske zaštite (2FA Bypass) na aplikaciji WhatsApp.',
-          spec: 'Primena: Vazduhoplovni i autonomni sistemi, zaštita kritične infrastrukture i R&D komunikacija.'
+          area: 'Defanzivni sajber R&D, autentifikacija i autonomni agenti',
+          title: 'Bezbednost komunikacionih protokola, biometrijskih barijera i multi-agentnih AI mreža',
+          body: 'Projektovanje zatvorenih više-agentnih AI radnih stanica sa lokalnim izvršnim mostovima i determinističkom kontrolom izlaza, uz dubinsku reviziju autentifikacionih i autorizacionih tokova u produkcionim aplikacijama. Praktični rad je zvanično potvrđen i nagrađen od strane kompanije Meta (prijava #122212540058251853) za samostalno otkrivanje višeplatformskog zaobilaženja PIN i biometrijske Chat Lock zaštite na aplikaciji WhatsApp (Android 15 i Windows 11 Desktop), što je potom ispravljeno u globalnom WhatsApp izdanju.',
+          spec: 'Javni tehnički izveštaj i Meta arhiva dostupni su u repozitorijumu: github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
+          repoUrl: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
+          repoLabel: 'Pogledaj Meta Bug Bounty tehnički repo (#122212540058251853)'
         },
         {
           code: 'R&D-03',
           area: 'Threat Intelligence i OSINT forenzika',
-          title: 'Deep Web i Dark Web istraživanja',
-          body: 'Razvoj namenskih analitičkih alata za dubinsko praćenje Deep Web i Dark Web izvora, korelaciju kompromitovanih baza podataka, analizu izloženosti kredencijala i rano upozoravanje na bezbednosne pretnje.',
+          title: 'Deep Web i Dark Web istraživanja i procena izloženosti sistema',
+          body: 'Istraživački rad i razvoj namenskih analitičkih alata za dubinsko pretraživanje i praćenje Deep Web i Dark Web izvora, korelaciju kompromitovanih baza podataka, analizu izloženosti kredencijala i rano upozoravanje na bezbednosne pretnje po korporativnu i kritičnu infrastrukturu.',
           spec: 'Metodologija: Etičko bezbednosno istraživanje, forenzika curenja podataka i proaktivna odbrana.'
         }
       ]
     },
+    stack: {
+      index: '02 / TEHNIČKE OBLASTI I INŽENJERSKA ARHITEKTURA',
+      heading: 'Četiri stuba praktične ekspertize: od AI modela do fabričkog pogona',
+      sub: 'Kompletan razvojni raspon koji omogućava da se složen sistem postavi, obezbedi, poveže sa fizičkim procesima i isporuči bez oslanjanja na velike posredničke timove.',
+      domains: [
+        {
+          code: 'DOMEN A',
+          title: 'AI Sistemi, Nelinearna Analitika i Orkestracija Agenata',
+          summary:
+            'Projektovanje multi-agentnih inženjerskih okruženja sa paralelnim rutiranjem modela (Gemini API, Groq Llama, MCP protokol), lokalnim Python izvršnim mostovima i statističkim cevovodima sa anti-leakage i Block-Bootstrap placebo validacijom.',
+          tags: ['Python', 'Google Gemini API', 'Multi-Agent MCP', 'Nelinearne serije', 'Block-Bootstrap', 'SQLite / PostgreSQL']
+        },
+        {
+          code: 'DOMEN B',
+          title: 'Sajber-Bezbednost, AppSec i Deep/Dark Web OSINT',
+          summary:
+            'Ispitivanje logičkih propusta u autentifikaciji, PIN/biometrijskim barijerama i međuprocesnim (Intent / Share) tokovima na mobilnim i desktop klijentima, uz OSINT forenziku kompromitovanih baza i zaštitu API ključeva.',
+          tags: ['Auth & Biometric Audit', 'Meta Whitehat #122212540058251853', 'Deep/Dark Web OSINT', 'Firestore Security Rules', 'AppSec']
+        },
+        {
+          code: 'DOMEN C',
+          title: 'Produkciono Mobilno i Veb Inženjerstvo',
+          summary:
+            'Izrada kompletnih nacionalnih i B2B platformi od nule do Google Play i Edge produkcije: Native Android klijenti, ultra-brze Zero-Bloat PWA aplikacije (<55 KB), pozadinski audio striming i čat arhitekture bez registracije zasnovane na ID-ju uređaja.',
+          tags: ['Kotlin', 'Jetpack Compose', 'Android SDK (Google Play)', 'Next.js 14/15', 'React 18/19', 'TypeScript', 'Tailwind CSS', 'Supabase / Firebase']
+        },
+        {
+          code: 'DOMEN D',
+          title: 'Industrijska Automatizacija, Polimeri i Parametarski CAD',
+          summary:
+            'Direktno iskustvo rukovođenja fabričkom ekstruzijom polimera i hemijsko-fizičkim postrojenjima za tretman voda (WWTP), pretočeno u Python alate za automatsko generisanje vektorskih ISO A0 mašinskih šema i procesnih proračuna.',
+          tags: ['Python ReportLab A0 CAD', 'LDPE Ekstruzija i Termodinamika', 'Hidraulične prese i regranulacija', 'WWTP Procesna Kontrola']
+        }
+      ]
+    },
     systems: {
-      index: '02 / RAZVIJENI SISTEMI I PLATFORME',
-      heading: 'Produkcioni softver i unikatni tržišni modeli',
+      index: '03 / RAZVIJENI SISTEMI I JAVNI GITHUB REPOZITORIJUMI',
+      heading: 'Produkcione platforme, otvoren inženjerski kod i unikatni tržišni modeli',
       featuredTag: 'GLAVNI MEDIJSKO-UGOSTITELJSKI I LOGISTIČKI EKOSISTEM',
-      featuredTitle: 'ŠtaKlopati: Svi restorani, lokalni radio i gradski čat na jednom mestu + centralizovani Habovi',
+      featuredTitle: 'ŠtaKlopati: Svi restorani, radio, gradski čat i oglasi za posao + centralizovani Habovi',
       featuredDesc:
-        'Kompletno izgrađena produkciona platforma (Android aplikacija na Google Play prodavnici v5.0, veb portal i striming radio). Za razliku od svetskih aplikacija za dostavu koje zbog provizije od 30% rade samo sa malim brojem odabranih lokala, ŠtaKlopati daje besplatan osnovni upis svim restoranima u gradu, spajajući svakodnevnu publiku, medij i buduću logistiku u dve etape:',
-      stage1Label: 'ETAPA 1 / USPEŠAN PILOT I NACIONALNI MEDIJSKI DOMET',
-      stage1Title: 'Ceo izbor restorana u gradu, Radio i Google-odobren Gradski čat bez registracije',
+        'Kompletno izgrađena produkciona platforma (Android aplikacija na Google Play prodavnici v5.0, veb portal i striming radio). Za razliku od svetskih aplikacija za dostavu koje zbog provizije od 30% rade samo sa malim brojem odabranih lokala, ŠtaKlopati daje besplatan osnovni upis svim restoranima u gradu, spajajući svakodnevnu publiku, lokalni medij, poslove i buduću logistiku u dve etape:',
+      stage1Label: 'ETAPA 1 / POTVRĐEN PILOT, GRADSKI ČAT I OGLASI ZA POSAO',
+      stage1Title: 'Ceo izbor restorana, Radio, Google-odobren čat bez registracije i gradski oglasi za posao',
       stage1Text:
-        'U Novoj Pazovi je uspešno izveden živ pilot gde je pokrivena gotovo cela opština sa jelovnicima i model se odlično pokazao, dok su okolni gradovi postavljeni u bazu i spremni za brzo širenje uz pozivni tim. Korisnici (radnici, direktori, porodice, mladi) ulaze jer jedino ovde vide ceo izbor hrane u svom mestu, a ostaju svakog dana uz pozadinski Radio ŠtaKlopati i Gradski čat sa profilima i DM inboksom (dojave o udesima, zastojima i patrolama, lokalno druženje i upoznavanje). Google je zvanično odobrio ovaj sistem profila i inboksa jer radi bez registracije i ostavljanja ličnih podataka (uređaj po instalaciji dobija svoj ID i početni profil nalik Reddit-u, uz slobodnu izmenu imena i slike), čime platforma dopire i do sve one publike koja više ne gleda TV, ne čita portale i ne sluša klasičan radio.',
+        'U Novoj Pazovi je uspešno izveden živ pilot gde je pokrivena gotovo cela opština sa jelovnicima i sistem se odlično pokazao, dok su okolni gradovi već uneti u bazu i spremni za brzo širenje uz pozivni tim. Obični ljudi, radnici, direktori, porodice i mladi ulaze jer jedino ovde vide ceo izbor hrane u svom mestu, a aplikaciju otvaraju svakog dana i zbog pozadinskog Radija ŠtaKlopati, lokalnih gradskih oglasa za posao koji privlače i radnike i poslodavce, kao i unikatnog Gradskog čata sa profilima i DM inboksom (dojave o udesima, zastojima i patrolama, lokalno druženje i upoznavanje). Google je zvanično odobrio ovaj sistem profila i DM poruka jer radi bez registracije i ostavljanja ličnih podataka (telefon pri instalaciji dobija svoj ID i početni profil nalik Reddit-u, uz slobodnu izmenu imena i slike), čime platforma dopire do čitave populacije u državi koja više ne gleda TV, ne čita portale i ne sluša klasičan radio.',
       stage2Label: 'ETAPA 2 / CENTRALIZOVANA LOGISTIKA I NIŽI TROŠKOVI',
       stage2Title: 'Lokalni ŠtaKlopati Habovi: ujedinjeni dostavljači, autonomna EV vozila i dronovi',
       stage2Text:
         'Na izgrađenu nacionalnu bazu korisnika i lokala nadovezuju se lokalni ŠtaKlopati Habovi koji okupljaju glavne kuhinje brze hrane jednog grada na jednoj adresi. Iz Haba ujedinjeni dostavljači preuzimaju i razvoze porudžbine za sve kuhinje objedinjeno u istoj turi, čime se troškovi isporuke drastično smanjuju, dok sam objekat služi kao polazna baza za električna autonomna dostavna vozila na zemlji i krovni terminal za kargo dronove.',
-      featuredStack: 'Android (Google Play v5.0) · Device-ID Chat & DM · Striming Radio · Next.js · Supabase',
+      featuredStack: 'Android (Google Play v5.0) · Device-ID Chat & DM · Gradski Oglasi za Posao · Striming Radio · Next.js · Supabase',
       featuredBtn: 'Otvori ŠtaKlopati Partnerski Hub',
       featuredHref: '/staklopati/',
-      tableHeading: 'Ostali inženjerski projekti (GitHub repozitorijumi pod pseudonimom Mark House / @MrHouse111)',
+      tableHeading: 'Pojedinačni javni inženjerski repozitorijumi (GitHub: Mark House / @MrHouse111)',
+      tableSub: 'Svaki projekat ispod vodi direktno na svoj posvećen javni GitHub repozitorijum sa izvornim kodom, tehničkom šemom ili arhivskom dokumentacijom.',
       otherProjects: [
         {
-          name: 'Berza Plastičara Srbije',
-          domain: 'B2B industrijska platforma',
-          desc: 'Specijalizovana digitalna berza sirovina, regranulata i mašina za industriju plastike u Srbiji. Sastoji se od Native Android aplikacije i izuzetno brze PWA veb aplikacije (<55 KB) za direktno povezivanje proizvođača.',
-          tech: 'Kotlin · Jetpack Compose · Firebase · PWA',
-          url: 'https://github.com/MrHouse111'
+          name: 'Meta Bug Bounty: WhatsApp Chat Lock Auth Bypass',
+          repoSlug: 'MrHouse111/whatsapp-chat-lock-auth-bypass',
+          domain: 'Sajber-bezbednost i Meta Whitehat prijava #122212540058251853',
+          desc: 'Kompletna tehnička analiza, koraci reprodukcije na Android 15 (Samsung Galaxy A54) i Windows 11 WhatsApp Desktop klijentu, arhitektura propusta u Share/Forward komponenti koja je zaobilazila biometrijsku/PIN zaštitu zaključanih čatova i originalni Meta Bug Bounty HTML izvoz nakon što je ranjivost ispravljena.',
+          tech: 'AppSec · CWE-287 / CWE-863 · Android 15 · Windows 11 · Meta Whitehat',
+          url: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass'
         },
         {
-          name: 'Parametarska CAD automatizacija ekstrudera',
-          domain: 'Mašinsko-softverski inženjering',
-          desc: 'Python softverski paket za automatski proračun i parametarsko iscrtavanje 2D/3D tehničkih šema industrijskih LDPE linija za ekstruziju, nastao iz direktnog iskustva vođenja fabričke proizvodnje polimera.',
-          tech: 'Python · Parametarski CAD · Industrijski procesi',
-          url: 'https://github.com/MrHouse111'
+          name: 'AI Office Multi-Agent Orchestrator & Python Bridge',
+          repoSlug: 'MrHouse111/ai-office-multi-agent-orchestrator',
+          domain: 'Više-agentna AI radna stanica i lokalni izvršni most',
+          desc: 'Sopstveno IDE i orkestraciono okruženje za koordinaciju specijalizovanih AI agenata (Lead PM, Android/Kotlin, Web/Next.js, Mašinski CAD i Security/QA revizor) sa hibridnim rutiranjem između Google Gemini i Groq Llama modela, klijentskim trezorom ključeva i Python lokalnim mostom za fajl-sistem i build verifikaciju.',
+          tech: 'React · Vite · Tailwind · Python Bridge · Gemini API · Groq Llama',
+          url: 'https://github.com/MrHouse111/ai-office-multi-agent-orchestrator'
         },
         {
-          name: 'OSINT & Breach Exposure analitika',
-          domain: 'Sajber-bezbednost i Deep/Dark Web',
-          desc: 'Skup internih alata za automatizovanu proveru izloženosti naloga, indeksiranje javno procurelih baza i forenzičku procenu digitalnog otiska organizacija.',
-          tech: 'Python · OSINT · REST API · Bezbednosna revizija',
-          url: 'https://github.com/MrHouse111'
+          name: 'Parametarska A0 CAD Automatizacija LDPE Ekstrudera',
+          repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
+          domain: 'Mašinsko-softverski inženjering i industrijski procesi',
+          desc: 'Python inženjerski generator koji automatski sklapa, vektorizuje, kotira i iscrtava ISO A0 Landscape (1189 x 841 mm) PDF tehničke nacrte kompletnog postrojenja za ekstruziju i regranulaciju LDPE termoplastičnih masa (linija, pužni ekstruder i silos), uključujući gotov A0 PDF i rasterski pregled u repozitorijumu.',
+          tech: 'Python · ReportLab Vector PDF · Pillow · ISO A0 Tehnički Nacrti',
+          url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
+        },
+        {
+          name: 'Berza Plastičara Srbije (Android + Zero-Bloat PWA)',
+          repoSlug: 'MrHouse111/berza-plasticara-srbije',
+          domain: 'B2B industrijska platforma za sektor polimera i mašina',
+          desc: 'Namenska digitalna berza sirovina, regranulata i mašina za industriju plastike u Srbiji. Repozitorijum obuhvata kompletan Native Android klijent (Kotlin, Jetpack Compose, Material 3, Coroutines), Firestore bezbednosna pravila i izuzetno brzu Zero-Bloat PWA veb aplikaciju (<55 KB) sa Canvas kompresijom slika.',
+          tech: 'Kotlin · Jetpack Compose · Material 3 · Firestore Rules · PWA (<55 KB)',
+          url: 'https://github.com/MrHouse111/berza-plasticara-srbije'
+        },
+        {
+          name: 'Davenetta Ceramics - B2B Platforma i Izložbeni Katalog',
+          repoSlug: 'MrHouse111/davenetta-ceramics',
+          domain: 'Produkciona dvojezična korporativna veb arhitektura',
+          desc: 'Dvojezična (SR / EN) B2B veb platforma i katalog arhitektonske keramike sa brzim klijentskim filtriranjem 30 modela, nativnim HTML dialog specifikacijama, čistim Repository slojem podataka, WebP optimizacijom i 301 SEO mapiranjem.',
+          tech: 'Next.js 15 · React 19 · TypeScript · Tailwind CSS v4',
+          url: 'https://github.com/MrHouse111/davenetta-ceramics'
+        },
+        {
+          name: 'Real-Time Operations & Dual-LLM Bot Engine',
+          repoSlug: 'MrHouse111/LSPD-DISCOR-BOT',
+          domain: 'Operativna automatizacija u realnom vremenu i glasovna analitika',
+          desc: 'Robusni Node.js operativni sistem sa preko 30 komandi, dvostrukim AI asistentom (Gemini + Groq), automatskim snimanjem glasovnih sastanaka, analitikom smena, Canvas generisanjem grafike i dvostrukom SQLite / Firebase Firestore sinhronizacijom.',
+          tech: 'Node.js · Discord.js v14 · Gemini & Groq AI · SQLite · Firestore',
+          url: 'https://github.com/MrHouse111/LSPD-DISCOR-BOT'
         }
       ]
     },
     track: {
-      index: '03 / AKREDITACIJE, GOOGLE DEVELOPER PROGRAM I ISKUSTVO',
+      index: '04 / AKREDITACIJE, GOOGLE DEVELOPER PROGRAM I ISKUSTVO',
       heading: 'Verifikovana priznanja i radna biografija',
       timeline: [
         {
-          year: '2024',
-          title: 'Meta / Facebook Whitehat Security Hall of Fame',
-          org: 'Meta Platforms Security Team (WhatsApp Bug Bounty)',
+          year: '2025',
+          title: 'Meta / Facebook Bug Bounty Nagrada i Priznanje (Prijava #122212540058251853)',
+          org: 'Meta Platforms Security Team · WhatsApp Security Advisory',
           detail:
-            'Samostalno otkrio i odgovorno prijavio kritičnu logičku ranjivost koja je omogućavala zaobilaženje dvofaktorske autentifikacije (2FA Bypass) na aplikaciji WhatsApp. Zvanično potvrđeno, zakrpljeno i nagrađeno od strane kompanije Meta.'
+            'Samostalno identifikovao i odgovorno prijavio kritičan višeplatformski propust (WhatsApp Chat Lock Bypass via Share Function) na Android 15 i Windows 11 WhatsApp Desktop klijentima, kojim je bilo moguće zaobići PIN i biometrijsku zaštitu zaključanih razgovora. Zvanično trijažirano od strane Meta Security tima, ispravljeno i nagrađeno.'
         },
         {
           year: '2024 - 2026',
@@ -134,10 +203,10 @@ const DATA = {
         },
         {
           year: '2023 - Danas',
-          title: 'Samostalni AI, Full-Stack i Security Inženjer (pseudonim: Mark House / @MrHouse111)',
+          title: 'Samostalni AI, Full-Stack i Security Inženjer (GitHub handle: Mark House / @MrHouse111)',
           org: 'Arhitektura softverskih sistema i R&D · Nova Pazova',
           detail:
-            'Kompletan razvoj produkcionih veb i mobilnih ekosistema od nule do Google Play objave (ŠtaKlopati, Berza Plastičara Srbije), bezbednosna istraživanja i razvoj eksperimentalnog AI motora za nelinearnu korelaciju višemilionskih serija podataka.'
+            'Kompletan razvoj produkcionih veb i mobilnih ekosistema od nule do Google Play objave (ŠtaKlopati, Berza Plastičara Srbije, Davenetta Ceramics, AI Office Multi-Agent Orchestrator), bezbednosna istraživanja i razvoj eksperimentalnog AI motora za nelinearnu korelaciju višemilionskih serija podataka.'
         },
         {
           year: '2023 - 2024',
@@ -172,7 +241,7 @@ const DATA = {
       ]
     },
     contact: {
-      index: '04 / DIREKTAN KONTAKT',
+      index: '05 / DIREKTAN KONTAKT',
       heading: 'Sastanak i dugoročna saradnja',
       text: 'Otvoren sam za razgovor uživo povodom dugoročne R&D i inženjerske saradnje, uključivanja u razvojni tim i zajedničkog podizanja opisanih komercijalnih i istraživačkih sistema.',
       emailLabel: 'Elektronska pošta',
@@ -186,11 +255,12 @@ const DATA = {
     meta: {
       title: 'Dušan Balešević | AI & Security Systems Engineer, R&D',
       description:
-        'Engineering portfolio and R&D work of Dušan Balešević (developer handle Mark House). Artificial intelligence, non-linear multi-domain data correlation, cybersecurity (Meta Whitehat Hall of Fame), Teslian systems engineering, and production platforms.'
+        'Engineering and R&D portfolio of Dušan Balešević (GitHub handle Mark House / @MrHouse111). Artificial intelligence, non-linear multi-domain data correlation, cybersecurity (Meta Bug Bounty #122212540058251853), Teslian systems engineering, and production platforms.'
     },
     nav: {
-      research: 'Research & R&D',
-      projects: 'Systems & Projects',
+      research: 'R&D & Philosophy',
+      stack: 'Domains & Stack',
+      projects: 'Systems & Code',
       track: 'Credentials & Career',
       contact: 'Contact'
     },
@@ -200,25 +270,28 @@ const DATA = {
       name: 'Dušan Balešević',
       handleNote: 'Developer & security-research handle on GitHub: Mark House (@MrHouse111)',
       title: 'AI & Security Engineer. Unconventional systems builder and Nikola Tesla heritage researcher.',
-      lead: 'I refuse to be just another brick in the wall, and I do not aim for small conventional roles where one merely repeats existing templates. What sets my work apart is spotting systemic connections most people overlook and turning seemingly impossible ideas into working, verifiable software and engineering reality. Inducted into the Meta (Facebook / WhatsApp) Whitehat Hall of Fame and Google Certified in AI and Cloud.',
+      lead: 'I refuse to be just another brick in the wall, and I do not aim for small conventional roles where one merely repeats someone else’s template. What sets my work apart is spotting systemic connections most people overlook and turning seemingly impossible ideas into working, verifiable software and engineering reality. Awarded under the Meta / Facebook Bug Bounty program (WhatsApp Report #122212540058251853) and Google Certified in AI and Cloud.',
       ctaContact: 'Propose a meeting',
-      ctaProjects: 'Engineered systems',
+      ctaProjects: 'Systems & GitHub Code',
+      ctaBounty: 'Meta Bug Bounty Repo',
       captionRole: 'AI & Security Engineer (Dev handle: Mark House)',
       captionLoc: 'Nova Pazova, Serbia (15 min from Belgrade)',
       metrics: [
-        { k: 'Cybersecurity', v: 'Meta Whitehat Hall of Fame (2024)' },
+        { k: 'Meta Whitehat / AppSec', v: 'WhatsApp Auth Bypass (#122212540058251853)' },
         { k: 'Google Ecosystem', v: 'Developer Program Premium Tier (11 badges)' },
         { k: 'Correlation R&D', v: '2.5M+ data points across ~20 domains' },
-        { k: 'Production Stack', v: 'Web, Native Android (Google Play) & Cloud' }
+        { k: 'Production Stack', v: 'Kotlin/Compose, Next.js 15, Python CAD & AI Agents' }
       ]
     },
     rd: {
       index: '01 / MINDSET, TESLIAN PHILOSOPHY & RESEARCH',
       heading: 'Turning bold hypotheses into measurable engineering systems',
       intro1:
-        'Most people accept predefined limits and settle into a fixed slot inside an existing wall. My focus is the exact opposite: investigating what others overlook and building concrete systems that prove unconventional ideas in practice.',
+        'Most people accept predefined limits and settle into a safe slot inside an existing wall. My focus is the exact opposite: investigating what others overlook and building concrete systems that prove unconventional ideas in practice.',
       intro2:
         'As a dedicated Teslian and long-term researcher of Nikola Tesla’s scientific work, I treat nature, technology, and human behavior as a single coupled system governed by resonance, phase lags, causal chains, and energy-information efficiency.',
+      intro3:
+        'I combine hands-on industrial plant management with full-lifecycle software engineering: from database schemas, native mobile clients, and authentication auditing to multi-agent AI orchestrators.',
       items: [
         {
           code: 'R&D-01',
@@ -229,73 +302,138 @@ const DATA = {
         },
         {
           code: 'R&D-02',
-          area: 'Defensive cyber R&D & autonomous agents',
-          title: 'Protocol security, telemetry protection, and multi-agent AI',
-          body: 'Engineering closed-loop multi-agent AI systems with deterministic output control alongside deep authentication and communication protocol auditing. Validated internationally by discovering a critical Two-Factor Authentication (2FA) bypass flaw in WhatsApp.',
-          spec: 'Scope: Aerospace and autonomous systems, critical infrastructure protection, enterprise R&D.'
+          area: 'Defensive cyber R&D, authentication & autonomous agents',
+          title: 'Communication protocol security, biometric guards, and multi-agent AI networks',
+          body: 'Engineering local-first multi-agent AI workstations with deterministic verification bridges alongside deep authentication and authorization auditing in production apps. Validated internationally and awarded by Meta (Report #122212540058251853) for discovering a cross-platform PIN & biometric Chat Lock authentication bypass in WhatsApp across Android 15 and Windows 11 Desktop, subsequently patched upstream.',
+          spec: 'Public technical writeup and Meta archive: github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
+          repoUrl: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
+          repoLabel: 'Open Meta Bug Bounty Advisory Repo (#122212540058251853)'
         },
         {
           code: 'R&D-03',
           area: 'Threat Intelligence & OSINT forensics',
-          title: 'Deep Web and Dark Web research',
-          body: 'Development of analytical tooling for monitoring Deep Web and Dark Web sources, correlating compromised databases, auditing credential exposure, and providing early cyber-threat intelligence.',
+          title: 'Deep Web and Dark Web research & organizational exposure analysis',
+          body: 'Development of analytical tooling for monitoring Deep Web and Dark Web sources, correlating compromised databases, auditing credential exposure, and providing early cyber-threat intelligence for infrastructure protection.',
           spec: 'Methodology: Ethical defensive security research, data breach forensics, and proactive defense.'
         }
       ]
     },
+    stack: {
+      index: '02 / TECHNICAL DOMAINS & ENGINEERING ARCHITECTURE',
+      heading: 'Four pillars of hands-on execution: from AI engines to factory floors',
+      sub: 'Full-spectrum technical capability enabling complex systems to be architected, secured, bridged with physical operations, and shipped end-to-end.',
+      domains: [
+        {
+          code: 'DOMAIN A',
+          title: 'AI Systems, Non-Linear Analytics & Multi-Agent Orchestration',
+          summary:
+            'Designing multi-agent engineering workstations with multi-LLM failover routing (Gemini API, Groq Llama, MCP), local Python execution bridges, and statistical discovery pipelines hardened with Block-Bootstrap synthetic placebo controls.',
+          tags: ['Python', 'Google Gemini API', 'Multi-Agent MCP', 'Non-Linear Time Series', 'Block-Bootstrap', 'SQLite / PostgreSQL']
+        },
+        {
+          code: 'DOMAIN B',
+          title: 'Cybersecurity, AppSec & Deep/Dark Web OSINT',
+          summary:
+            'Auditing authentication logic, PIN/biometric barriers, and cross-component Intent/Share pipelines across mobile and desktop apps, paired with OSINT breach forensics and strict client-side secret isolation.',
+          tags: ['Auth & Biometric Audit', 'Meta Whitehat #122212540058251853', 'Deep/Dark Web OSINT', 'Firestore Security Rules', 'AppSec']
+        },
+        {
+          code: 'DOMAIN C',
+          title: 'Production Mobile & Web Engineering',
+          summary:
+            'End-to-end delivery of consumer and B2B platforms to Google Play and Edge networks: Native Android apps, sub-55 KB Zero-Bloat PWAs, background audio streaming, and zero-registration Device-ID social/chat architectures.',
+          tags: ['Kotlin', 'Jetpack Compose', 'Android SDK (Google Play)', 'Next.js 14/15', 'React 18/19', 'TypeScript', 'Tailwind CSS', 'Supabase / Firebase']
+        },
+        {
+          code: 'DOMAIN D',
+          title: 'Industrial Automation, Polymer Processes & Parametric CAD',
+          summary:
+            'Hands-on leadership of industrial polymer extrusion plants and chemical-physical wastewater treatment facilities (WWTP), translated into Python generators for vector ISO A0 engineering schematics.',
+          tags: ['Python ReportLab A0 CAD', 'LDPE Extrusion & Thermodynamics', 'Hydraulic Presses & Regranulation', 'WWTP Process Control']
+        }
+      ]
+    },
     systems: {
-      index: '02 / ENGINEERED SYSTEMS & PLATFORMS',
-      heading: 'Production platforms and unique market models',
+      index: '03 / ENGINEERED SYSTEMS & PUBLIC GITHUB REPOSITORIES',
+      heading: 'Production platforms, open engineering repositories, and unique market models',
       featuredTag: 'FLAGSHIP LOCAL MEDIA, GASTRONOMY & LOGISTICS ECOSYSTEM',
-      featuredTitle: 'ŠtaKlopati: Complete city restaurant directory, Radio & zero-registration City Chat + Delivery Hubs',
+      featuredTitle: 'ŠtaKlopati: All restaurants, Radio, zero-reg City Chat & local Job Ads + Delivery Hubs',
       featuredDesc:
-        'A production digital platform (live Android app on Google Play v5.0, web portal, and streaming radio). Unlike global delivery apps that charge 30% commission and list only a small fraction of venues, ŠtaKlopati offers free baseline listing to every restaurant in town, uniting daily local audience reach and future logistics in two stages:',
-      stage1Label: 'STAGE 1 / PROVEN PILOT & NATIONAL AUDIENCE REACH',
-      stage1Title: 'Every restaurant in town, Radio, and Google-approved zero-registration City Chat',
+        'A production digital platform (live Android app on Google Play v5.0, web portal, and streaming radio). Unlike global delivery apps that charge 30% commission and list only a small circle of venues, ŠtaKlopati offers free baseline listing to every restaurant in town, uniting daily local audience reach, job classifieds, and future logistics in two stages:',
+      stage1Label: 'STAGE 1 / PROVEN PILOT, CITY CHAT & LOCAL JOB CLASSIFIEDS',
+      stage1Title: 'Every restaurant in town, Radio, Google-approved zero-reg City Chat & City Job Ads',
       stage1Text:
-        'A live pilot in Nova Pazova successfully onboarded nearly the entire municipality with full menus and strong traction, while neighboring towns are pre-seeded in the database ready for rapid call-team scaling. Residents open the app because it is the only place showing the complete food choice in town, and stay daily for background Radio ŠtaKlopati and the City Chat with user profiles and 1-on-1 DM Inbox (live traffic/accident/patrol alerts, local socializing, and dating). Google officially approved this profile and inbox architecture on Google Play because it requires zero registration or personal data (each device receives a unique install ID with a Reddit-style starter profile customizable at any time), reaching audiences that no longer watch TV, read web portals, or listen to FM radio.',
+        'A live pilot in Nova Pazova successfully onboarded nearly the entire municipality with full menus and strong traction, while neighboring towns are pre-seeded in the database ready for rapid call-team scaling. Workers, executives, families, and youth open the app because it is the only place showing the entire food offering in town, and return daily for background Radio ŠtaKlopati, local City Job Ads connecting employers and workers, and the City Chat with user profiles and 1-on-1 DM Inbox (live traffic/accident/patrol alerts, local socializing, and dating). Google officially approved this profile and DM architecture on Google Play because it requires zero registration or personal data (each phone receives an automatic install Device-ID with a Reddit-style starter profile customizable at any time), reaching audiences that no longer watch TV, read web portals, or listen to FM radio.',
       stage2Label: 'STAGE 2 / CENTRALIZED LOGISTICS & COST REDUCTION',
       stage2Title: 'Local ŠtaKlopati Hubs: unified couriers, electric autonomous vehicles & cargo drones',
       stage2Text:
         'Built atop nationwide user and restaurant adoption, local ŠtaKlopati Hubs bring a city’s primary fast-food kitchens under one roof. Unified couriers dispatch orders for all kitchens in batched routes to drastically cut delivery cost per order, while the facility simultaneously serves as a base for ground electric autonomous delivery vehicles and rooftop cargo drones.',
-      featuredStack: 'Android (Google Play v5.0) · Device-ID Chat & DM · Streaming Radio · Next.js · Supabase',
+      featuredStack: 'Android (Google Play v5.0) · Device-ID Chat & DM · City Job Ads · Streaming Radio · Next.js · Supabase',
       featuredBtn: 'Open ŠtaKlopati Partner Hub',
       featuredHref: '/staklopati/',
-      tableHeading: 'Other engineered systems (GitHub repositories under dev handle Mark House / @MrHouse111)',
+      tableHeading: 'Dedicated Public Engineering Repositories (GitHub: Mark House / @MrHouse111)',
+      tableSub: 'Every project below links directly to its own public GitHub repository containing source code, technical schematics, or verified advisory records.',
       otherProjects: [
         {
-          name: 'Serbian Plastics Exchange (Berza Plastičara)',
-          domain: 'B2B industrial marketplace',
-          desc: 'Specialized digital exchange for polymer raw materials, regranulates, and machinery in Serbia, combining a Native Android app with an ultra-fast Zero-Bloat PWA (<55 KB).',
-          tech: 'Kotlin · Jetpack Compose · Firebase · PWA',
-          url: 'https://github.com/MrHouse111'
+          name: 'Meta Bug Bounty: WhatsApp Chat Lock Auth Bypass',
+          repoSlug: 'MrHouse111/whatsapp-chat-lock-auth-bypass',
+          domain: 'Cybersecurity & Meta Whitehat Report #122212540058251853',
+          desc: 'Complete technical root-cause writeup, cross-platform reproduction steps on Android 15 (Samsung Galaxy A54) and Windows 11 WhatsApp Desktop, analysis of the Share/Forward picker flaw bypassing PIN/biometric Chat Lock, and the official Meta Bug Bounty HTML archive published post-remediation.',
+          tech: 'AppSec · CWE-287 / CWE-863 · Android 15 · Windows 11 · Meta Whitehat',
+          url: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass'
         },
         {
-          name: 'Parametric Extrusion Line CAD Automation',
-          domain: 'Mechanical & software engineering',
-          desc: 'Python engineering package for automated calculations and parametric 2D/3D technical schematics of industrial LDPE extrusion lines, built on hands-on factory production leadership.',
-          tech: 'Python · Parametric CAD · Polymer Processes',
-          url: 'https://github.com/MrHouse111'
+          name: 'AI Office Multi-Agent Orchestrator & Python Bridge',
+          repoSlug: 'MrHouse111/ai-office-multi-agent-orchestrator',
+          domain: 'Multi-agent engineering IDE & local execution bridge',
+          desc: 'Custom multi-agent IDE workspace coordinating specialized engineering agents (Lead PM, Android/Kotlin, Web/Next.js, Mechanical CAD, Security/QA) with hybrid Gemini + Groq Llama failover routing, client-side credential isolation, and a Python local filesystem/build bridge.',
+          tech: 'React · Vite · Tailwind · Python Bridge · Gemini API · Groq Llama',
+          url: 'https://github.com/MrHouse111/ai-office-multi-agent-orchestrator'
         },
         {
-          name: 'OSINT & Breach Exposure Analytics',
-          domain: 'Cybersecurity & Deep/Dark Web',
-          desc: 'Internal research toolset for automated credential exposure auditing, leaked dataset correlation, and organizational digital footprint assessment.',
-          tech: 'Python · OSINT · REST API · Security Auditing',
-          url: 'https://github.com/MrHouse111'
+          name: 'Parametric A0 CAD Automation for LDPE Extrusion Plants',
+          repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
+          domain: 'Mechanical & software engineering automation',
+          desc: 'Python engineering generator assembling vector-bordered ISO A0 Landscape (1189 x 841 mm) PDF technical schematics for industrial LDPE polymer extrusion and regranulation lines (full line, screw extruder, and homogenization silo), including the generated A0 PDF and raster preview.',
+          tech: 'Python · ReportLab Vector PDF · Pillow · ISO A0 Schematics',
+          url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
+        },
+        {
+          name: 'Serbian Plastics Exchange (Berza Plastičara Srbije)',
+          repoSlug: 'MrHouse111/berza-plasticara-srbije',
+          domain: 'B2B industrial marketplace (Android + Zero-Bloat PWA)',
+          desc: 'Specialized digital exchange for polymer raw materials, regranulates, and machinery in Serbia, combining a full Native Android client (Kotlin, Jetpack Compose, Material 3), declarative Firestore security rules, and an ultra-fast Zero-Bloat PWA (<55 KB) with client-side Canvas image compression.',
+          tech: 'Kotlin · Jetpack Compose · Material 3 · Firestore Rules · PWA (<55 KB)',
+          url: 'https://github.com/MrHouse111/berza-plasticara-srbije'
+        },
+        {
+          name: 'Davenetta Ceramics - B2B Platform & Architectural Catalog',
+          repoSlug: 'MrHouse111/davenetta-ceramics',
+          domain: 'Production bilingual enterprise web architecture',
+          desc: 'Bilingual (SR / EN) corporate web platform and architectural ceramics catalog featuring instant filtering across 30 models, native HTML dialog technical specs, decoupled repository data layer, WebP optimization, and legacy 301 SEO mapping.',
+          tech: 'Next.js 15 · React 19 · TypeScript · Tailwind CSS v4',
+          url: 'https://github.com/MrHouse111/davenetta-ceramics'
+        },
+        {
+          name: 'Real-Time Operations & Dual-LLM Bot Engine',
+          repoSlug: 'MrHouse111/LSPD-DISCOR-BOT',
+          domain: 'Real-time operations automation & voice analytics',
+          desc: 'Full-featured Node.js operations engine with 30+ slash commands, dual Gemini + Groq AI assistant, voice meeting recorder, shift analytics, Canvas graphics generation, and dual SQLite / Firebase Firestore persistence.',
+          tech: 'Node.js · Discord.js v14 · Gemini & Groq AI · SQLite · Firestore',
+          url: 'https://github.com/MrHouse111/LSPD-DISCOR-BOT'
         }
       ]
     },
     track: {
-      index: '03 / ACCREDITATIONS, GOOGLE DEVELOPER PROGRAM & CAREER',
+      index: '04 / ACCREDITATIONS, GOOGLE DEVELOPER PROGRAM & CAREER',
       heading: 'Verified recognition and industrial track record',
       timeline: [
         {
-          year: '2024',
-          title: 'Meta / Facebook Whitehat Security Hall of Fame',
-          org: 'Meta Platforms Security Team (WhatsApp Bug Bounty)',
+          year: '2025',
+          title: 'Meta / Facebook Bug Bounty Recognition & Award (Report #122212540058251853)',
+          org: 'Meta Platforms Security Team · WhatsApp Security Advisory',
           detail:
-            'Independently discovered and responsibly disclosed a critical authentication flaw enabling Two-Factor Authentication (2FA) bypass on WhatsApp. Verified, patched, and awarded by Meta.'
+            'Independently discovered and responsibly disclosed a cross-platform authentication bypass (WhatsApp Chat Lock Bypass via Share Function) across Android 15 and Windows 11 WhatsApp Desktop clients, enabling unauthenticated enumeration and media delivery into PIN/biometric-locked threads. Triaged, patched, and awarded by Meta.'
         },
         {
           year: '2024 - 2026',
@@ -306,10 +444,10 @@ const DATA = {
         },
         {
           year: '2023 - Present',
-          title: 'Independent AI, Full-Stack & Security Engineer (handle: Mark House / @MrHouse111)',
+          title: 'Independent AI, Full-Stack & Security Engineer (GitHub handle: Mark House / @MrHouse111)',
           org: 'Software Architecture & R&D · Nova Pazova',
           detail:
-            'End-to-end engineering of production web and mobile ecosystems (ŠtaKlopati, Serbian Plastics Exchange), security research, and development of a multi-domain non-linear AI correlation engine across 2.5M+ data points.'
+            'End-to-end engineering of production web and mobile ecosystems (ŠtaKlopati, Serbian Plastics Exchange, Davenetta Ceramics, AI Office Multi-Agent Orchestrator), security research, and development of a multi-domain non-linear AI correlation engine across 2.5M+ data points.'
         },
         {
           year: '2023 - 2024',
@@ -344,7 +482,7 @@ const DATA = {
       ]
     },
     contact: {
-      index: '04 / DIRECT CONTACT',
+      index: '05 / DIRECT CONTACT',
       heading: 'Meetings and long-term collaboration',
       text: 'Open for an in-person meeting regarding long-term R&D and engineering collaboration, joining a development team, and jointly scaling the commercial and research systems presented here.',
       emailLabel: 'Email',
@@ -394,8 +532,9 @@ export default function Home() {
               </span>
             </a>
 
-            <nav className="hidden md:flex items-center gap-7 text-[13px] font-medium text-slate-300">
+            <nav className="hidden md:flex items-center gap-6 text-[13px] font-medium text-slate-300">
               <a href="#rd" className="hover:text-white transition-colors">{t.nav.research}</a>
+              <a href="#stack" className="hover:text-white transition-colors">{t.nav.stack}</a>
               <a href="#projects" className="hover:text-white transition-colors">{t.nav.projects}</a>
               <a href="#track" className="hover:text-white transition-colors">{t.nav.track}</a>
               <a href="#contact" className="hover:text-white transition-colors">{t.nav.contact}</a>
@@ -439,6 +578,7 @@ export default function Home() {
           {mobileOpen ? (
             <div className="border-t border-line bg-panel px-4 py-4 space-y-2.5 md:hidden">
               <a href="#rd" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.research}</a>
+              <a href="#stack" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.stack}</a>
               <a href="#projects" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.projects}</a>
               <a href="#track" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.track}</a>
               <a href="#contact" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm font-semibold text-sky-400">{t.nav.contact}</a>
@@ -488,6 +628,14 @@ export default function Home() {
                   className="inline-flex items-center gap-2 rounded-md border border-line bg-panel px-5 py-3 text-sm font-medium text-slate-200 hover:border-slate-600 hover:text-white transition"
                 >
                   {t.hero.ctaProjects}
+                </a>
+                <a
+                  href="https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/40 bg-panel px-4 py-3 text-sm font-medium text-sky-400 hover:border-sky-400 hover:text-sky-300 transition"
+                >
+                  {t.hero.ctaBounty} <ArrowUpRight className="h-4 w-4" />
                 </a>
                 <a
                   href="https://github.com/MrHouse111"
@@ -556,8 +704,11 @@ export default function Home() {
                 <p className="mt-4 text-sm leading-6 text-slate-300">
                   {t.rd.intro1}
                 </p>
-                <p className="mt-3 text-sm leading-6 text-slate-400">
+                <p className="mt-3 text-sm leading-6 text-slate-300">
                   {t.rd.intro2}
+                </p>
+                <p className="mt-3 text-sm leading-6 text-slate-400">
+                  {t.rd.intro3}
                 </p>
               </div>
 
@@ -580,6 +731,19 @@ export default function Home() {
                     <p className="mt-4 border-l-2 border-sky-400/60 pl-3 font-mono text-xs text-slate-400 leading-relaxed">
                       {item.spec}
                     </p>
+                    {item.repoUrl ? (
+                      <div className="mt-4 pt-2">
+                        <a
+                          href={item.repoUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-sky-400 hover:text-sky-300 transition"
+                        >
+                          {item.repoLabel}
+                          <ArrowUpRight className="h-3.5 w-3.5" />
+                        </a>
+                      </div>
+                    ) : null}
                   </div>
                 ))}
               </div>
@@ -587,8 +751,46 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION 02: PRODUKCIONI SISTEMI I PROJEKTI */}
-        <section id="projects" className="border-t border-line py-20">
+        {/* SECTION 02: TEHNIČKE OBLASTI I INŽENJERSKA ARHITEKTURA (4 Domenske Matrice) */}
+        <section id="stack" className="border-t border-line bg-graphite py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <p className="font-mono text-xs text-sky-400">{t.stack.index}</p>
+            <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              {t.stack.heading}
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-400 sm:text-[15px]">
+              {t.stack.sub}
+            </p>
+
+            <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+              {t.stack.domains.map((dom, idx) => (
+                <div
+                  key={idx}
+                  className="rounded-lg border border-line bg-panel p-6 flex flex-col justify-between"
+                >
+                  <div>
+                    <p className="font-mono text-xs font-semibold text-sky-400">{dom.code}</p>
+                    <h3 className="mt-2 text-lg font-bold text-white">{dom.title}</h3>
+                    <p className="mt-2.5 text-sm leading-6 text-slate-300">{dom.summary}</p>
+                  </div>
+                  <div className="mt-5 flex flex-wrap gap-1.5 border-t border-line pt-4">
+                    {dom.tags.map((tag, tIdx) => (
+                      <span
+                        key={tIdx}
+                        className="rounded border border-line bg-graphite px-2.5 py-1 font-mono text-[11px] text-slate-300"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* SECTION 03: PRODUKCIONI SISTEMI I JAVNI GITHUB REPOZITORIJUMI */}
+        <section id="projects" className="border-t border-line bg-[#0C0F15] py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <p className="font-mono text-xs text-sky-400">{t.systems.index}</p>
             <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -650,11 +852,14 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Tabelarni inženjerski pregled ostalih projekata */}
-            <div className="mt-12">
-              <h3 className="text-base font-semibold text-white mb-4">
+            {/* Tabelarni inženjerski pregled 6 pojedinačnih javnih GitHub repozitorijuma */}
+            <div className="mt-14">
+              <h3 className="text-lg font-bold text-white">
                 {t.systems.tableHeading}
               </h3>
+              <p className="mt-1 text-sm text-slate-400 mb-6">
+                {t.systems.tableSub}
+              </p>
               <div className="divide-y divide-line border-y border-line">
                 {t.systems.otherProjects.map((p, i) => (
                   <div
@@ -669,9 +874,10 @@ export default function Home() {
                         className="inline-flex items-center gap-1.5 text-base font-bold text-white hover:text-sky-400 transition"
                       >
                         {p.name}
-                        <ArrowUpRight className="h-4 w-4 text-slate-400" />
+                        <ArrowUpRight className="h-4 w-4 text-sky-400 flex-shrink-0" />
                       </a>
-                      <p className="font-mono text-xs text-slate-400 mt-1">{p.domain}</p>
+                      <p className="font-mono text-xs text-sky-400/90 mt-1">{p.repoSlug}</p>
+                      <p className="font-mono text-[11px] text-slate-400 mt-0.5">{p.domain}</p>
                     </div>
                     <div className="lg:col-span-5">
                       <p className="text-sm leading-6 text-slate-300">{p.desc}</p>
@@ -686,8 +892,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION 03: BIOGRAFIJA, AKREDITACIJE I GOOGLE BUILDERS HUB BEDŽEVI */}
-        <section id="track" className="border-t border-line bg-[#0C0F15] py-20">
+        {/* SECTION 04: BIOGRAFIJA, AKREDITACIJE I GOOGLE BUILDERS HUB BEDŽEVI */}
+        <section id="track" className="border-t border-line bg-graphite py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <p className="font-mono text-xs text-sky-400">{t.track.index}</p>
             <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -749,8 +955,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION 04: DIREKTAN KONTAKT */}
-        <footer id="contact" className="border-t border-line bg-graphite py-20">
+        {/* SECTION 05: DIREKTAN KONTAKT */}
+        <footer id="contact" className="border-t border-line bg-[#0C0F15] py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="rounded-lg border border-line bg-panel p-6 sm:p-10">
               <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
@@ -794,7 +1000,7 @@ export default function Home() {
                   <span className="text-slate-300 font-medium">{t.contact.locationLabel}:</span>{' '}
                   <span>{t.contact.locationVal}</span>
                 </div>
-                <div className="flex items-center gap-5 font-mono">
+                <div className="flex flex-wrap items-center gap-5 font-mono">
                   <a
                     href="https://github.com/MrHouse111"
                     target="_blank"
@@ -802,6 +1008,14 @@ export default function Home() {
                     className="text-slate-300 hover:text-white transition"
                   >
                     GitHub (@MrHouse111) ↗
+                  </a>
+                  <a
+                    href="https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-slate-300 hover:text-white transition"
+                  >
+                    Meta Advisory #122212540058251853 ↗
                   </a>
                   <a
                     href="https://www.linkedin.com/in/mrhouse111/"
