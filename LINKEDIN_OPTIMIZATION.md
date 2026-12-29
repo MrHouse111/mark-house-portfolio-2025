@@ -46,6 +46,7 @@ Ključni R&D i produkcioni sistemi:
 • ŠtaKlopati (Google Play v5.0, Web, Striming Radio, Gradski oglasi za posao i Gradski čat): Autor domaće platforme koja povezuje besplatan imenik svih restorana u gradu, pozadinski radio, lokalne oglase za posao i Google-odobren gradski čat i DM sistem bez registracije (uspešno potvrđen pilot u Novoj Pazovi), uz drugu etapu centralizovanih gradskih Habova za ujedinjenu dostavu, električna autonomna vozila i kargo dronove.
 • Sajber-bezbednost, Deep/Dark Web istraživanja i OSINT: Revizija autentifikacionih protokola, forenzika kompromitovanih baza i razvoj zatvorenih multi-agentnih AI mreža.
 • Industrijski softver i CAD automatizacija: Autor B2B platforme „Berza Plastičara Srbije“ (Kotlin Jetpack Compose + PWA) i Python parametarskih alata za 2D/3D tehničke šeme industrijskih ekstruzionih linija.
+• Strateške discipline i medijsko iskustvo: Fokusirano izučavanje psihologije, psihoterapije, socijalnog inženjeringa i univerzitetske Teorije igara uz aktivno igranje šaha i primenu strateških modela u realnim sistemima, kao i ranije iskustvo u TV produkciji i pred kamerama (verifikovan IMDb kredit nm6779602, TV serija „Rok“, 2014).
 
 Programerski i security-research pseudonim na GitHub-u: Mark House (@MrHouse111) - https://github.com/MrHouse111
 Portfolio: https://dusan-balesevic.vercel.app

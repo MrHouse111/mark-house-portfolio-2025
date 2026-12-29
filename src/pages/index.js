@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import Head from 'next/head';
 import {
   ArrowUpRight,
@@ -8,6 +8,9 @@ import {
   Menu,
   X
 } from 'lucide-react';
+
+// Cim stigne link ka YouTube snimku, upisuje se ovde i dugme za video postaje odmah aktivno
+const YOUTUBE_ARCHIVE_URL = null;
 
 const DATA = {
   sr: {
@@ -21,6 +24,7 @@ const DATA = {
       stack: 'Oblasti i stek',
       projects: 'Sistemi i kod',
       track: 'Priznanja i iskustvo',
+      beyond: 'Teorija igara i IMDb',
       contact: 'Kontakt'
     },
     hero: {
@@ -240,8 +244,64 @@ const DATA = {
         'Google Developer Learning (Tier 3)'
       ]
     },
+    beyond: {
+      index: '05 / TEORIJA IGARA, PSIHOLOGIJA I MEDIJSKA PRODUKCIJA',
+      heading: 'Ljudski faktor, strateško odlučivanje i iskustvo pred kamerama',
+      sub: 'Inženjerski sistemi ne postoje u vakuumu: njihovu stvarnu snagu određuje koliko duboko autor razume ljudsko ponašanje, strategiju donošenja odluka i javnu komunikaciju.',
+      hobbiesLabel: 'INTELEKTUALNI FOKUS I HOBIJI',
+      hobbiesTitle: 'Psihologija, psihoterapija, socijalni inženjering, akademska Teorija igara i šah',
+      hobbiesP1:
+        'Van samog programiranja i hardvera, posvećeno izučavam psihologiju, psihoterapiju i socijalni inženjering: mehanizme ljudske motivacije, kognitivnih pristrasnosti, izgradnje poverenja i ponašanja pod pritiskom. U sajber-bezbednosti upravo ljudski faktor predstavlja tačku na kojoj najčešće popuštaju i tehnički najtvrđe barijere, dok u arhitekturi masovnih digitalnih proizvoda psihologija direktno određuje zašto publika neki sistem usvaja kao svakodnevnu naviku.',
+      hobbiesP2:
+        'Poseban akcenat stavljam na fakultetski predmet „Teorija igara" (matematičko i strateško modeliranje konflikta i saradnje, Nešova ravnoteža, igre sa asimetričnim informacijama i dizajn podsticaja). Aktivno igram šah dok paralelno izučavam i prepoznajem obrasce teorije igara u stvarnom životu: od pregovora i tržišnog pozicioniranja do projektovanja više-agentnih AI sistema.',
+      hobbiesTags: [
+        'Teorija igara (univerzitetska oblast)',
+        'Šah i višestepena strategija',
+        'Psihologija i psihoterapija',
+        'Socijalni inženjering i ljudski faktor'
+      ],
+      mediaLabel: 'TELEVIZIJSKA PRODUKCIJA I GLUMAČKI KREDIT (2014)',
+      mediaTitle: 'Dušan Balešević („Baki") na IMDb-u: TV serija „Rok" (2014), epizoda „Skuter"',
+      mediaP1:
+        'Zvanično potpisan na globalnoj filmskoj i televizijskoj bazi IMDb (nm6779602) kao glumac za ulogu Sirka u epizodi „Skuter" televizijske serije „Rok" (2014), uz navedeni nadimak „Baki".',
+      mediaP2:
+        'Pored igrane produkcije na terenu, u istom periodu ostvario i neposredno iskustvo rada u televizijskom studiju pred kamerama (Info Kanal Nova Pazova). Prirodan odnos prema kameri, režiji i studijskoj dinamici predstavlja dodatnu sponu između tehničkog R&D razvoja i savremene medijske produkcije.',
+      imdbBtn: 'Zvanični IMDb profil (nm6779602)',
+      imdbUrl: 'https://www.imdb.com/name/nm6779602/',
+      videoBtnReady: 'Pogledaj arhivski video snimak (YouTube)',
+      videoPendingNote: 'Arhivski video snimak iz 2014. (YouTube objava u pripremi)',
+      galleryHeading: 'Restaurisani arhivski kadrovi sa snimanja serije „Rok" i iz TV studija (2014)',
+      galleryHint: 'Klikni na bilo koji kadar za pun prikaz (1280 x 720 HD)',
+      closeLabel: 'Zatvori prikaz',
+      stills: [
+        {
+          src: '/media/rok-2014-skuter-2.jpg',
+          tag: 'TV SERIJA ROK (2014) / EPIZODA SKUTER',
+          title: 'Uloga Sirka (Dušan Balešević, nadimak „Baki")',
+          caption: 'Arhivski kadar sa snimanja igrane epizode „Skuter" (2014), verifikovano na IMDb profilu nm6779602.'
+        },
+        {
+          src: '/media/rok-2014-skuter-1.jpg',
+          tag: 'TV SERIJA ROK (2014) / SCENA NA SETU',
+          title: 'Dijaloška scena iz epizode „Skuter"',
+          caption: 'Kadar sa terenskog snimanja TV serije „Rok" (2014), uloga Sirka (desno u kadru).'
+        },
+        {
+          src: '/media/rok-2014-studio-2.jpg',
+          tag: 'TV STUDIO / INFO KANAL NOVA PAZOVA',
+          title: 'Dinamika i nastup pred studijskim kamerama',
+          caption: 'Arhivski snimak iz televizijskog studija Info Kanal Nova Pazova (desno u kadru).'
+        },
+        {
+          src: '/media/rok-2014-studio-1.jpg',
+          tag: 'TV STUDIO / INFO KANAL NOVA PAZOVA',
+          title: 'Vođenje razgovora u studijskom programu',
+          caption: 'Studijska produkcija i rad pod televizijskom rasvetom, Info Kanal Nova Pazova.'
+        }
+      ]
+    },
     contact: {
-      index: '05 / DIREKTAN KONTAKT',
+      index: '06 / DIREKTAN KONTAKT',
       heading: 'Sastanak i dugoročna saradnja',
       text: 'Otvoren sam za razgovor uživo povodom dugoročne R&D i inženjerske saradnje, uključivanja u razvojni tim i zajedničkog podizanja opisanih komercijalnih i istraživačkih sistema.',
       emailLabel: 'Elektronska pošta',
@@ -262,6 +322,7 @@ const DATA = {
       stack: 'Domains & Stack',
       projects: 'Systems & Code',
       track: 'Credentials & Career',
+      beyond: 'Game Theory & IMDb',
       contact: 'Contact'
     },
     hero: {
@@ -481,8 +542,64 @@ const DATA = {
         'Google Developer Learning (Tier 3)'
       ]
     },
+    beyond: {
+      index: '05 / GAME THEORY, PSYCHOLOGY & TELEVISION PRODUCTION',
+      heading: 'Human-factor dynamics, strategic decision-making, and on-camera experience',
+      sub: 'Complex technical systems do not operate in a vacuum: their real-world impact depends on understanding human motivation, multi-step strategic incentives, and media communication.',
+      hobbiesLabel: 'INTELLECTUAL DISCIPLINES & HOBBIES',
+      hobbiesTitle: 'Psychology, psychotherapy, social engineering, academic Game Theory, and Chess',
+      hobbiesP1:
+        'Beyond software and industrial engineering, my core personal studies span psychology, psychotherapy, and social engineering: analyzing human motivation, cognitive biases, trust formation, and decision-making under pressure. In cybersecurity, the human layer is frequently where technically rigid defenses fail; in consumer platforms, behavioral psychology governs whether an app becomes a daily habit.',
+      hobbiesP2:
+        'My primary academic focus within this space is university-level Game Theory (mathematical modeling of conflict and cooperation, Nash equilibria, asymmetric-information games, and incentive design). I actively play chess while studying and applying Game Theory dynamics in real-world negotiations, market positioning, and multi-agent AI system design.',
+      hobbiesTags: [
+        'Game Theory (university curriculum focus)',
+        'Chess & multi-step strategy',
+        'Psychology & psychotherapy',
+        'Social engineering & human factors'
+      ],
+      mediaLabel: 'TELEVISION PRODUCTION & ACTING CREDIT (2014)',
+      mediaTitle: 'Dušan Balešević ("Baki") on IMDb: TV Series "Rok" (2014), episode "Skuter"',
+      mediaP1:
+        'Officially credited on IMDb (nm6779602) as an actor for the role of Sirko in the episode "Skuter" of the television series "Rok" (2014), listed alongside the nickname "Baki".',
+      mediaP2:
+        'Alongside scripted on-location filming, this period also included live television studio work in front of the camera (Info Kanal Nova Pazova), bridging hands-on media production familiarity with engineering and R&D presentation.',
+      imdbBtn: 'Official IMDb Profile (nm6779602)',
+      imdbUrl: 'https://www.imdb.com/name/nm6779602/',
+      videoBtnReady: 'Watch archival video clip (YouTube)',
+      videoPendingNote: '2014 archival video clip (YouTube upload in preparation)',
+      galleryHeading: 'Restored archival stills from "Rok" (2014) and television studio production',
+      galleryHint: 'Click any frame for full 1280 x 720 HD view',
+      closeLabel: 'Close preview',
+      stills: [
+        {
+          src: '/media/rok-2014-skuter-2.jpg',
+          tag: 'TV SERIES ROK (2014) / EPISODE SKUTER',
+          title: 'Role of Sirko (Dušan Balešević, nickname "Baki")',
+          caption: 'Restored production frame from the episode "Skuter" (2014), credited on IMDb profile nm6779602.'
+        },
+        {
+          src: '/media/rok-2014-skuter-1.jpg',
+          tag: 'TV SERIES ROK (2014) / ON-SET SCENE',
+          title: 'Dialogue scene from episode "Skuter"',
+          caption: 'On-location filming of the 2014 TV series "Rok", portraying Sirko (right).'
+        },
+        {
+          src: '/media/rok-2014-studio-2.jpg',
+          tag: 'TV STUDIO / INFO KANAL NOVA PAZOVA',
+          title: 'On-camera television studio presentation',
+          caption: 'Archival broadcast frame from Info Kanal Nova Pazova studio (right).'
+        },
+        {
+          src: '/media/rok-2014-studio-1.jpg',
+          tag: 'TV STUDIO / INFO KANAL NOVA PAZOVA',
+          title: 'Studio talk-format production',
+          caption: 'Multi-camera studio hosting and discussion at Info Kanal Nova Pazova.'
+        }
+      ]
+    },
     contact: {
-      index: '05 / DIRECT CONTACT',
+      index: '06 / DIRECT CONTACT',
       heading: 'Meetings and long-term collaboration',
       text: 'Open for an in-person meeting regarding long-term R&D and engineering collaboration, joining a development team, and jointly scaling the commercial and research systems presented here.',
       emailLabel: 'Email',
@@ -497,7 +614,44 @@ const DATA = {
 export default function Home() {
   const [lang, setLang] = useState('sr');
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [activeStillIdx, setActiveStillIdx] = useState(null);
+  const lightboxRef = useRef(null);
   const t = DATA[lang];
+
+  useEffect(() => {
+    const dialog = lightboxRef.current;
+    if (!dialog) return undefined;
+    // Progressive enhancement light-dismiss fallback for browsers without native dialog closedBy (e.g. Safari)
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e) => {
+        const r = dialog.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      };
+      let pressedOutside = false;
+      const onDown = (e) => {
+        pressedOutside = outside(e);
+      };
+      const onUp = (e) => {
+        if (pressedOutside && outside(e)) dialog.close();
+      };
+      dialog.addEventListener('pointerdown', onDown);
+      dialog.addEventListener('pointerup', onUp);
+      return () => {
+        dialog.removeEventListener('pointerdown', onDown);
+        dialog.removeEventListener('pointerup', onUp);
+      };
+    }
+    return undefined;
+  }, []);
+
+  const openStillModal = (idx) => {
+    setActiveStillIdx(idx);
+    if (lightboxRef.current && !lightboxRef.current.open) {
+      lightboxRef.current.showModal();
+    }
+  };
+
+  const activeStill = activeStillIdx !== null ? t.beyond.stills[activeStillIdx] : null;
 
   return (
     <>
@@ -532,11 +686,12 @@ export default function Home() {
               </span>
             </a>
 
-            <nav className="hidden md:flex items-center gap-6 text-[13px] font-medium text-slate-300">
+            <nav className="hidden md:flex items-center gap-5 text-[13px] font-medium text-slate-300">
               <a href="#rd" className="hover:text-white transition-colors">{t.nav.research}</a>
               <a href="#stack" className="hover:text-white transition-colors">{t.nav.stack}</a>
               <a href="#projects" className="hover:text-white transition-colors">{t.nav.projects}</a>
               <a href="#track" className="hover:text-white transition-colors">{t.nav.track}</a>
+              <a href="#beyond" className="hover:text-white transition-colors">{t.nav.beyond}</a>
               <a href="#contact" className="hover:text-white transition-colors">{t.nav.contact}</a>
             </nav>
 
@@ -581,6 +736,7 @@ export default function Home() {
               <a href="#stack" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.stack}</a>
               <a href="#projects" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.projects}</a>
               <a href="#track" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.track}</a>
+              <a href="#beyond" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.beyond}</a>
               <a href="#contact" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm font-semibold text-sky-400">{t.nav.contact}</a>
             </div>
           ) : null}
@@ -955,8 +1111,195 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SECTION 05: DIREKTAN KONTAKT */}
-        <footer id="contact" className="border-t border-line bg-[#0C0F15] py-20">
+        {/* SECTION 05: TEORIJA IGARA, PSIHOLOGIJA, ŠAH I VERIFIKOVAN IMDB / TV PORTFOLIO */}
+        <section id="beyond" className="border-t border-line bg-[#0C0F15] py-20">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <p className="font-mono text-xs text-sky-400">{t.beyond.index}</p>
+            <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              {t.beyond.heading}
+            </h2>
+            <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-400 sm:text-[15px]">
+              {t.beyond.sub}
+            </p>
+
+            {/* Dva stuba: 1) Psihologija, Socijalni inženjering, Teorija igara i Šah | 2) IMDb & TV Produkcija */}
+            <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-12">
+              <div className="lg:col-span-6 rounded-lg border border-line bg-panel p-6 sm:p-7 flex flex-col justify-between">
+                <div>
+                  <p className="font-mono text-xs font-semibold text-sky-400">
+                    {t.beyond.hobbiesLabel}
+                  </p>
+                  <h3 className="mt-2 text-lg font-bold text-white sm:text-xl">
+                    {t.beyond.hobbiesTitle}
+                  </h3>
+                  <p className="mt-3 text-sm leading-6 text-slate-300">
+                    {t.beyond.hobbiesP1}
+                  </p>
+                  <p className="mt-3 text-sm leading-6 text-slate-300">
+                    {t.beyond.hobbiesP2}
+                  </p>
+                </div>
+
+                <div className="mt-6 flex flex-wrap gap-1.5 border-t border-line pt-4">
+                  {t.beyond.hobbiesTags.map((tag, idx) => (
+                    <span
+                      key={idx}
+                      className="rounded border border-line bg-graphite px-2.5 py-1 font-mono text-[11px] text-slate-300"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="lg:col-span-6 rounded-lg border border-line bg-panel p-6 sm:p-7 flex flex-col justify-between">
+                <div>
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="font-mono text-xs font-semibold text-sky-400">
+                      {t.beyond.mediaLabel}
+                    </p>
+                    <span className="rounded border border-amber-400/40 bg-amber-400/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-amber-300">
+                      IMDb nm6779602
+                    </span>
+                  </div>
+                  <h3 className="mt-2 text-lg font-bold text-white sm:text-xl">
+                    {t.beyond.mediaTitle}
+                  </h3>
+                  <p className="mt-3 text-sm leading-6 text-slate-300">
+                    {t.beyond.mediaP1}
+                  </p>
+                  <p className="mt-3 text-sm leading-6 text-slate-300">
+                    {t.beyond.mediaP2}
+                  </p>
+                </div>
+
+                <div className="mt-6 border-t border-line pt-4 flex flex-wrap items-center gap-3">
+                  <a
+                    href={t.beyond.imdbUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-md bg-amber-400 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-amber-300 transition"
+                  >
+                    {t.beyond.imdbBtn}
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+
+                  {YOUTUBE_ARCHIVE_URL ? (
+                    <a
+                      href={YOUTUBE_ARCHIVE_URL}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/40 bg-graphite px-4 py-2 text-xs font-semibold text-sky-400 hover:border-sky-400 hover:text-sky-300 transition"
+                    >
+                      {t.beyond.videoBtnReady}
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  ) : (
+                    <span className="inline-flex items-center rounded-md border border-line bg-graphite px-3.5 py-2 font-mono text-[11px] text-slate-400">
+                      {t.beyond.videoPendingNote}
+                    </span>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            {/* Galerija 4 restaurisana arhivska kadra (16:9, 1280x720) */}
+            <div className="mt-10">
+              <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline mb-5">
+                <h3 className="text-base font-bold text-white sm:text-lg">
+                  {t.beyond.galleryHeading}
+                </h3>
+                <p className="font-mono text-xs text-slate-400">
+                  {t.beyond.galleryHint}
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                {t.beyond.stills.map((item, idx) => (
+                  <button
+                    key={idx}
+                    type="button"
+                    onClick={() => openStillModal(idx)}
+                    className="group text-left overflow-hidden rounded-lg border border-line bg-panel hover:border-sky-400/50 transition focus:outline-none focus:ring-2 focus:ring-sky-400 cursor-pointer"
+                  >
+                    <div className="overflow-hidden bg-graphite">
+                      <img
+                        src={item.src}
+                        alt={item.title}
+                        width={1280}
+                        height={720}
+                        loading="lazy"
+                        decoding="async"
+                        className="aspect-video w-full object-cover transition duration-300 group-hover:scale-[1.015]"
+                      />
+                    </div>
+                    <div className="border-t border-line px-4 py-3.5">
+                      <p className="font-mono text-[11px] text-sky-400">{item.tag}</p>
+                      <p className="mt-1 text-sm font-bold text-white">{item.title}</p>
+                      <p className="mt-1 text-xs leading-5 text-slate-400">{item.caption}</p>
+                    </div>
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Nativni HTML <dialog> za uveličan prikaz arhivskog kadra (1280x720) */}
+        <dialog
+          ref={lightboxRef}
+          {...{ closedby: 'any' }}
+          aria-labelledby="media-lightbox-title"
+          onClose={() => setActiveStillIdx(null)}
+          className="m-auto w-[94vw] max-w-4xl rounded-lg border border-line bg-panel p-0 text-slate-200 shadow-2xl"
+        >
+          {activeStill ? (
+            <div>
+              <div className="flex items-center justify-between gap-4 border-b border-line bg-[#0D1016] px-4 py-3 sm:px-5">
+                <div>
+                  <p className="font-mono text-[11px] text-sky-400">{activeStill.tag}</p>
+                  <h1 id="media-lightbox-title" className="text-sm font-bold text-white sm:text-base">
+                    {activeStill.title}
+                  </h1>
+                </div>
+                <form method="dialog">
+                  <button
+                    type="submit"
+                    autoFocus
+                    className="inline-flex items-center gap-1.5 rounded border border-line bg-graphite px-3 py-1.5 font-mono text-xs text-slate-200 hover:border-slate-500 hover:text-white transition cursor-pointer"
+                  >
+                    <span>{t.beyond.closeLabel}</span>
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                </form>
+              </div>
+              <div className="bg-black">
+                <img
+                  src={activeStill.src}
+                  alt={activeStill.title}
+                  width={1280}
+                  height={720}
+                  decoding="async"
+                  className="aspect-video w-full h-auto object-contain"
+                />
+              </div>
+              <div className="border-t border-line bg-[#0D1016] px-4 py-3 sm:px-5 flex flex-wrap items-center justify-between gap-3">
+                <p className="text-xs text-slate-300">{activeStill.caption}</p>
+                <a
+                  href={t.beyond.imdbUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-mono text-xs font-semibold text-amber-300 hover:text-amber-200 transition"
+                >
+                  IMDb nm6779602 ↗
+                </a>
+              </div>
+            </div>
+          ) : null}
+        </dialog>
+
+        {/* SECTION 06: DIREKTAN KONTAKT */}
+        <footer id="contact" className="border-t border-line bg-graphite py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="rounded-lg border border-line bg-panel p-6 sm:p-10">
               <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
@@ -1016,6 +1359,14 @@ export default function Home() {
                     className="text-slate-300 hover:text-white transition"
                   >
                     Meta Advisory #122212540058251853 ↗
+                  </a>
+                  <a
+                    href="https://www.imdb.com/name/nm6779602/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-slate-300 hover:text-white transition"
+                  >
+                    IMDb (nm6779602) ↗
                   </a>
                   <a
                     href="https://www.linkedin.com/in/mrhouse111/"
