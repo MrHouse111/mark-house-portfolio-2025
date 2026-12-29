@@ -21,10 +21,10 @@ const DATA = {
         'Inženjerski i R&D portfolio Dušana Baleševića (GitHub pseudonim Mark House / @MrHouse111). Veštačka inteligencija, nelinearna korelacija kompleksnih sistema, sajber-bezbednost (Meta Bug Bounty nagrada 2.000 $, prijava #122212540058251853), Teslijanski pristup, naučno izučavanje Biblije i produkcione platforme.'
     },
     nav: {
-      research: 'R&D i filozofija',
+      research: 'R&D',
       stack: 'Oblasti i stek',
       projects: 'Sistemi i kod',
-      track: 'Priznanja i iskustvo',
+      track: 'Priznanja',
       beyond: 'Teorija igara i IMDb',
       contact: 'Kontakt'
     },
@@ -325,10 +325,10 @@ const DATA = {
         'Engineering and R&D portfolio of Dušan Balešević (GitHub handle Mark House / @MrHouse111). Artificial intelligence, non-linear multi-domain data correlation, cybersecurity ($2,000 Meta Bug Bounty Award #122212540058251853), Teslian systems engineering, scientific Biblical study, and production platforms.'
     },
     nav: {
-      research: 'R&D & Philosophy',
+      research: 'R&D',
       stack: 'Domains & Stack',
       projects: 'Systems & Code',
-      track: 'Credentials & Career',
+      track: 'Credentials',
       beyond: 'Game Theory & IMDb',
       contact: 'Contact'
     },
@@ -702,78 +702,82 @@ export default function Home() {
       <div className="min-h-screen bg-graphite text-slate-200 selection:bg-sky-400 selection:text-slate-950">
         {/* TOP NAVIGATION BAR */}
         <header className="sticky top-0 z-50 border-b border-line bg-graphite/95 backdrop-blur-md">
-          <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-            <a href="#top" className="flex items-center gap-3">
+          <div className="mx-auto flex min-h-[64px] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+            <a href="#top" className="flex shrink-0 items-center gap-2.5 whitespace-nowrap">
               <span className="text-sm font-bold tracking-tight text-white">
                 DUŠAN BALEŠEVIĆ
               </span>
-              <span className="hidden sm:inline text-slate-600">/</span>
-              <span className="hidden sm:inline font-mono text-xs text-slate-400">
-                AI &amp; Security Systems
+              <span className="hidden xl:inline text-slate-600">/</span>
+              <span className="hidden xl:inline font-mono text-xs text-slate-400">
+                AI &amp; Security
               </span>
             </a>
 
-            <nav className="hidden md:flex items-center gap-5 text-[13px] font-medium text-slate-300">
-              <a href="#rd" className="hover:text-white transition-colors">{t.nav.research}</a>
-              <a href="#stack" className="hover:text-white transition-colors">{t.nav.stack}</a>
-              <a href="#projects" className="hover:text-white transition-colors">{t.nav.projects}</a>
-              <a href="#track" className="hover:text-white transition-colors">{t.nav.track}</a>
-              <a href="#beyond" className="hover:text-white transition-colors">{t.nav.beyond}</a>
-              <a href="#contact" className="hover:text-white transition-colors">{t.nav.contact}</a>
-            </nav>
+            <div className="hidden lg:flex items-center justify-end gap-6 xl:gap-8">
+              <nav aria-label="Primary" className="flex items-center gap-4 xl:gap-6 text-[13px] font-medium text-slate-300">
+                <a href="#rd" className="whitespace-nowrap py-1 hover:text-white transition-colors">{t.nav.research}</a>
+                <a href="#stack" className="whitespace-nowrap py-1 hover:text-white transition-colors">{t.nav.stack}</a>
+                <a href="#projects" className="whitespace-nowrap py-1 hover:text-white transition-colors">{t.nav.projects}</a>
+                <a href="#track" className="whitespace-nowrap py-1 hover:text-white transition-colors">{t.nav.track}</a>
+                <a href="#beyond" className="whitespace-nowrap py-1 hover:text-white transition-colors">{t.nav.beyond}</a>
+                <a href="#contact" className="whitespace-nowrap py-1 hover:text-white transition-colors">{t.nav.contact}</a>
+              </nav>
 
-            <div className="hidden md:flex items-center gap-3">
-              <div className="relative">
-                <button
-                  type="button"
-                  onClick={handleToggleLang}
-                  className={`rounded-md border px-2.5 py-1.5 font-mono text-xs transition cursor-pointer ${
-                    langCue
-                      ? 'lang-flash-active border-sky-400 font-semibold text-white'
-                      : 'border-line bg-panel text-slate-300 hover:border-slate-600 hover:text-white'
-                  }`}
-                >
-                  {lang === 'en' ? 'EN | SR' : 'SR | EN'}
-                </button>
-                {langCue ? (
-                  <div className="lang-callout-bounce absolute right-0 top-full mt-2.5 z-50 w-max">
-                    <div className="relative rounded-md border border-sky-400 bg-[#0D1626] px-3 py-2 shadow-xl shadow-sky-950/60">
-                      <span className="absolute -top-1.5 right-6 h-2.5 w-2.5 rotate-45 border-l border-t border-sky-400 bg-[#0D1626]" />
-                      <div className="flex items-center gap-2.5">
-                        <button
-                          type="button"
-                          onClick={handleToggleLang}
-                          className="text-left font-mono text-[11px] font-semibold text-sky-300 hover:text-white transition cursor-pointer"
-                        >
-                          SR / EN · Prebaci na srpski jezik
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => setLangCue(false)}
-                          aria-label="Close language hint"
-                          className="text-slate-400 hover:text-white cursor-pointer"
-                        >
-                          <X className="h-3 w-3" />
-                        </button>
+              <span className="h-4 w-px bg-line shrink-0" aria-hidden="true" />
+
+              <div className="flex shrink-0 items-center gap-3.5">
+                <div className="relative">
+                  <button
+                    type="button"
+                    onClick={handleToggleLang}
+                    className={`inline-flex items-center justify-center whitespace-nowrap rounded-md border px-3 py-1.5 font-mono text-xs transition cursor-pointer ${
+                      langCue
+                        ? 'lang-flash-active border-sky-400 font-semibold text-white'
+                        : 'border-line bg-panel text-slate-300 hover:border-slate-600 hover:text-white'
+                    }`}
+                  >
+                    {lang === 'en' ? 'EN | SR' : 'SR | EN'}
+                  </button>
+                  {langCue ? (
+                    <div className="lang-callout-bounce absolute right-0 top-full mt-3 z-50 w-max max-w-[calc(100vw-2rem)]">
+                      <div className="relative rounded-md border border-sky-400 bg-[#0D1626] px-3 py-2 shadow-xl shadow-sky-950/60">
+                        <span className="absolute -top-1.5 right-6 h-2.5 w-2.5 rotate-45 border-l border-t border-sky-400 bg-[#0D1626]" />
+                        <div className="flex items-center gap-2.5">
+                          <button
+                            type="button"
+                            onClick={handleToggleLang}
+                            className="text-left font-mono text-[11px] font-semibold text-sky-300 hover:text-white transition cursor-pointer"
+                          >
+                            SR / EN · Prebaci na srpski jezik
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => setLangCue(false)}
+                            aria-label="Close language hint"
+                            className="p-0.5 text-slate-400 hover:text-white cursor-pointer"
+                          >
+                            <X className="h-3.5 w-3.5" />
+                          </button>
+                        </div>
                       </div>
                     </div>
-                  </div>
-                ) : null}
+                  ) : null}
+                </div>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center justify-center whitespace-nowrap rounded-md bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-950 hover:bg-slate-200 transition"
+                >
+                  {t.hero.ctaContact}
+                </a>
               </div>
-              <a
-                href="#contact"
-                className="rounded-md bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-950 hover:bg-slate-200 transition"
-              >
-                {t.hero.ctaContact}
-              </a>
             </div>
 
-            <div className="flex items-center gap-2 md:hidden">
+            <div className="flex shrink-0 items-center gap-2.5 lg:hidden">
               <div className="relative">
                 <button
                   type="button"
                   onClick={handleToggleLang}
-                  className={`rounded border px-2 py-1 font-mono text-xs transition ${
+                  className={`inline-flex min-h-[38px] items-center justify-center whitespace-nowrap rounded-md border px-2.5 py-1.5 font-mono text-xs transition ${
                     langCue
                       ? 'lang-flash-active border-sky-400 font-semibold text-white'
                       : 'border-line bg-panel text-slate-300'
@@ -782,14 +786,14 @@ export default function Home() {
                   {lang === 'en' ? 'EN | SR' : 'SR | EN'}
                 </button>
                 {langCue ? (
-                  <div className="lang-callout-bounce absolute right-0 top-full mt-2 z-50 w-max">
-                    <div className="relative rounded border border-sky-400 bg-[#0D1626] px-2.5 py-1.5 shadow-xl">
-                      <span className="absolute -top-1.5 right-5 h-2.5 w-2.5 rotate-45 border-l border-t border-sky-400 bg-[#0D1626]" />
-                      <div className="flex items-center gap-2">
+                  <div className="lang-callout-bounce absolute right-0 top-full mt-2.5 z-50 w-max max-w-[calc(100vw-2rem)]">
+                    <div className="relative rounded-md border border-sky-400 bg-[#0D1626] px-3 py-2 shadow-xl shadow-sky-950/70">
+                      <span className="absolute -top-1.5 right-6 h-2.5 w-2.5 rotate-45 border-l border-t border-sky-400 bg-[#0D1626]" />
+                      <div className="flex items-center gap-2.5">
                         <button
                           type="button"
                           onClick={handleToggleLang}
-                          className="font-mono text-[10px] font-semibold text-sky-300"
+                          className="text-left font-mono text-[11px] font-semibold text-sky-300"
                         >
                           Prebaci na Srpski (SR | EN)
                         </button>
@@ -797,9 +801,9 @@ export default function Home() {
                           type="button"
                           onClick={() => setLangCue(false)}
                           aria-label="Close language hint"
-                          className="text-slate-400"
+                          className="p-1 text-slate-400"
                         >
-                          <X className="h-3 w-3" />
+                          <X className="h-3.5 w-3.5" />
                         </button>
                       </div>
                     </div>
@@ -809,8 +813,9 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() => setMobileOpen((p) => !p)}
-                className="p-1.5 text-slate-300 hover:text-white"
+                className="inline-flex min-h-[38px] min-w-[38px] items-center justify-center rounded-md border border-line bg-panel text-slate-200 hover:text-white"
                 aria-label="Menu"
+                aria-expanded={mobileOpen}
               >
                 {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
               </button>
@@ -818,57 +823,57 @@ export default function Home() {
           </div>
 
           {mobileOpen ? (
-            <div className="border-t border-line bg-panel px-4 py-4 space-y-2.5 md:hidden">
-              <a href="#rd" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.research}</a>
-              <a href="#stack" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.stack}</a>
-              <a href="#projects" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.projects}</a>
-              <a href="#track" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.track}</a>
-              <a href="#beyond" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm text-slate-200">{t.nav.beyond}</a>
-              <a href="#contact" onClick={() => setMobileOpen(false)} className="block py-1.5 text-sm font-semibold text-sky-400">{t.nav.contact}</a>
-            </div>
+            <nav aria-label="Mobile" className="border-t border-line bg-panel px-4 py-3 space-y-1 lg:hidden">
+              <a href="#rd" onClick={() => setMobileOpen(false)} className="flex min-h-[42px] items-center text-sm text-slate-200">{t.nav.research}</a>
+              <a href="#stack" onClick={() => setMobileOpen(false)} className="flex min-h-[42px] items-center text-sm text-slate-200">{t.nav.stack}</a>
+              <a href="#projects" onClick={() => setMobileOpen(false)} className="flex min-h-[42px] items-center text-sm text-slate-200">{t.nav.projects}</a>
+              <a href="#track" onClick={() => setMobileOpen(false)} className="flex min-h-[42px] items-center text-sm text-slate-200">{t.nav.track}</a>
+              <a href="#beyond" onClick={() => setMobileOpen(false)} className="flex min-h-[42px] items-center text-sm text-slate-200">{t.nav.beyond}</a>
+              <a href="#contact" onClick={() => setMobileOpen(false)} className="flex min-h-[42px] items-center text-sm font-semibold text-sky-400">{t.nav.contact}</a>
+            </nav>
           ) : null}
         </header>
 
         {/* HERO SECTION */}
-        <section id="top" className="mx-auto max-w-6xl px-4 pt-12 pb-16 sm:px-6 lg:pt-20 lg:pb-20">
-          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+        <section id="top" className="mx-auto max-w-6xl px-4 pt-9 pb-14 sm:px-6 sm:pt-12 sm:pb-16 lg:pt-20 lg:pb-20">
+          <div className="grid grid-cols-1 items-start gap-9 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-7 lg:pt-2">
-              <div className="mb-5 flex flex-wrap items-center gap-3 text-xs text-slate-400">
+              <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-slate-400">
                 <span className="inline-flex items-center gap-2 font-medium text-slate-200">
-                  <span className="h-2 w-2 rounded-full bg-emerald-500" />
-                  {t.hero.status}
+                  <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
+                  <span>{t.hero.status}</span>
                 </span>
-                <span className="text-slate-600">/</span>
+                <span className="hidden sm:inline text-slate-600">/</span>
                 <span className="font-mono">{t.hero.location}</span>
               </div>
 
-              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-[54px] leading-[1.1]">
+              <h1 className="text-3xl font-bold tracking-tight text-white sm:text-5xl lg:text-[54px] leading-[1.12]">
                 {t.hero.name}
               </h1>
 
-              <p className="mt-2 font-mono text-xs text-slate-400">
+              <p className="mt-2 font-mono text-xs text-slate-400 break-words">
                 {t.hero.handleNote}
               </p>
 
-              <p className="mt-4 text-lg font-medium text-sky-400 sm:text-xl leading-snug max-w-2xl">
+              <p className="mt-4 text-base font-medium text-sky-400 sm:text-xl leading-snug max-w-2xl">
                 {t.hero.title}
               </p>
 
-              <p className="mt-5 text-[15px] leading-7 text-slate-300 sm:text-base max-w-2xl">
+              <p className="mt-4 sm:mt-5 text-sm sm:text-base leading-6 sm:leading-7 text-slate-300 max-w-2xl">
                 {t.hero.lead}
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3">
+              <div className="mt-7 sm:mt-8 flex flex-wrap items-center gap-2.5 sm:gap-3">
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-semibold text-slate-950 hover:bg-slate-200 transition"
+                  className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center gap-2 rounded-md bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-slate-200 transition"
                 >
                   {t.hero.ctaContact}
-                  <ArrowRight className="h-4 w-4" />
+                  <ArrowRight className="h-4 w-4 shrink-0" />
                 </a>
                 <a
                   href="#projects"
-                  className="inline-flex items-center gap-2 rounded-md border border-line bg-panel px-5 py-3 text-sm font-medium text-slate-200 hover:border-slate-600 hover:text-white transition"
+                  className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center gap-2 rounded-md border border-line bg-panel px-5 py-2.5 text-sm font-medium text-slate-200 hover:border-slate-600 hover:text-white transition"
                 >
                   {t.hero.ctaProjects}
                 </a>
@@ -876,25 +881,25 @@ export default function Home() {
                   href="https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-md border border-sky-400/40 bg-panel px-4 py-3 text-sm font-medium text-sky-400 hover:border-sky-400 hover:text-sky-300 transition"
+                  className="inline-flex min-h-[42px] flex-1 sm:flex-initial items-center justify-center gap-1.5 rounded-md border border-sky-400/40 bg-panel px-3.5 py-2.5 text-xs sm:text-sm font-medium text-sky-400 hover:border-sky-400 hover:text-sky-300 transition whitespace-nowrap"
                 >
-                  {t.hero.ctaBounty} <ArrowUpRight className="h-4 w-4" />
+                  {t.hero.ctaBounty} <ArrowUpRight className="h-4 w-4 shrink-0" />
                 </a>
                 <a
                   href="https://github.com/MrHouse111"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-md border border-line px-4 py-3 text-sm font-medium text-slate-300 hover:border-slate-600 hover:text-white transition"
+                  className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md border border-line px-3.5 py-2.5 text-xs sm:text-sm font-medium text-slate-300 hover:border-slate-600 hover:text-white transition whitespace-nowrap"
                 >
-                  GitHub (@MrHouse111) <ArrowUpRight className="h-4 w-4 text-slate-400" />
+                  GitHub (@MrHouse111) <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400" />
                 </a>
                 <a
                   href="https://www.linkedin.com/in/mrhouse111/"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-md border border-line px-4 py-3 text-sm font-medium text-slate-300 hover:border-slate-600 hover:text-white transition"
+                  className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-md border border-line px-3.5 py-2.5 text-xs sm:text-sm font-medium text-slate-300 hover:border-slate-600 hover:text-white transition whitespace-nowrap"
                 >
-                  LinkedIn <ArrowUpRight className="h-4 w-4 text-slate-400" />
+                  LinkedIn <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400" />
                 </a>
               </div>
             </div>
@@ -936,9 +941,9 @@ export default function Home() {
         </section>
 
         {/* SECTION 01: TESLIJANSKI PRISTUP & DEEP-TECH AI R&D (Asimetrični 4:8 Split) */}
-        <section id="rd" className="border-t border-line bg-[#0C0F15] py-20">
+        <section id="rd" className="border-t border-line bg-[#0C0F15] py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
               <div className="lg:col-span-4">
                 <p className="font-mono text-xs text-sky-400">{t.rd.index}</p>
                 <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl leading-snug">
@@ -959,7 +964,7 @@ export default function Home() {
                 {t.rd.items.map((item, idx) => (
                   <div
                     key={idx}
-                    className="rounded-lg border border-line bg-panel p-6 sm:p-7"
+                    className="rounded-lg border border-line bg-panel p-5 sm:p-7"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-3">
                       <span className="font-mono text-xs text-slate-400">{item.area}</span>
@@ -971,7 +976,7 @@ export default function Home() {
                     <p className="mt-2.5 text-sm leading-6 text-slate-300">
                       {item.body}
                     </p>
-                    <p className="mt-4 border-l-2 border-sky-400/60 pl-3 font-mono text-xs text-slate-400 leading-relaxed">
+                    <p className="mt-4 border-l-2 border-sky-400/60 pl-3 font-mono text-xs text-slate-400 leading-relaxed [overflow-wrap:anywhere]">
                       {item.spec}
                     </p>
                     {item.repoUrl ? (
@@ -982,8 +987,8 @@ export default function Home() {
                           rel="noreferrer"
                           className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-sky-400 hover:text-sky-300 transition"
                         >
-                          {item.repoLabel}
-                          <ArrowUpRight className="h-3.5 w-3.5" />
+                          <span>{item.repoLabel}</span>
+                          <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
                         </a>
                       </div>
                     ) : null}
@@ -995,7 +1000,7 @@ export default function Home() {
         </section>
 
         {/* SECTION 02: TEHNIČKE OBLASTI I INŽENJERSKA ARHITEKTURA (4 Domenske Matrice) */}
-        <section id="stack" className="border-t border-line bg-graphite py-20">
+        <section id="stack" className="border-t border-line bg-graphite py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <p className="font-mono text-xs text-sky-400">{t.stack.index}</p>
             <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -1033,7 +1038,7 @@ export default function Home() {
         </section>
 
         {/* SECTION 03: PRODUKCIONI SISTEMI I JAVNI GITHUB REPOZITORIJUMI */}
-        <section id="projects" className="border-t border-line bg-[#0C0F15] py-20">
+        <section id="projects" className="border-t border-line bg-[#0C0F15] py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <p className="font-mono text-xs text-sky-400">{t.systems.index}</p>
             <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -1041,7 +1046,7 @@ export default function Home() {
             </h2>
 
             {/* Glavni projekat: ŠtaKlopati */}
-            <div className="mt-10 rounded-lg border border-line bg-panel p-6 sm:p-9">
+            <div className="mt-8 sm:mt-10 rounded-lg border border-line bg-panel p-5 sm:p-9">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line pb-4">
                 <span className="font-mono text-xs font-semibold text-sky-400">
                   {t.systems.featuredTag}
@@ -1109,32 +1114,32 @@ export default function Home() {
                     key={i}
                     className="py-6 grid grid-cols-1 gap-4 lg:grid-cols-12 lg:items-start"
                   >
-                    <div className="lg:col-span-4">
+                    <div className="lg:col-span-4 min-w-0">
                       <a
                         href={p.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-1.5 text-base font-bold text-white hover:text-sky-400 transition"
+                        className="inline-flex items-start gap-1.5 text-base font-bold text-white hover:text-sky-400 transition"
                       >
-                        {p.name}
-                        <ArrowUpRight className="h-4 w-4 text-sky-400 flex-shrink-0" />
+                        <span>{p.name}</span>
+                        <ArrowUpRight className="h-4 w-4 mt-1 text-sky-400 flex-shrink-0" />
                       </a>
-                      <p className="font-mono text-xs text-sky-400/90 mt-1">{p.repoSlug}</p>
+                      <p className="font-mono text-xs text-sky-400/90 mt-1 [overflow-wrap:anywhere]">{p.repoSlug}</p>
                       <p className="font-mono text-[11px] text-slate-400 mt-0.5">{p.domain}</p>
                       {p.partnerUrl ? (
                         <a
                           href={p.partnerUrl}
                           target="_blank"
                           rel="noreferrer"
-                          className="mt-1.5 inline-flex items-center gap-1 font-mono text-[11px] font-semibold text-sky-400 hover:text-sky-300 transition"
+                          className="mt-1.5 inline-flex items-center gap-1 font-mono text-[11px] font-semibold text-sky-400 hover:text-sky-300 transition [overflow-wrap:anywhere]"
                         >
-                          {p.partnerLabel}
-                          <ArrowUpRight className="h-3 w-3" />
+                          <span>{p.partnerLabel}</span>
+                          <ArrowUpRight className="h-3 w-3 shrink-0" />
                         </a>
                       ) : null}
                     </div>
-                    <div className="lg:col-span-5">
-                      <p className="text-sm leading-6 text-slate-300">{p.desc}</p>
+                    <div className="lg:col-span-5 min-w-0">
+                      <p className="text-sm leading-6 text-slate-300 break-words">{p.desc}</p>
                     </div>
                     <div className="lg:col-span-3 lg:text-right">
                       <span className="font-mono text-xs text-slate-400">{p.tech}</span>
@@ -1147,7 +1152,7 @@ export default function Home() {
         </section>
 
         {/* SECTION 04: BIOGRAFIJA, AKREDITACIJE I GOOGLE BUILDERS HUB BEDŽEVI */}
-        <section id="track" className="border-t border-line bg-graphite py-20">
+        <section id="track" className="border-t border-line bg-graphite py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <p className="font-mono text-xs text-sky-400">{t.track.index}</p>
             <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -1210,7 +1215,7 @@ export default function Home() {
         </section>
 
         {/* SECTION 05: TEORIJA IGARA, PSIHOLOGIJA, ŠAH I VERIFIKOVAN IMDB / TV PORTFOLIO */}
-        <section id="beyond" className="border-t border-line bg-[#0C0F15] py-20">
+        <section id="beyond" className="border-t border-line bg-[#0C0F15] py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <p className="font-mono text-xs text-sky-400">{t.beyond.index}</p>
             <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl">
@@ -1314,7 +1319,7 @@ export default function Home() {
 
               <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:items-center">
                 {YOUTUBE_VIDEO_ID ? (
-                  <div className="lg:col-span-4 max-w-sm">
+                  <div className="lg:col-span-4 w-full max-w-sm mx-auto lg:mx-0">
                     <div className="overflow-hidden rounded-md border border-line bg-black">
                       <div className="relative aspect-video w-full bg-black">
                         {videoPlaying ? (
@@ -1390,8 +1395,8 @@ export default function Home() {
                           />
                         </div>
                         <div className="border-t border-line px-2.5 py-2">
-                          <p className="font-mono text-[10px] text-sky-400 truncate">{item.tag}</p>
-                          <p className="mt-0.5 text-[11px] font-medium text-slate-200 truncate">{item.title}</p>
+                          <p className="font-mono text-[10px] text-sky-400 leading-tight">{item.tag}</p>
+                          <p className="mt-1 text-[11px] font-medium text-slate-200 leading-snug">{item.title}</p>
                         </div>
                       </button>
                     ))}
@@ -1456,9 +1461,9 @@ export default function Home() {
         </dialog>
 
         {/* SECTION 06: DIREKTAN KONTAKT */}
-        <footer id="contact" className="border-t border-line bg-graphite py-20">
+        <footer id="contact" className="border-t border-line bg-graphite py-14 sm:py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="rounded-lg border border-line bg-panel p-6 sm:p-10">
+            <div className="rounded-lg border border-line bg-panel p-5 sm:p-10">
               <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-7">
                   <p className="font-mono text-xs text-sky-400">{t.contact.index}</p>
@@ -1470,27 +1475,27 @@ export default function Home() {
                   </p>
                 </div>
 
-                <div className="lg:col-span-5 space-y-3">
+                <div className="lg:col-span-5 space-y-3 min-w-0">
                   <a
                     href="mailto:dusanbalesevic7@gmail.com"
-                    className="flex items-center justify-between rounded-md border border-line bg-graphite px-4 py-3.5 hover:border-sky-400/60 transition"
+                    className="flex min-h-[54px] items-center justify-between gap-3 rounded-md border border-line bg-graphite px-4 py-3.5 hover:border-sky-400/60 transition"
                   >
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[11px] text-slate-400">{t.contact.emailLabel}</p>
-                      <p className="font-mono text-sm font-semibold text-white">dusanbalesevic7@gmail.com</p>
+                      <p className="font-mono text-xs sm:text-sm font-semibold text-white [overflow-wrap:anywhere]">dusanbalesevic7@gmail.com</p>
                     </div>
-                    <Mail className="h-4 w-4 text-slate-400" />
+                    <Mail className="h-4 w-4 shrink-0 text-slate-400" />
                   </a>
 
                   <a
                     href="tel:+381654002972"
-                    className="flex items-center justify-between rounded-md border border-line bg-graphite px-4 py-3.5 hover:border-sky-400/60 transition"
+                    className="flex min-h-[54px] items-center justify-between gap-3 rounded-md border border-line bg-graphite px-4 py-3.5 hover:border-sky-400/60 transition"
                   >
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-[11px] text-slate-400">{t.contact.phoneLabel}</p>
-                      <p className="font-mono text-sm font-semibold text-white">+381 65 400 2972 (065/400-2972)</p>
+                      <p className="font-mono text-xs sm:text-sm font-semibold text-white">+381 65 400 2972 (065/400-2972)</p>
                     </div>
-                    <Phone className="h-4 w-4 text-slate-400" />
+                    <Phone className="h-4 w-4 shrink-0 text-slate-400" />
                   </a>
                 </div>
               </div>
@@ -1500,7 +1505,7 @@ export default function Home() {
                   <span className="text-slate-300 font-medium">{t.contact.locationLabel}:</span>{' '}
                   <span>{t.contact.locationVal}</span>
                 </div>
-                <div className="flex flex-wrap items-center gap-5 font-mono">
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 font-mono">
                   <a
                     href="https://github.com/MrHouse111"
                     target="_blank"

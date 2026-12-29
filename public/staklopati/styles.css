@@ -30,7 +30,6 @@ body.staklopati-hub {
   background-color: var(--bg-dark);
   accent-color: var(--brand-teal);
   position: relative;
-  overflow-x: hidden;
 }
 
 /* Diskretna tehnička mreža iz staklopati.rs (44x44px) */
@@ -67,6 +66,7 @@ body.staklopati-hub::after {
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
   color-scheme: dark;
 }
 
@@ -75,6 +75,7 @@ body {
   background-color: var(--bg-dark);
   color: var(--text-white);
   line-height: 1.6;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -471,7 +472,7 @@ body.staklopati-hub .btn-secondary:hover {
 
 .strategy-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
   gap: 20px;
 }
 
@@ -1541,3 +1542,99 @@ body.staklopati-hub .btn-secondary:hover {
 }
 
 .dossier-links-row a:hover { text-decoration: underline; }
+
+/* =========================================================
+   DODATNA MOBILNA OPTIMIZACIJA (<= 640px) ZA ŠTAKLOPATI HUB I MEMORANDUM
+   ========================================================= */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .navbar {
+    padding: 10px 0;
+  }
+
+  .logo .brand-script {
+    font-size: 1.2rem;
+  }
+
+  .logo-sep,
+  .badge-alfa {
+    display: none;
+  }
+
+  .nav-links {
+    gap: 8px 14px;
+    width: 100%;
+  }
+
+  .nav-links a {
+    font-size: 0.78rem;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .hero {
+    padding: 36px 0 40px;
+  }
+
+  .hub-status-pill {
+    border-radius: 12px;
+    line-height: 1.45;
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .section-strategy,
+  .section-simulator,
+  .section-calculator,
+  .section-founder {
+    padding: 44px 0;
+  }
+
+  .strategy-card,
+  .calc-box,
+  .hub-vision-banner,
+  .dossier-card,
+  .dossier-hero-card,
+  .dossier-cta-card {
+    padding: 20px 16px;
+  }
+
+  .card-top-meta {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+
+  .s26-screen {
+    border-radius: 26px;
+    padding: 14px 14px 18px;
+  }
+
+  .tab-btn {
+    min-height: 38px;
+    font-size: 0.7rem;
+  }
+
+  .res-item,
+  .res-total,
+  .res-annual {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+
+  .founder-cta-row .btn-primary,
+  .founder-cta-row .btn-secondary,
+  .dossier-cta-buttons .btn-primary,
+  .dossier-cta-buttons .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
