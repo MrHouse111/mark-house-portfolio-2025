@@ -18,7 +18,7 @@ const DATA = {
     meta: {
       title: 'Dušan Balešević | AI & Security Inženjer, R&D',
       description:
-        'Inženjerski i R&D portfolio Dušana Baleševića (GitHub pseudonim Mark House / @MrHouse111). Veštačka inteligencija, nelinearna korelacija kompleksnih sistema, sajber-bezbednost (Meta Bug Bounty #122212540058251853), Teslijanski pristup i produkcione platforme.'
+        'Inženjerski i R&D portfolio Dušana Baleševića (GitHub pseudonim Mark House / @MrHouse111). Veštačka inteligencija, nelinearna korelacija kompleksnih sistema, sajber-bezbednost (Meta Bug Bounty nagrada 2.000 $, prijava #122212540058251853), Teslijanski pristup, naučno izučavanje Biblije i produkcione platforme.'
     },
     nav: {
       research: 'R&D i filozofija',
@@ -33,27 +33,27 @@ const DATA = {
       location: 'Nova Pazova, Srbija',
       name: 'Dušan Balešević',
       handleNote: 'Programerski i security-research pseudonim na GitHub-u: Mark House (@MrHouse111)',
-      title: 'AI & Security Inženjer. Graditelj nekonvencionalnih sistema i istraživač Teslinog nasleđa.',
-      lead: 'Ne prihvatam ulogu još jedne cigle u zidu, niti ciljam na male stvari poput običnog posla, funkcije ili unapred dodeljene uloge u tuđem šablonu. Ono što me izdvaja jeste sposobnost da uočim sistemske veze tamo gde ih većina ljudi uopšte ne vidi i da naizgled najluđe ideje sopstvenim rukama, inženjerskom disciplinom i kodom pretvorim u žive, dokazive sisteme. Nagrađen sam u okviru Meta / Facebook Bug Bounty programa (WhatsApp prijava #122212540058251853) i nosilac sam Google AI i Cloud sertifikata.',
+      title: 'AI & Security Inženjer. Graditelj nekonvencionalnih sistema, istraživač Teslinog nasleđa i naučnog proučavanja Biblije.',
+      lead: 'Ne prihvatam ulogu još jedne cigle u zidu, niti ciljam na male stvari poput običnog posla, funkcije ili unapred dodeljene uloge u tuđem šablonu. Ono što me izdvaja jeste sposobnost da uočim sistemske veze tamo gde ih većina ljudi uopšte ne vidi i da naizgled najluđe ideje sopstvenim rukama, inženjerskom disciplinom i kodom pretvorim u žive, dokazive sisteme. Nagrađen sam u okviru Meta / Facebook Bug Bounty programa (nagrada 2.000 $, WhatsApp prijava #122212540058251853) i nosilac sam Google AI i Cloud sertifikata.',
       ctaContact: 'Predlog za sastanak',
       ctaProjects: 'Sistemi i GitHub kod',
-      ctaBounty: 'Meta Bug Bounty Repo',
+      ctaBounty: 'Meta Bug Bounty ($2,000)',
       captionRole: 'AI & Security Inženjer (Dev handle: Mark House)',
       captionLoc: 'Nova Pazova (15 min od Beograda i Šimanovaca)',
       metrics: [
-        { k: 'Meta Whitehat / AppSec', v: 'WhatsApp Auth Bypass (#122212540058251853)' },
+        { k: 'Meta Whitehat / AppSec', v: 'WhatsApp Auth Bypass ($2,000 nagrada · #122212540058251853)' },
         { k: 'Google ekosistem', v: 'Developer Program Premium Tier (11 bedževa)' },
         { k: 'R&D korelacije', v: '2,5M+ tačaka / ~20 fizičkih i društvenih domena' },
         { k: 'Produkcija', v: 'Kotlin/Compose, Next.js 15, Python CAD i AI Agenti' }
       ]
     },
     rd: {
-      index: '01 / LIČNI PEČAT, TESLIJANSKI PRISTUP I ISTRAŽIVAČKI RAD',
-      heading: 'Pretvaranje smelih hipoteza u merljive inženjerske sisteme',
+      index: '01 / LIČNI PEČAT, TESLIJANSKI PRISTUP, NAUČNO IZUČAVANJE BIBLIJE I R&D',
+      heading: 'Spajanje Teslinog nasleđa, naučnog proučavanja Biblije i savremenog inženjerstva',
       intro1:
         'Većina ljudi prihvata postavljene granice i traži svoje sigurno mesto unutar postojećeg zida. Moj pristup je suprotan: zanima me ono što drugi previđaju ili proglašavaju nemogućim dok se ne iskodira, ne izmeri i ne dokaže u praksi.',
       intro2:
-        'Kao Teslijanac i dugogodišnji proučavalac naučnog rada Nikole Tesle, problemima ne pristupam kroz gotove korporativne kalupe, već posmatram prirodu, tehniku i društvo kao jedinstven spregnuti sistem: kroz rezonanciju, fazna kašnjenja, uzročno-posledične lance i energetsko-informacionu efikasnost.',
+        'Pored dugogodišnjeg proučavanja naučnog rada Nikole Tesle, podjednako izučavam i Bibliju kroz rad naučnika prof. dr Tomislava Terzina, spajajući oba pristupa u jedinstvenu celinu. Prirodu, biološke informacije, tehniku i društvo ne posmatram kao slučajan šum, već kao duboko uređen i spregnut sistem zasnovan na zakonu informacije, rezonanciji, faznim kašnjenjima i preciznim uzročno-posledičnim vezama.',
       intro3:
         'Spajam realno iskustvo rukovođenja fabričkim pogonima i procesnom opremom sa punim ciklusom razvoja softvera: od niske arhitekture baze, mobilnih klijenata i bezbednosne revizije protokola, do više-agentnih AI orkestratora.',
       items: [
@@ -68,7 +68,7 @@ const DATA = {
           code: 'R&D-02',
           area: 'Defanzivni sajber R&D, autentifikacija i autonomni agenti',
           title: 'Bezbednost komunikacionih protokola, biometrijskih barijera i multi-agentnih AI mreža',
-          body: 'Projektovanje zatvorenih više-agentnih AI radnih stanica sa lokalnim izvršnim mostovima i determinističkom kontrolom izlaza, uz dubinsku reviziju autentifikacionih i autorizacionih tokova u produkcionim aplikacijama. Praktični rad je zvanično potvrđen i nagrađen od strane kompanije Meta (prijava #122212540058251853) za samostalno otkrivanje višeplatformskog zaobilaženja PIN i biometrijske Chat Lock zaštite na aplikaciji WhatsApp (Android 15 i Windows 11 Desktop), što je potom ispravljeno u globalnom WhatsApp izdanju.',
+          body: 'Projektovanje zatvorenih više-agentnih AI radnih stanica sa lokalnim izvršnim mostovima i determinističkom kontrolom izlaza, uz dubinsku reviziju autentifikacionih i autorizacionih tokova u produkcionim aplikacijama. Praktični rad je zvanično potvrđen i nagrađen od strane kompanije Meta iznosom od 2.000 $ (prijava #122212540058251853) za samostalno otkrivanje višeplatformskog zaobilaženja PIN i biometrijske Chat Lock zaštite na aplikaciji WhatsApp (Android 15 i Windows 11 Desktop), što je potom ispravljeno u globalnom WhatsApp izdanju.',
           spec: 'Javni tehnički izveštaj i Meta arhiva dostupni su u repozitorijumu: github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
           repoUrl: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
           repoLabel: 'Pogledaj Meta Bug Bounty tehnički repo (#122212540058251853)'
@@ -139,11 +139,11 @@ const DATA = {
       tableSub: 'Svaki projekat ispod vodi direktno na svoj posvećen javni GitHub repozitorijum sa izvornim kodom, tehničkom šemom ili arhivskom dokumentacijom.',
       otherProjects: [
         {
-          name: 'Meta Bug Bounty: WhatsApp Chat Lock Auth Bypass',
+          name: 'Meta Bug Bounty ($2,000): WhatsApp Chat Lock Auth Bypass',
           repoSlug: 'MrHouse111/whatsapp-chat-lock-auth-bypass',
-          domain: 'Sajber-bezbednost i Meta Whitehat prijava #122212540058251853',
-          desc: 'Kompletna tehnička analiza, koraci reprodukcije na Android 15 (Samsung Galaxy A54) i Windows 11 WhatsApp Desktop klijentu, arhitektura propusta u Share/Forward komponenti koja je zaobilazila biometrijsku/PIN zaštitu zaključanih čatova i originalni Meta Bug Bounty HTML izvoz nakon što je ranjivost ispravljena.',
-          tech: 'AppSec · CWE-287 / CWE-863 · Android 15 · Windows 11 · Meta Whitehat',
+          domain: 'Sajber-bezbednost · Meta Whitehat nagrada 2.000 $ (prijava #122212540058251853)',
+          desc: 'Kompletna tehnička analiza, koraci reprodukcije na Android 15 (Samsung Galaxy A54) i Windows 11 WhatsApp Desktop klijentu, arhitektura propusta u Share/Forward komponenti koja je zaobilazila biometrijsku/PIN zaštitu zaključanih čatova i Meta Bug Bounty arhiva (nagrada 2.000 $) objavljena nakon ispravke ranjivosti.',
+          tech: 'AppSec · $2,000 Bounty · CWE-287 / CWE-863 · Android 15 · Windows 11',
           url: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass'
         },
         {
@@ -157,8 +157,10 @@ const DATA = {
         {
           name: 'Rekonstrukcija LDPE Ekstrudera i Parametarski A0 CAD',
           repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
-          domain: 'Mašinsko-softverski inženjering · Partner: Mikra Plus (mikra-plus.ls.rs) · Objekat: BRAĆA VUKOVIĆ DOO, Nova Pazova',
-          desc: 'Kao fizičko lice i nezavisni partner firme Mikra Plus (inženjer Mikica, https://mikra-plus.ls.rs/rs/), angažovan za tehničke crteže i zajedničku terensku rekonstrukciju i puštanje u rad linije za regranulaciju LDPE polimera na adresi Karađorđeva 103 (obrada kućišta tople seckalice, konusni reducir r160/r190 mm, prepravka ventilatora za zamenu sita, postolje silosa, trasa fi 110 i termička kalibracija 5 zona grejača 110 do 135 °C do prvih kvalitetnih granula bez slepljivanja), uz sopstveni Python generator ISO A0 (1189 x 841 mm) tehničkih nacrta.',
+          domain: 'Mašinsko-softverski inženjering · Partner: Mikra Plus · Objekat: BRAĆA VUKOVIĆ DOO, Nova Pazova',
+          partnerUrl: 'https://mikica-ravilic.vercel.app/',
+          partnerLabel: 'Partner: Mikra Plus (mikica-ravilic.vercel.app)',
+          desc: 'Kao fizičko lice i nezavisni partner firme Mikra Plus (inženjer Mikica, https://mikica-ravilic.vercel.app/), angažovan za tehničke crteže i zajedničku terensku rekonstrukciju i puštanje u rad linije za regranulaciju LDPE polimera na adresi Karađorđeva 103 (obrada kućišta tople seckalice, konusni reducir r160/r190 mm, prepravka ventilatora za zamenu sita, postolje silosa, trasa fi 110 i termička kalibracija 5 zona grejača 110 do 135 °C do prvih kvalitetnih granula bez slepljivanja), uz sopstveni Python generator ISO A0 (1189 x 841 mm) tehničkih nacrta.',
           tech: 'Python · ReportLab A0 PDF · Saradnja: Mikra Plus · 5-zonska kalibracija (110-135 °C)',
           url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
         },
@@ -194,10 +196,10 @@ const DATA = {
       timeline: [
         {
           year: '2025',
-          title: 'Meta / Facebook Bug Bounty Nagrada i Priznanje (Prijava #122212540058251853)',
-          org: 'Meta Platforms Security Team · WhatsApp Security Advisory',
+          title: 'Meta / Facebook Bug Bounty Nagrada od 2.000 $ (Prijava #122212540058251853)',
+          org: 'Meta Platforms Security Team · WhatsApp Security Advisory ($2,000 USD Award)',
           detail:
-            'Samostalno identifikovao i odgovorno prijavio kritičan višeplatformski propust (WhatsApp Chat Lock Bypass via Share Function) na Android 15 i Windows 11 WhatsApp Desktop klijentima, kojim je bilo moguće zaobići PIN i biometrijsku zaštitu zaključanih razgovora. Zvanično trijažirano od strane Meta Security tima, ispravljeno i nagrađeno.'
+            'Samostalno identifikovao i odgovorno prijavio kritičan višeplatformski propust (WhatsApp Chat Lock Bypass via Share Function) na Android 15 i Windows 11 WhatsApp Desktop klijentima, kojim je bilo moguće zaobići PIN i biometrijsku zaštitu zaključanih razgovora. Zvanično trijažirano od strane Meta Security tima, ispravljeno i nagrađeno sa 2.000 $.'
         },
         {
           year: '2024 - 2026',
@@ -254,10 +256,10 @@ const DATA = {
       hobbiesP1:
         'Van samog programiranja i hardvera, posvećeno izučavam psihologiju, psihoterapiju i socijalni inženjering: mehanizme ljudske motivacije, kognitivnih pristrasnosti, izgradnje poverenja i ponašanja pod pritiskom. U sajber-bezbednosti upravo ljudski faktor predstavlja tačku na kojoj najčešće popuštaju i tehnički najtvrđe barijere, dok u arhitekturi masovnih digitalnih proizvoda psihologija direktno određuje zašto publika neki sistem usvaja kao svakodnevnu naviku.',
       hobbiesP2:
-        'Poseban akcenat stavljam na fakultetski predmet „Teorija igara" (matematičko i strateško modeliranje konflikta i saradnje, Nešova ravnoteža, igre sa asimetričnim informacijama i dizajn podsticaja). Aktivno igram šah dok paralelno izučavam i prepoznajem obrasce teorije igara u stvarnom životu: od pregovora i tržišnog pozicioniranja do projektovanja više-agentnih AI sistema.',
+        'Poseban akcenat stavljam na fakultetski predmet „Teorija igara" (matematičko i strateško modeliranje konflikta i saradnje, Nešova ravnoteža, igre sa asimetričnim informacijama i dizajn podsticaja). Šah mi je hobi kroz koji praktično izučavam principe teorije igara i posmatram kako se višestepene strategije i odluke prelamaju u stvarnom životu: od pregovora i tržišnog pozicioniranja do projektovanja više-agentnih AI sistema.',
       hobbiesTags: [
         'Teorija igara (univerzitetska oblast)',
-        'Šah i višestepena strategija',
+        'Šah kao hobi za izučavanje teorije igara',
         'Psihologija i psihoterapija',
         'Socijalni inženjering i ljudski faktor'
       ],
@@ -320,7 +322,7 @@ const DATA = {
     meta: {
       title: 'Dušan Balešević | AI & Security Systems Engineer, R&D',
       description:
-        'Engineering and R&D portfolio of Dušan Balešević (GitHub handle Mark House / @MrHouse111). Artificial intelligence, non-linear multi-domain data correlation, cybersecurity (Meta Bug Bounty #122212540058251853), Teslian systems engineering, and production platforms.'
+        'Engineering and R&D portfolio of Dušan Balešević (GitHub handle Mark House / @MrHouse111). Artificial intelligence, non-linear multi-domain data correlation, cybersecurity ($2,000 Meta Bug Bounty Award #122212540058251853), Teslian systems engineering, scientific Biblical study, and production platforms.'
     },
     nav: {
       research: 'R&D & Philosophy',
@@ -335,27 +337,27 @@ const DATA = {
       location: 'Nova Pazova, Serbia',
       name: 'Dušan Balešević',
       handleNote: 'Developer & security-research handle on GitHub: Mark House (@MrHouse111)',
-      title: 'AI & Security Engineer. Unconventional systems builder and Nikola Tesla heritage researcher.',
-      lead: 'I refuse to be just another brick in the wall, and I do not aim for small conventional roles where one merely repeats someone else’s template. What sets my work apart is spotting systemic connections most people overlook and turning seemingly impossible ideas into working, verifiable software and engineering reality. Awarded under the Meta / Facebook Bug Bounty program (WhatsApp Report #122212540058251853) and Google Certified in AI and Cloud.',
+      title: 'AI & Security Engineer. Unconventional systems builder synthesizing Nikola Tesla’s legacy and scientific Biblical research.',
+      lead: 'I refuse to be just another brick in the wall, and I do not aim for small conventional roles where one merely repeats someone else’s template. What sets my work apart is spotting systemic connections most people overlook and turning seemingly impossible ideas into working, verifiable software and engineering reality. Awarded a $2,000 bounty under the Meta / Facebook Bug Bounty program (WhatsApp Report #122212540058251853) and Google Certified in AI and Cloud.',
       ctaContact: 'Propose a meeting',
       ctaProjects: 'Systems & GitHub Code',
-      ctaBounty: 'Meta Bug Bounty Repo',
+      ctaBounty: 'Meta Bug Bounty ($2,000)',
       captionRole: 'AI & Security Engineer (Dev handle: Mark House)',
       captionLoc: 'Nova Pazova, Serbia (15 min from Belgrade)',
       metrics: [
-        { k: 'Meta Whitehat / AppSec', v: 'WhatsApp Auth Bypass (#122212540058251853)' },
+        { k: 'Meta Whitehat / AppSec', v: 'WhatsApp Auth Bypass ($2,000 Award · #122212540058251853)' },
         { k: 'Google Ecosystem', v: 'Developer Program Premium Tier (11 badges)' },
         { k: 'Correlation R&D', v: '2.5M+ data points across ~20 domains' },
         { k: 'Production Stack', v: 'Kotlin/Compose, Next.js 15, Python CAD & AI Agents' }
       ]
     },
     rd: {
-      index: '01 / MINDSET, TESLIAN PHILOSOPHY & RESEARCH',
-      heading: 'Turning bold hypotheses into measurable engineering systems',
+      index: '01 / MINDSET, TESLIAN & BIBLICAL-SCIENTIFIC SYNTHESIS & RESEARCH',
+      heading: 'Uniting Nikola Tesla’s legacy, scientific Biblical study, and modern systems engineering',
       intro1:
         'Most people accept predefined limits and settle into a safe slot inside an existing wall. My focus is the exact opposite: investigating what others overlook and building concrete systems that prove unconventional ideas in practice.',
       intro2:
-        'As a dedicated Teslian and long-term researcher of Nikola Tesla’s scientific work, I treat nature, technology, and human behavior as a single coupled system governed by resonance, phase lags, causal chains, and energy-information efficiency.',
+        'Alongside long-term research into Nikola Tesla’s scientific work, I equally study the Bible through the scientific work of molecular biologist Prof. Dr. Tomislav Terzin, bringing both perspectives together into one coherent framework. Rather than viewing nature, biological information, physics, and human society as random noise, I approach them as a deeply ordered, coupled system governed by encoded information, resonance, phase lags, and exact causal laws.',
       intro3:
         'I combine hands-on industrial plant management with full-lifecycle software engineering: from database schemas, native mobile clients, and authentication auditing to multi-agent AI orchestrators.',
       items: [
@@ -370,7 +372,7 @@ const DATA = {
           code: 'R&D-02',
           area: 'Defensive cyber R&D, authentication & autonomous agents',
           title: 'Communication protocol security, biometric guards, and multi-agent AI networks',
-          body: 'Engineering local-first multi-agent AI workstations with deterministic verification bridges alongside deep authentication and authorization auditing in production apps. Validated internationally and awarded by Meta (Report #122212540058251853) for discovering a cross-platform PIN & biometric Chat Lock authentication bypass in WhatsApp across Android 15 and Windows 11 Desktop, subsequently patched upstream.',
+          body: 'Engineering local-first multi-agent AI workstations with deterministic verification bridges alongside deep authentication and authorization auditing in production apps. Validated internationally and awarded a $2,000 USD bounty by Meta (Report #122212540058251853) for discovering a cross-platform PIN & biometric Chat Lock authentication bypass in WhatsApp across Android 15 and Windows 11 Desktop, subsequently patched upstream.',
           spec: 'Public technical writeup and Meta archive: github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
           repoUrl: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass',
           repoLabel: 'Open Meta Bug Bounty Advisory Repo (#122212540058251853)'
@@ -441,11 +443,11 @@ const DATA = {
       tableSub: 'Every project below links directly to its own public GitHub repository containing source code, technical schematics, or verified advisory records.',
       otherProjects: [
         {
-          name: 'Meta Bug Bounty: WhatsApp Chat Lock Auth Bypass',
+          name: 'Meta Bug Bounty ($2,000): WhatsApp Chat Lock Auth Bypass',
           repoSlug: 'MrHouse111/whatsapp-chat-lock-auth-bypass',
-          domain: 'Cybersecurity & Meta Whitehat Report #122212540058251853',
-          desc: 'Complete technical root-cause writeup, cross-platform reproduction steps on Android 15 (Samsung Galaxy A54) and Windows 11 WhatsApp Desktop, analysis of the Share/Forward picker flaw bypassing PIN/biometric Chat Lock, and the official Meta Bug Bounty HTML archive published post-remediation.',
-          tech: 'AppSec · CWE-287 / CWE-863 · Android 15 · Windows 11 · Meta Whitehat',
+          domain: 'Cybersecurity · $2,000 Meta Whitehat Award (Report #122212540058251853)',
+          desc: 'Complete technical root-cause writeup, cross-platform reproduction steps on Android 15 (Samsung Galaxy A54) and Windows 11 WhatsApp Desktop, analysis of the Share/Forward picker flaw bypassing PIN/biometric Chat Lock, and the Meta Bug Bounty ($2,000 award) advisory archive published post-remediation.',
+          tech: 'AppSec · $2,000 Bounty · CWE-287 / CWE-863 · Android 15 · Windows 11',
           url: 'https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass'
         },
         {
@@ -459,8 +461,10 @@ const DATA = {
         {
           name: 'LDPE Extruder Reconstruction & Parametric A0 CAD',
           repoSlug: 'MrHouse111/ldpe-extruder-parametric-cad',
-          domain: 'Mechanical & software engineering · Partner: Mikra Plus (mikra-plus.ls.rs) · Facility: BRACA VUKOVIC DOO, Nova Pazova',
-          desc: 'Independent engineering partner (individual contractor) working jointly with Mikra Plus (engineer Mikica, https://mikra-plus.ls.rs/rs/), engaged for ISO A0 technical drawings and joint field reconstruction/commissioning of an LDPE regranulation line at Karadjordjeva 103 (hot die-face pelletizer rework, r160/r190 mm conical reducer, lower blower screen-access modification, silo stand, fi 110 pipeline routing, and 5-zone thermal calibration 110 to 135 C producing uniform non-agglomerating pellets), paired with a Python ISO A0 (1189 x 841 mm) PDF schematic generator.',
+          domain: 'Mechanical & software engineering · Partner: Mikra Plus · Facility: BRACA VUKOVIC DOO, Nova Pazova',
+          partnerUrl: 'https://mikica-ravilic.vercel.app/',
+          partnerLabel: 'Partner: Mikra Plus (mikica-ravilic.vercel.app)',
+          desc: 'Independent engineering partner (individual contractor) working jointly with Mikra Plus (engineer Mikica, https://mikica-ravilic.vercel.app/), engaged for ISO A0 technical drawings and joint field reconstruction/commissioning of an LDPE regranulation line at Karadjordjeva 103 (hot die-face pelletizer rework, r160/r190 mm conical reducer, lower blower screen-access modification, silo stand, fi 110 pipeline routing, and 5-zone thermal calibration 110 to 135 C producing uniform non-agglomerating pellets), paired with a Python ISO A0 (1189 x 841 mm) PDF schematic generator.',
           tech: 'Python · ReportLab A0 PDF · Partner: Mikra Plus · 5-Zone Calibration (110-135 C)',
           url: 'https://github.com/MrHouse111/ldpe-extruder-parametric-cad'
         },
@@ -496,10 +500,10 @@ const DATA = {
       timeline: [
         {
           year: '2025',
-          title: 'Meta / Facebook Bug Bounty Recognition & Award (Report #122212540058251853)',
-          org: 'Meta Platforms Security Team · WhatsApp Security Advisory',
+          title: 'Meta / Facebook Bug Bounty $2,000 USD Award (Report #122212540058251853)',
+          org: 'Meta Platforms Security Team · WhatsApp Security Advisory ($2,000 Bounty)',
           detail:
-            'Independently discovered and responsibly disclosed a cross-platform authentication bypass (WhatsApp Chat Lock Bypass via Share Function) across Android 15 and Windows 11 WhatsApp Desktop clients, enabling unauthenticated enumeration and media delivery into PIN/biometric-locked threads. Triaged, patched, and awarded by Meta.'
+            'Independently discovered and responsibly disclosed a cross-platform authentication bypass (WhatsApp Chat Lock Bypass via Share Function) across Android 15 and Windows 11 WhatsApp Desktop clients, enabling unauthenticated enumeration and media delivery into PIN/biometric-locked threads. Triaged, patched upstream, and awarded $2,000 by Meta.'
         },
         {
           year: '2024 - 2026',
@@ -556,10 +560,10 @@ const DATA = {
       hobbiesP1:
         'Beyond software and industrial engineering, my core personal studies span psychology, psychotherapy, and social engineering: analyzing human motivation, cognitive biases, trust formation, and decision-making under pressure. In cybersecurity, the human layer is frequently where technically rigid defenses fail; in consumer platforms, behavioral psychology governs whether an app becomes a daily habit.',
       hobbiesP2:
-        'My primary academic focus within this space is university-level Game Theory (mathematical modeling of conflict and cooperation, Nash equilibria, asymmetric-information games, and incentive design). I actively play chess while studying and applying Game Theory dynamics in real-world negotiations, market positioning, and multi-agent AI system design.',
+        'My primary academic focus within this space is university-level Game Theory (mathematical modeling of conflict and cooperation, Nash equilibria, asymmetric-information games, and incentive design). Chess is a personal hobby through which I study Game Theory principles in practice and observe how multi-step strategic decisions play out in real life, negotiations, market positioning, and multi-agent AI system design.',
       hobbiesTags: [
         'Game Theory (university curriculum focus)',
-        'Chess & multi-step strategy',
+        'Chess as a hobby for studying Game Theory',
         'Psychology & psychotherapy',
         'Social engineering & human factors'
       ],
@@ -621,12 +625,25 @@ const DATA = {
 };
 
 export default function Home() {
-  const [lang, setLang] = useState('sr');
+  const [lang, setLang] = useState('en');
+  const [langCue, setLangCue] = useState(true);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeStillIdx, setActiveStillIdx] = useState(null);
   const [videoPlaying, setVideoPlaying] = useState(false);
   const lightboxRef = useRef(null);
   const t = DATA[lang];
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLangCue(false);
+    }, 11000);
+    return () => clearTimeout(timer);
+  }, []);
+
+  const handleToggleLang = () => {
+    setLang((p) => (p === 'en' ? 'sr' : 'en'));
+    setLangCue(false);
+  };
 
   useEffect(() => {
     const dialog = lightboxRef.current;
@@ -706,13 +723,43 @@ export default function Home() {
             </nav>
 
             <div className="hidden md:flex items-center gap-3">
-              <button
-                type="button"
-                onClick={() => setLang((p) => (p === 'sr' ? 'en' : 'sr'))}
-                className="rounded-md border border-line bg-panel px-2.5 py-1.5 font-mono text-xs text-slate-300 hover:border-slate-600 hover:text-white transition cursor-pointer"
-              >
-                {lang === 'sr' ? 'SR | EN' : 'EN | SR'}
-              </button>
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={handleToggleLang}
+                  className={`rounded-md border px-2.5 py-1.5 font-mono text-xs transition cursor-pointer ${
+                    langCue
+                      ? 'lang-flash-active border-sky-400 font-semibold text-white'
+                      : 'border-line bg-panel text-slate-300 hover:border-slate-600 hover:text-white'
+                  }`}
+                >
+                  {lang === 'en' ? 'EN | SR' : 'SR | EN'}
+                </button>
+                {langCue ? (
+                  <div className="lang-callout-bounce absolute right-0 top-full mt-2.5 z-50 w-max">
+                    <div className="relative rounded-md border border-sky-400 bg-[#0D1626] px-3 py-2 shadow-xl shadow-sky-950/60">
+                      <span className="absolute -top-1.5 right-6 h-2.5 w-2.5 rotate-45 border-l border-t border-sky-400 bg-[#0D1626]" />
+                      <div className="flex items-center gap-2.5">
+                        <button
+                          type="button"
+                          onClick={handleToggleLang}
+                          className="text-left font-mono text-[11px] font-semibold text-sky-300 hover:text-white transition cursor-pointer"
+                        >
+                          SR / EN · Prebaci na srpski jezik
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setLangCue(false)}
+                          aria-label="Close language hint"
+                          className="text-slate-400 hover:text-white cursor-pointer"
+                        >
+                          <X className="h-3 w-3" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                ) : null}
+              </div>
               <a
                 href="#contact"
                 className="rounded-md bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-950 hover:bg-slate-200 transition"
@@ -722,13 +769,43 @@ export default function Home() {
             </div>
 
             <div className="flex items-center gap-2 md:hidden">
-              <button
-                type="button"
-                onClick={() => setLang((p) => (p === 'sr' ? 'en' : 'sr'))}
-                className="rounded border border-line bg-panel px-2 py-1 font-mono text-xs text-slate-300"
-              >
-                {lang.toUpperCase()}
-              </button>
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={handleToggleLang}
+                  className={`rounded border px-2 py-1 font-mono text-xs transition ${
+                    langCue
+                      ? 'lang-flash-active border-sky-400 font-semibold text-white'
+                      : 'border-line bg-panel text-slate-300'
+                  }`}
+                >
+                  {lang === 'en' ? 'EN | SR' : 'SR | EN'}
+                </button>
+                {langCue ? (
+                  <div className="lang-callout-bounce absolute right-0 top-full mt-2 z-50 w-max">
+                    <div className="relative rounded border border-sky-400 bg-[#0D1626] px-2.5 py-1.5 shadow-xl">
+                      <span className="absolute -top-1.5 right-5 h-2.5 w-2.5 rotate-45 border-l border-t border-sky-400 bg-[#0D1626]" />
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={handleToggleLang}
+                          className="font-mono text-[10px] font-semibold text-sky-300"
+                        >
+                          Prebaci na Srpski (SR | EN)
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setLangCue(false)}
+                          aria-label="Close language hint"
+                          className="text-slate-400"
+                        >
+                          <X className="h-3 w-3" />
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                ) : null}
+              </div>
               <button
                 type="button"
                 onClick={() => setMobileOpen((p) => !p)}
@@ -1044,6 +1121,17 @@ export default function Home() {
                       </a>
                       <p className="font-mono text-xs text-sky-400/90 mt-1">{p.repoSlug}</p>
                       <p className="font-mono text-[11px] text-slate-400 mt-0.5">{p.domain}</p>
+                      {p.partnerUrl ? (
+                        <a
+                          href={p.partnerUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="mt-1.5 inline-flex items-center gap-1 font-mono text-[11px] font-semibold text-sky-400 hover:text-sky-300 transition"
+                        >
+                          {p.partnerLabel}
+                          <ArrowUpRight className="h-3 w-3" />
+                        </a>
+                      ) : null}
                     </div>
                     <div className="lg:col-span-5">
                       <p className="text-sm leading-6 text-slate-300">{p.desc}</p>
@@ -1213,100 +1301,102 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Click-to-play arhivski YouTube video blok (0 KB eksternih skripti pre klika) */}
-            {YOUTUBE_VIDEO_ID ? (
-              <div className="mt-8 overflow-hidden rounded-lg border border-line bg-panel">
-                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line bg-[#0D1016] px-4 py-3 sm:px-5">
-                  <div>
-                    <p className="font-mono text-[11px] text-sky-400">{t.beyond.videoTag}</p>
-                    <p className="text-sm font-bold text-white">{t.beyond.videoTitle}</p>
-                  </div>
-                  <a
-                    href={YOUTUBE_ARCHIVE_URL}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-sky-400 hover:text-sky-300 transition"
-                  >
-                    {t.beyond.videoDirectLabel} (youtu.be/{YOUTUBE_VIDEO_ID})
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </a>
-                </div>
-
-                <div className="relative aspect-video w-full bg-black">
-                  {videoPlaying ? (
-                    <iframe
-                      src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_VIDEO_ID}?autoplay=1&rel=0`}
-                      title={t.beyond.videoTitle}
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      allowFullScreen
-                      className="h-full w-full border-0"
-                    />
-                  ) : (
-                    <button
-                      type="button"
-                      onClick={() => setVideoPlaying(true)}
-                      aria-label={t.beyond.videoPlayLabel}
-                      className="group relative flex h-full w-full items-center justify-center overflow-hidden text-left focus:outline-none focus:ring-2 focus:ring-sky-400 cursor-pointer"
-                    >
-                      <img
-                        src="/media/rok-2014-skuter-2.jpg"
-                        alt={t.beyond.videoTitle}
-                        width={1280}
-                        height={720}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-full w-full object-cover opacity-80 transition duration-300 group-hover:scale-[1.01] group-hover:opacity-90"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/30" />
-                      <div className="absolute inline-flex items-center gap-3 rounded-md border border-sky-400/60 bg-[#0A0C10]/90 px-5 py-3 text-sm font-semibold text-white shadow-xl transition group-hover:border-sky-400 group-hover:bg-[#10141B]">
-                        <span className="flex h-8 w-8 items-center justify-center rounded bg-sky-400 text-slate-950">
-                          <Play className="h-4 w-4 fill-current ml-0.5" />
-                        </span>
-                        <span>{t.beyond.videoPlayLabel}</span>
-                      </div>
-                    </button>
-                  )}
-                </div>
-              </div>
-            ) : null}
-
-            {/* Galerija 4 restaurisana arhivska kadra (16:9, 1280x720) */}
-            <div className="mt-10">
-              <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline mb-5">
-                <h3 className="text-base font-bold text-white sm:text-lg">
+            {/* Kompaktna traka: mali video isečak (levo) + 4 minijaturna arhivska kadra (desno) */}
+            <div className="mt-7 rounded-lg border border-line bg-panel p-4 sm:p-5">
+              <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline mb-4">
+                <h3 className="text-sm font-bold text-white">
                   {t.beyond.galleryHeading}
                 </h3>
-                <p className="font-mono text-xs text-slate-400">
+                <p className="font-mono text-[11px] text-slate-400">
                   {t.beyond.galleryHint}
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-                {t.beyond.stills.map((item, idx) => (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => openStillModal(idx)}
-                    className="group text-left overflow-hidden rounded-lg border border-line bg-panel hover:border-sky-400/50 transition focus:outline-none focus:ring-2 focus:ring-sky-400 cursor-pointer"
-                  >
-                    <div className="overflow-hidden bg-graphite">
-                      <img
-                        src={item.src}
-                        alt={item.title}
-                        width={1280}
-                        height={720}
-                        loading="lazy"
-                        decoding="async"
-                        className="aspect-video w-full object-cover transition duration-300 group-hover:scale-[1.015]"
-                      />
+              <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:items-center">
+                {YOUTUBE_VIDEO_ID ? (
+                  <div className="lg:col-span-4 max-w-sm">
+                    <div className="overflow-hidden rounded-md border border-line bg-black">
+                      <div className="relative aspect-video w-full bg-black">
+                        {videoPlaying ? (
+                          <iframe
+                            src={`https://www.youtube-nocookie.com/embed/${YOUTUBE_VIDEO_ID}?autoplay=1&rel=0`}
+                            title={t.beyond.videoTitle}
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowFullScreen
+                            className="h-full w-full border-0"
+                          />
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => setVideoPlaying(true)}
+                            aria-label={t.beyond.videoPlayLabel}
+                            className="group relative flex h-full w-full items-center justify-center overflow-hidden text-left focus:outline-none focus:ring-2 focus:ring-sky-400 cursor-pointer"
+                          >
+                            <img
+                              src="/media/rok-2014-skuter-2.jpg"
+                              alt={t.beyond.videoTitle}
+                              width={1280}
+                              height={720}
+                              loading="lazy"
+                              decoding="async"
+                              className="h-full w-full object-cover opacity-80 transition duration-300 group-hover:scale-[1.02] group-hover:opacity-90"
+                            />
+                            <div className="absolute inset-0 bg-black/35" />
+                            <div className="absolute inline-flex items-center gap-2 rounded border border-sky-400/60 bg-[#0A0C10]/90 px-3 py-1.5 text-xs font-semibold text-white shadow-lg transition group-hover:border-sky-400">
+                              <span className="flex h-6 w-6 items-center justify-center rounded bg-sky-400 text-slate-950">
+                                <Play className="h-3 w-3 fill-current ml-0.5" />
+                              </span>
+                              <span>{t.beyond.videoPlayLabel}</span>
+                            </div>
+                          </button>
+                        )}
+                      </div>
+                      <div className="flex items-center justify-between gap-2 border-t border-line bg-[#0D1016] px-3 py-2">
+                        <span className="font-mono text-[10px] text-slate-400 truncate">
+                          {t.beyond.videoTag}
+                        </span>
+                        <a
+                          href={YOUTUBE_ARCHIVE_URL}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1 font-mono text-[10px] font-semibold text-sky-400 hover:text-sky-300 flex-shrink-0"
+                        >
+                          YouTube
+                          <ArrowUpRight className="h-3 w-3" />
+                        </a>
+                      </div>
                     </div>
-                    <div className="border-t border-line px-4 py-3.5">
-                      <p className="font-mono text-[11px] text-sky-400">{item.tag}</p>
-                      <p className="mt-1 text-sm font-bold text-white">{item.title}</p>
-                      <p className="mt-1 text-xs leading-5 text-slate-400">{item.caption}</p>
-                    </div>
-                  </button>
-                ))}
+                  </div>
+                ) : null}
+
+                <div className={YOUTUBE_VIDEO_ID ? 'lg:col-span-8' : 'lg:col-span-12'}>
+                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                    {t.beyond.stills.map((item, idx) => (
+                      <button
+                        key={idx}
+                        type="button"
+                        onClick={() => openStillModal(idx)}
+                        className="group text-left overflow-hidden rounded-md border border-line bg-graphite hover:border-sky-400/50 transition focus:outline-none focus:ring-2 focus:ring-sky-400 cursor-pointer"
+                      >
+                        <div className="overflow-hidden bg-black">
+                          <img
+                            src={item.src}
+                            alt={item.title}
+                            width={1280}
+                            height={720}
+                            loading="lazy"
+                            decoding="async"
+                            className="aspect-video w-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                          />
+                        </div>
+                        <div className="border-t border-line px-2.5 py-2">
+                          <p className="font-mono text-[10px] text-sky-400 truncate">{item.tag}</p>
+                          <p className="mt-0.5 text-[11px] font-medium text-slate-200 truncate">{item.title}</p>
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                </div>
               </div>
             </div>
           </div>
